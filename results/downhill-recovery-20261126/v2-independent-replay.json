@@ -1,0 +1,82 @@
+{
+  "scope": "isolated seeds 106107/106114, 9 s from captured crest; selector weights fixed, no tuning on these seeds",
+  "seeds": {
+    "106107": {
+      "nominal": {
+        "fell": false,
+        "seconds": 9.0,
+        "max_tilt_deg": 53.581,
+        "x_progress_m": 1.1257,
+        "min_root_z": 0.13763,
+        "applied_pulses": 0,
+        "policy_events": []
+      },
+      "policy": {
+        "fell": false,
+        "seconds": 9.0,
+        "max_tilt_deg": 53.581,
+        "x_progress_m": 1.1257,
+        "min_root_z": 0.13763,
+        "applied_pulses": 0,
+        "policy_events": []
+      },
+      "trace_diff_when_unpulsed": 0.0,
+      "nominal_fell": false,
+      "policy_fell": false,
+      "changed_outcome": false,
+      "improved": false
+    },
+    "106114": {
+      "nominal": {
+        "fell": true,
+        "seconds": 5.46,
+        "max_tilt_deg": 79.669,
+        "x_progress_m": 0.6722,
+        "min_root_z": 0.12993,
+        "applied_pulses": 0,
+        "policy_events": []
+      },
+      "policy": {
+        "fell": true,
+        "seconds": 5.44,
+        "max_tilt_deg": 78.378,
+        "x_progress_m": 0.6551,
+        "min_root_z": 0.14212,
+        "applied_pulses": 1,
+        "policy_events": [
+          {
+            "t": 122.97999999989479,
+            "bare_score": 19.82857142857143,
+            "bare_tilt_deg": 90.0,
+            "in_descent_window": true,
+            "posture_tilt_deg": 44.96,
+            "roll_deg": 17.5,
+            "pitch_deg": 43.45,
+            "angular_speed_rad_s": 2.153,
+            "root_z": 0.2115,
+            "u_m": 1.147,
+            "incumbent_score": 19.771428571428572,
+            "incumbent_tilt_deg": 90.0,
+            "hard_run": 3,
+            "selector": true,
+            "policy_probs": [
+              0.09878785784904001,
+              0.7669085722906411,
+              0.13430356986031886
+            ],
+            "choice": 1,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "trace_diff_when_unpulsed": null,
+      "nominal_fell": true,
+      "policy_fell": true,
+      "changed_outcome": false,
+      "improved": false
+    }
+  }
+}

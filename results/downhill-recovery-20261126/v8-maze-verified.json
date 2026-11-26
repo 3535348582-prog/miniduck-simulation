@@ -1,0 +1,1062 @@
+{
+  "scope": "V8 fixed closed maze, six slopes, finish and celebration",
+  "planned": 100,
+  "verified": 68,
+  "passed": 11,
+  "failed": 57,
+  "unverified_seeds": [
+    106136,
+    106137,
+    106138,
+    106148,
+    106149,
+    106157,
+    106158,
+    106159,
+    106172,
+    106176,
+    106177,
+    106178,
+    106179,
+    106180,
+    106181,
+    106182,
+    106183,
+    106184,
+    106185,
+    106186,
+    106187,
+    106188,
+    106189,
+    106190,
+    106191,
+    106192,
+    106194,
+    106195,
+    106196,
+    106197,
+    106198,
+    106199
+  ],
+  "identity": {
+    "contract_sha256": "18a45cc3065e79dab25392ce21ca62a750b6d5de1b86948b6d0d9983f32058ec",
+    "runner_sha256": "95ae3fc8200b0a144434e72eae8a8d2149871e6684dde087dcc0e979305354b6",
+    "controller_sha256": "622deafaf073c59306a8873fef2df43149d24c2c51d21a8ac0dae553dd44dd95",
+    "map_sha256": "b5299a12cd2b2b3e0944e071fdadddee1c38ddd71d130007b7864b376069535c",
+    "actor_sha256": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+    "physics": "3.6.0"
+  },
+  "trials": [
+    {
+      "seed": 106100,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 216.02,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106101,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 159.74,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106102,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 121.32,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106103,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 143.38000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106104,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 120.98,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106105,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 78.17999999999999,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106106,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 129.48000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106107,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 216.86,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106108,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 168.3,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106109,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 128.58,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106110,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 177.52,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106111,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 122.1,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106112,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 157.06,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106113,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 75.28,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106114,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 123.17999999999999,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106115,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 162.36,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106116,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 122.03999999999999,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106117,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 138.88000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106118,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 120.8,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106119,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 112.53999999999999,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106120,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 75.3,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106121,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 203.54000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106122,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 48.620000000000005,
+      "slopes_passed_deg": [],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106123,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 76.89999999999999,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106124,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 76.72,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106125,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 50.68000000000001,
+      "slopes_passed_deg": [],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106126,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 130.62,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106127,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 120.82,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106128,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 119.1,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106129,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 78.66,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106130,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 125.14,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106131,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 140.98000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106132,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 76.24,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106133,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 216.58,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106134,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 75.78,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106135,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 79.64,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106139,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 79.08,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106140,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 141.44000000000003,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106141,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 121.67999999999999,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106142,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 121.42,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106143,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 76.22,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106144,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 141.54000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106145,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 77.48,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106146,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 136.60000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106147,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 136.04000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106150,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 205.20000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106151,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 221.58,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106152,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 123.67999999999999,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106153,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 142.9,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106154,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 217.32000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106155,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 125.4,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106156,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 78.46,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106160,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 144.9,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106161,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 75.89999999999999,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106162,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 127.0,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106163,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 76.75999999999999,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106164,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 75.58,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106165,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 207.94000000000003,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106166,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 227.70000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106167,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 51.14000000000001,
+      "slopes_passed_deg": [],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106168,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 76.96,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106169,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 78.22,
+      "slopes_passed_deg": [
+        5
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106170,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 198.4,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106171,
+      "passed": true,
+      "fell": false,
+      "collision": false,
+      "goal_reached": true,
+      "seconds": 206.82000000000002,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0
+    },
+    {
+      "seed": 106173,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 164.34,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106174,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 122.58,
+      "slopes_passed_deg": [
+        5,
+        6
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106175,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 124.08,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    },
+    {
+      "seed": 106193,
+      "passed": false,
+      "fell": true,
+      "collision": false,
+      "goal_reached": false,
+      "seconds": 153.8,
+      "slopes_passed_deg": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "dance_ticks": 0,
+      "post_dance_hold_s": 0.0
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "training": {
+    "schema": "short_pulse_selector_v3_shared",
+    "n_training_states": 2,
+    "n_samples": 8,
+    "optimizer_steps": 100,
+    "J_before": 1.1484703792450979,
+    "J_after": 1.3564148693385822,
+    "delta_J": 0.20794449009348437,
+    "Q": {
+      "106104_crest": {
+        "none": 0.9121308125583298,
+        "pattern6_6t": 1.4673291908854993,
+        "pattern8_6t": 1.430404141963369
+      },
+      "106114_early": {
+        "none": 0.30930764390175547,
+        "pattern6_6t": 1.3707591374394472,
+        "pattern8_6t": 1.4008913487221872
+      }
+    },
+    "choices": {
+      "106104_crest": {
+        "probs": [
+          0.06663520632295139,
+          0.47712976121295286,
+          0.45623503246409575
+        ],
+        "greedy": 1,
+        "greedy_name": "pattern6_6t"
+      },
+      "106114_early": {
+        "probs": [
+          0.0801396790142196,
+          0.4669213850028259,
+          0.45293893598295465
+        ],
+        "greedy": 1,
+        "greedy_name": "pattern6_6t"
+      }
+    },
+    "weights_file": "selector-v3.json",
+    "weights_sha256": "9164f989dfa6d00affd3ab497a4e4fd0798f53cde918b9b0587538afc98601e4"
+  },
+  "validation": {
+    "106102": {
+      "nominal": {
+        "fell": true,
+        "seconds": 3.9,
+        "max_tilt_deg": 76.836,
+        "x_progress_m": 0.5634,
+        "applied_pulses": 0,
+        "policy_events": []
+      },
+      "policy": {
+        "fell": true,
+        "seconds": 6.36,
+        "max_tilt_deg": 79.212,
+        "x_progress_m": 0.9834,
+        "applied_pulses": 1,
+        "policy_events": [
+          {
+            "t": 119.65999999990252,
+            "bare_score": 0.43228886589255,
+            "bare_tilt_deg": 57.17395457119347,
+            "in_descent_window": true,
+            "posture_tilt_deg": 48.39,
+            "roll_deg": -2.83,
+            "pitch_deg": 48.37,
+            "angular_speed_rad_s": 2.54,
+            "root_z": 0.2148,
+            "u_m": 0.841,
+            "incumbent_score": 19.228571428571428,
+            "incumbent_tilt_deg": 90.0,
+            "hard_run": 1,
+            "selector": true,
+            "policy_probs": [
+              0.0649652630464368,
+              0.47969639483035886,
+              0.4553383421232043
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "nominal_fell": true,
+      "policy_fell": true,
+      "improved": false,
+      "healthy_unchanged": false,
+      "snapshot_sha256": "eea3bc0bc25c28c17d4a91f7af045d7c1c79dbf69e85f96cd8f05ed05e4eb928",
+      "replay_start_s": 117.41999999990774,
+      "source_report_sha256": {
+        "nominal": "95f6049c4232dbc075eeb0dc39709cf620cf7a74a9f43dfbdcd2d20247756d72",
+        "policy": "582d90d9c3b39b21262a75b01bd03cae221bac1068709a2e394a71f30da0d194"
+      }
+    },
+    "106121": {
+      "nominal": {
+        "fell": false,
+        "seconds": 9.0,
+        "max_tilt_deg": 50.223,
+        "x_progress_m": 1.2795,
+        "applied_pulses": 0,
+        "policy_events": []
+      },
+      "policy": {
+        "fell": false,
+        "seconds": 9.0,
+        "max_tilt_deg": 50.223,
+        "x_progress_m": 1.2795,
+        "applied_pulses": 0,
+        "policy_events": []
+      },
+      "trace_diff_when_unpulsed": 0.0,
+      "nominal_fell": false,
+      "policy_fell": false,
+      "improved": false,
+      "healthy_unchanged": true,
+      "snapshot_sha256": "c9ef19be8b8574a7545f91eb3b46321956ffd087f3b0757838eefec5897283a9",
+      "replay_start_s": 116.07999999991087,
+      "source_report_sha256": {
+        "nominal": "8eda0a3658e19a3249ca52dc41331e796a3bccb7f920dd743733df095082c0e8",
+        "policy": "4e09fc43f8ee0fdbc53290cf329b5369dd69e1fe218426a9bc1c47a3b397234d"
+      }
+    }
+  },
+  "verdict": {
+    "dangerous_recovered": false,
+    "healthy_zero_and_identical": true
+  },
+  "scope": {
+    "runtime": "MuJoCo 3.6.0",
+    "duration_s": 9,
+    "policy": "V8 with risk-gated short-pulse selector v3",
+    "trace_comparison": "recovery_metrics for unpulsed paired runs"
+  }
+}

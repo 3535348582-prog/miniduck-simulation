@@ -1,0 +1,112 @@
+{
+  "scope": "single early trigger; same 9 s snapshot replay; frozen V8 actor and limits",
+  "gate": {
+    "inc_score": 15.0,
+    "posture_tilt_deg": 40.0,
+    "angular_speed_rad_s": 2.0,
+    "max_applied": 1
+  },
+  "variants": {
+    "early6_106100": {
+      "fell": false,
+      "seconds": 9.0,
+      "max_tilt_deg": 52.445,
+      "x_progress_m": 1.1707,
+      "min_root_z": 0.13026,
+      "applied_pulses": 0,
+      "pulses": [],
+      "trace_diff_vs_nominal": 0.0,
+      "pulse_len": 6
+    },
+    "early6_106104": {
+      "fell": false,
+      "seconds": 9.0,
+      "max_tilt_deg": 54.309,
+      "x_progress_m": 1.2338,
+      "min_root_z": 0.13383,
+      "applied_pulses": 1,
+      "pulses": [
+        {
+          "t": 115.9799999999111,
+          "bare_score": 0.2908809305519484,
+          "bare_tilt_deg": 49.778464837569246,
+          "in_descent_window": true,
+          "posture_tilt_deg": 41.21,
+          "roll_deg": -10.6,
+          "pitch_deg": 40.55,
+          "angular_speed_rad_s": 2.313,
+          "root_z": 0.2139,
+          "u_m": 0.586,
+          "incumbent_score": 19.02857142857143,
+          "incumbent_tilt_deg": 90.0,
+          "hard_run": 1,
+          "best_score": 0.4308,
+          "pattern": 6,
+          "scale": -0.24,
+          "pulse_len": 6,
+          "pulse_tilt_deg": 58.25,
+          "applied": true
+        }
+      ],
+      "trace_diff_vs_nominal": 39.15472958395159,
+      "pulse_len": 6
+    },
+    "early12_106100": {
+      "fell": false,
+      "seconds": 9.0,
+      "max_tilt_deg": 52.445,
+      "x_progress_m": 1.1707,
+      "min_root_z": 0.13026,
+      "applied_pulses": 0,
+      "pulses": [],
+      "trace_diff_vs_nominal": 0.0,
+      "pulse_len": 12
+    },
+    "early12_106104": {
+      "fell": true,
+      "seconds": 6.14,
+      "max_tilt_deg": 79.306,
+      "x_progress_m": 1.0647,
+      "min_root_z": 0.08804,
+      "applied_pulses": 1,
+      "pulses": [
+        {
+          "t": 115.9799999999111,
+          "bare_score": 0.2908809305519484,
+          "bare_tilt_deg": 49.778464837569246,
+          "in_descent_window": true,
+          "posture_tilt_deg": 41.21,
+          "roll_deg": -10.6,
+          "pitch_deg": 40.55,
+          "angular_speed_rad_s": 2.313,
+          "root_z": 0.2139,
+          "u_m": 0.586,
+          "incumbent_score": 19.02857142857143,
+          "incumbent_tilt_deg": 90.0,
+          "hard_run": 1,
+          "best_score": 0.2562,
+          "pattern": 7,
+          "scale": -0.24,
+          "pulse_len": 12,
+          "pulse_tilt_deg": 48.65,
+          "applied": true
+        }
+      ],
+      "trace_diff_vs_nominal": 38.26493060495864,
+      "pulse_len": 12
+    }
+  },
+  "verdict": {
+    "early6": {
+      "healthy_zero_pulses_and_identical": true,
+      "dangerous_survives_9s": true,
+      "pass": true
+    },
+    "early12": {
+      "healthy_zero_pulses_and_identical": true,
+      "dangerous_survives_9s": false,
+      "pass": false
+    },
+    "any_pass": true
+  }
+}

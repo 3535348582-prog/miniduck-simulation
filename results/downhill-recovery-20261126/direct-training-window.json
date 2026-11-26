@@ -1,0 +1,795 @@
+{
+  "scope": "nine-second native replay from seven-degree crest snapshots",
+  "physics": "MuJoCo 3.6.0",
+  "execution": "local CPU",
+  "training": {
+    "static_gate_updates": 1500,
+    "temporal_gate_updates": 2000,
+    "benefit_closed_form_fits": 1,
+    "benefit_training_pairs": 9,
+    "development_seeds": [
+      106100,
+      106104,
+      106107,
+      106114
+    ]
+  },
+  "model_sha256": {
+    "gate_weights.json": "dc7eb259e5d366975df05753a961365609100a7df5e55437898063067fd64003",
+    "gate_temporal_weights.json": "3ed35070892311d7731c726eaadcd7f86c2f5fba28d986b9d405e9e5ffbd7272",
+    "benefit_weights.json": "a392616db3e67c1bf30a1ff78ccdd7883299fc9950e152ccb5676a0cf2ddc8d8"
+  },
+  "trials": [
+    {
+      "variant": "relaxed_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106100,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.1707222557560384,
+        "max_tilt_deg": 52.44535310952665,
+        "snapshot_sha256": "f06a85dc7e89718e046af11ab583da41706ab81ba2efcb9e6a3a980ff200d6cd",
+        "report_sha256": "47c765d0e22c10238597d484806a23a8988dccf942dbe61e48d0e79ef1075552",
+        "start_time_s": 116.11999999991077,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106100,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.149214892057137,
+        "max_tilt_deg": 51.393448608089365,
+        "snapshot_sha256": "f06a85dc7e89718e046af11ab583da41706ab81ba2efcb9e6a3a980ff200d6cd",
+        "report_sha256": "0bfd13125dbad7983312f2bb4281bd15c3d2a99ec87d5bec0e8d0a6c50ad1623",
+        "start_time_s": 116.11999999991077,
+        "pulse_events": [
+          {
+            "t": 120.11999999990145,
+            "bare_score": 19.114285714285714,
+            "bare_tilt_deg": 90.0,
+            "in_descent_window": true,
+            "posture_tilt_deg": 41.31,
+            "roll_deg": -12.91,
+            "pitch_deg": 40.31,
+            "angular_speed_rad_s": 1.575,
+            "root_z": 0.2208,
+            "u_m": 0.975,
+            "incumbent_score": 19.114285714285714,
+            "incumbent_tilt_deg": 90.0,
+            "hard_run": 1,
+            "selector": true,
+            "policy_probs": [
+              0.07145664218253955,
+              0.47463032575601655,
+              0.453913032061444
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "relaxed_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106104,
+        "fell": true,
+        "seconds": 5.34,
+        "progress_m": 0.8288734459849911,
+        "max_tilt_deg": 81.85876508030327,
+        "snapshot_sha256": "b63d83711aae77432576179815bcf5cb31a54985ad2d91920e0496a73d2358aa",
+        "report_sha256": "0ebc6ed5f22e3a633cbf4df8b984ee2c30c704fc8fa679bd6c5313e265390b73",
+        "start_time_s": 115.6399999999119,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106104,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.2337758963022982,
+        "max_tilt_deg": 54.30851756864128,
+        "snapshot_sha256": "b63d83711aae77432576179815bcf5cb31a54985ad2d91920e0496a73d2358aa",
+        "report_sha256": "2d484d6722c78b4fd03ae660e3ae57ba56ad020979c2cc63a08ef2aedd3e0b3e",
+        "start_time_s": 115.6399999999119,
+        "pulse_events": [
+          {
+            "t": 115.9799999999111,
+            "bare_score": 0.2908809305519484,
+            "bare_tilt_deg": 49.778464837569246,
+            "in_descent_window": true,
+            "posture_tilt_deg": 41.21,
+            "roll_deg": -10.6,
+            "pitch_deg": 40.55,
+            "angular_speed_rad_s": 2.313,
+            "root_z": 0.2139,
+            "u_m": 0.586,
+            "incumbent_score": 19.02857142857143,
+            "incumbent_tilt_deg": 90.0,
+            "hard_run": 1,
+            "selector": true,
+            "policy_probs": [
+              0.06861809538687277,
+              0.47711254780402773,
+              0.45426935680909947
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "relaxed_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106107,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.1257385141795573,
+        "max_tilt_deg": 53.58081237232271,
+        "snapshot_sha256": "da71511f7a48f490abfc777840105fe9f8ce88bfa0bf9b9d1183f773dd58757e",
+        "report_sha256": "f8f52d87560cbeca528be9e107900ee65f3b5b5170afd3a5a079a0f4b39f9ea9",
+        "start_time_s": 119.2399999999035,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106107,
+        "fell": true,
+        "seconds": 2.02,
+        "progress_m": 0.3668859520146852,
+        "max_tilt_deg": 78.82135949866176,
+        "snapshot_sha256": "da71511f7a48f490abfc777840105fe9f8ce88bfa0bf9b9d1183f773dd58757e",
+        "report_sha256": "4476664d3591354e4bc21e8004900ab2fa3aa277b2f8a6d7ef8b1dc858ebb289",
+        "start_time_s": 119.2399999999035,
+        "pulse_events": [
+          {
+            "t": 120.6599999999002,
+            "bare_score": 0.807136645191526,
+            "bare_tilt_deg": 48.202131959789774,
+            "in_descent_window": true,
+            "posture_tilt_deg": 45.63,
+            "roll_deg": 10.29,
+            "pitch_deg": 45.17,
+            "angular_speed_rad_s": 1.505,
+            "root_z": 0.2273,
+            "u_m": 0.729,
+            "incumbent_score": 19.114285714285714,
+            "incumbent_tilt_deg": 90.0,
+            "hard_run": 1,
+            "selector": true,
+            "policy_probs": [
+              0.06993971727687746,
+              0.47553540114577364,
+              0.45452488157734877
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "relaxed_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106114,
+        "fell": true,
+        "seconds": 5.46,
+        "progress_m": 0.6721973847191385,
+        "max_tilt_deg": 79.66851883379583,
+        "snapshot_sha256": "47731d29ea114ece8e559d043adab1f8cbe61d78608c3254c52fe8338f21a4a5",
+        "report_sha256": "d6dd58ff0a9c79a73fba6b17f1b8f39821c42f4ced1e4470550551323a6b4890",
+        "start_time_s": 117.71999999990705,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106114,
+        "fell": true,
+        "seconds": 5.46,
+        "progress_m": 0.6715070553462139,
+        "max_tilt_deg": 78.72997604042799,
+        "snapshot_sha256": "47731d29ea114ece8e559d043adab1f8cbe61d78608c3254c52fe8338f21a4a5",
+        "report_sha256": "07d261ea2384e90103acdf97e088367f381a3c667150acad6c6d6edc26eab385",
+        "start_time_s": 117.71999999990705,
+        "pulse_events": [
+          {
+            "t": 122.73999999989535,
+            "bare_score": 19.514285714285716,
+            "bare_tilt_deg": 90.0,
+            "in_descent_window": true,
+            "posture_tilt_deg": 41.02,
+            "roll_deg": 9.31,
+            "pitch_deg": 40.51,
+            "angular_speed_rad_s": 0.519,
+            "root_z": 0.2076,
+            "u_m": 1.098,
+            "incumbent_score": 19.514285714285716,
+            "incumbent_tilt_deg": 90.0,
+            "hard_run": 1,
+            "selector": true,
+            "policy_probs": [
+              0.07592497661713983,
+              0.4708728791928165,
+              0.4532021441900435
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "learned_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106100,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.1707222557560384,
+        "max_tilt_deg": 52.44535310952665,
+        "snapshot_sha256": "f06a85dc7e89718e046af11ab583da41706ab81ba2efcb9e6a3a980ff200d6cd",
+        "report_sha256": "47c765d0e22c10238597d484806a23a8988dccf942dbe61e48d0e79ef1075552",
+        "start_time_s": 116.11999999991077,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106100,
+        "fell": true,
+        "seconds": 3.44,
+        "progress_m": 0.555831394283425,
+        "max_tilt_deg": 79.3058566827998,
+        "snapshot_sha256": "f06a85dc7e89718e046af11ab583da41706ab81ba2efcb9e6a3a980ff200d6cd",
+        "report_sha256": "2b41e60ef3284ec0b4ae00249847fe88eccc1ce4e0d12548f61abe4dcfe09304",
+        "start_time_s": 116.11999999991077,
+        "pulse_events": [
+          {
+            "t": 116.99999999990872,
+            "bare_score": -0.2182268498104353,
+            "bare_tilt_deg": 29.935244630971326,
+            "in_descent_window": true,
+            "posture_tilt_deg": 24.93,
+            "roll_deg": -4.02,
+            "pitch_deg": 24.68,
+            "angular_speed_rad_s": 0.274,
+            "root_z": 0.2326,
+            "u_m": 0.679,
+            "incumbent_score": -0.1336534061466867,
+            "incumbent_tilt_deg": 32.4575809332331,
+            "hard_run": 0,
+            "learned_risk": 0.5202902259552307,
+            "selector": true,
+            "policy_probs": [
+              0.08240383213317887,
+              0.46543789154828824,
+              0.45215827631853295
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": false,
+            "learned_trigger": true,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "learned_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106104,
+        "fell": true,
+        "seconds": 5.34,
+        "progress_m": 0.8288734459849911,
+        "max_tilt_deg": 81.85876508030327,
+        "snapshot_sha256": "b63d83711aae77432576179815bcf5cb31a54985ad2d91920e0496a73d2358aa",
+        "report_sha256": "0ebc6ed5f22e3a633cbf4df8b984ee2c30c704fc8fa679bd6c5313e265390b73",
+        "start_time_s": 115.6399999999119,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106104,
+        "fell": true,
+        "seconds": 1.04,
+        "progress_m": 0.16931406319870002,
+        "max_tilt_deg": 82.89791966129462,
+        "snapshot_sha256": "b63d83711aae77432576179815bcf5cb31a54985ad2d91920e0496a73d2358aa",
+        "report_sha256": "4fa3ac2f68b2f882f79ce5eec98af5dcb3a3ae22abe63164d9146fa41445cbd8",
+        "start_time_s": 115.6399999999119,
+        "pulse_events": [
+          {
+            "t": 115.73999999991166,
+            "bare_score": 0.3922684490566496,
+            "bare_tilt_deg": 46.6039982704296,
+            "in_descent_window": true,
+            "posture_tilt_deg": 43.48,
+            "roll_deg": 4.33,
+            "pitch_deg": 43.39,
+            "angular_speed_rad_s": 2.169,
+            "root_z": 0.2147,
+            "u_m": 0.568,
+            "incumbent_score": 0.49113204525660387,
+            "incumbent_tilt_deg": 49.18696428892577,
+            "hard_run": 0,
+            "learned_risk": 0.587937674600907,
+            "selector": true,
+            "policy_probs": [
+              0.06663520632295139,
+              0.47712976121295286,
+              0.45623503246409575
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": false,
+            "learned_trigger": true,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "learned_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106107,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.1257385141795573,
+        "max_tilt_deg": 53.58081237232271,
+        "snapshot_sha256": "da71511f7a48f490abfc777840105fe9f8ce88bfa0bf9b9d1183f773dd58757e",
+        "report_sha256": "f8f52d87560cbeca528be9e107900ee65f3b5b5170afd3a5a079a0f4b39f9ea9",
+        "start_time_s": 119.2399999999035,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106107,
+        "fell": true,
+        "seconds": 3.8400000000000003,
+        "progress_m": 0.5779244506655452,
+        "max_tilt_deg": 78.32110590420396,
+        "snapshot_sha256": "da71511f7a48f490abfc777840105fe9f8ce88bfa0bf9b9d1183f773dd58757e",
+        "report_sha256": "d0e67d15f472269e470feadb704f5dff525412eea8ea9f596f558bb3eb19e29d",
+        "start_time_s": 119.2399999999035,
+        "pulse_events": [
+          {
+            "t": 119.45999999990299,
+            "bare_score": -0.07370334208400353,
+            "bare_tilt_deg": 49.236381506532126,
+            "in_descent_window": true,
+            "posture_tilt_deg": 44.27,
+            "roll_deg": -15.91,
+            "pitch_deg": 43.0,
+            "angular_speed_rad_s": 0.434,
+            "root_z": 0.2263,
+            "u_m": 0.575,
+            "incumbent_score": -0.07370334208400353,
+            "incumbent_tilt_deg": 49.236381506532126,
+            "hard_run": 0,
+            "learned_risk": 0.5918205821940236,
+            "selector": true,
+            "policy_probs": [
+              0.07298754799266309,
+              0.4714606316256508,
+              0.4555518203816861
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": false,
+            "learned_trigger": true,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "learned_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106114,
+        "fell": true,
+        "seconds": 5.46,
+        "progress_m": 0.6721973847191385,
+        "max_tilt_deg": 79.66851883379583,
+        "snapshot_sha256": "47731d29ea114ece8e559d043adab1f8cbe61d78608c3254c52fe8338f21a4a5",
+        "report_sha256": "d6dd58ff0a9c79a73fba6b17f1b8f39821c42f4ced1e4470550551323a6b4890",
+        "start_time_s": 117.71999999990705,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106114,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.2172358199416515,
+        "max_tilt_deg": 51.87244084108539,
+        "snapshot_sha256": "47731d29ea114ece8e559d043adab1f8cbe61d78608c3254c52fe8338f21a4a5",
+        "report_sha256": "c7c1128aab7973448be940e35979259b7630907921aefd18c24f01d0ff383a9f",
+        "start_time_s": 117.71999999990705,
+        "pulse_events": [
+          {
+            "t": 119.01999999990402,
+            "bare_score": 0.024167379118444673,
+            "bare_tilt_deg": 23.910554030074504,
+            "in_descent_window": true,
+            "posture_tilt_deg": 23.62,
+            "roll_deg": -4.51,
+            "pitch_deg": 23.27,
+            "angular_speed_rad_s": 1.358,
+            "root_z": 0.2224,
+            "u_m": 0.592,
+            "incumbent_score": -0.10013338312266651,
+            "incumbent_tilt_deg": 34.10889262606541,
+            "hard_run": 0,
+            "learned_risk": 0.5405064566563156,
+            "selector": true,
+            "policy_probs": [
+              0.07823594094480603,
+              0.46899842267088687,
+              0.45276563638430717
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": false,
+            "learned_trigger": true,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "benefit_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106100,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.1707222557560384,
+        "max_tilt_deg": 52.44535310952665,
+        "snapshot_sha256": "f06a85dc7e89718e046af11ab583da41706ab81ba2efcb9e6a3a980ff200d6cd",
+        "report_sha256": "47c765d0e22c10238597d484806a23a8988dccf942dbe61e48d0e79ef1075552",
+        "start_time_s": 116.11999999991077,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106100,
+        "fell": true,
+        "seconds": 5.9399999999999995,
+        "progress_m": 0.8209902239404798,
+        "max_tilt_deg": 80.59954471727505,
+        "snapshot_sha256": "f06a85dc7e89718e046af11ab583da41706ab81ba2efcb9e6a3a980ff200d6cd",
+        "report_sha256": "1a0f01e6e35ae32b5c3bf93643017472d4e1dd83e1786cb147c00eb47f7ff901",
+        "start_time_s": 116.11999999991077,
+        "pulse_events": [
+          {
+            "t": 116.15999999991068,
+            "bare_score": 19.057142857142857,
+            "bare_tilt_deg": 90.0,
+            "in_descent_window": true,
+            "posture_tilt_deg": 30.55,
+            "roll_deg": -11.24,
+            "pitch_deg": 29.06,
+            "angular_speed_rad_s": 1.877,
+            "root_z": 0.2197,
+            "u_m": 0.556,
+            "incumbent_score": 0.4117929594407499,
+            "incumbent_tilt_deg": 38.087782845098715,
+            "hard_run": 0,
+            "predicted_benefit": 0.9400579795717121,
+            "training_similarity": 0.9737122518707035,
+            "selector": true,
+            "policy_probs": [
+              0.07306043508984693,
+              0.4727504689997162,
+              0.4541890959104368
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": false,
+            "learned_trigger": false,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "benefit_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106104,
+        "fell": true,
+        "seconds": 5.34,
+        "progress_m": 0.8288734459849911,
+        "max_tilt_deg": 81.85876508030327,
+        "snapshot_sha256": "b63d83711aae77432576179815bcf5cb31a54985ad2d91920e0496a73d2358aa",
+        "report_sha256": "0ebc6ed5f22e3a633cbf4df8b984ee2c30c704fc8fa679bd6c5313e265390b73",
+        "start_time_s": 115.6399999999119,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106104,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.2337758963022982,
+        "max_tilt_deg": 54.30851756864128,
+        "snapshot_sha256": "b63d83711aae77432576179815bcf5cb31a54985ad2d91920e0496a73d2358aa",
+        "report_sha256": "e82a46f549060562143745337d1534108889b0cd8750963fcb0222371cdb895d",
+        "start_time_s": 115.6399999999119,
+        "pulse_events": [
+          {
+            "t": 115.9799999999111,
+            "bare_score": 0.2908809305519484,
+            "bare_tilt_deg": 49.778464837569246,
+            "in_descent_window": true,
+            "posture_tilt_deg": 41.21,
+            "roll_deg": -10.6,
+            "pitch_deg": 40.55,
+            "angular_speed_rad_s": 2.313,
+            "root_z": 0.2139,
+            "u_m": 0.586,
+            "incumbent_score": 19.02857142857143,
+            "incumbent_tilt_deg": 90.0,
+            "hard_run": 1,
+            "predicted_benefit": 0.4573795394095441,
+            "training_similarity": 1.0,
+            "selector": true,
+            "policy_probs": [
+              0.06861809538687277,
+              0.47711254780402773,
+              0.45426935680909947
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": true,
+            "learned_trigger": false,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "benefit_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106107,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.1257385141795573,
+        "max_tilt_deg": 53.58081237232271,
+        "snapshot_sha256": "da71511f7a48f490abfc777840105fe9f8ce88bfa0bf9b9d1183f773dd58757e",
+        "report_sha256": "f8f52d87560cbeca528be9e107900ee65f3b5b5170afd3a5a079a0f4b39f9ea9",
+        "start_time_s": 119.2399999999035,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106107,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.2747625730218637,
+        "max_tilt_deg": 50.63692022384763,
+        "snapshot_sha256": "da71511f7a48f490abfc777840105fe9f8ce88bfa0bf9b9d1183f773dd58757e",
+        "report_sha256": "6c76dcea9f4ad11e8e808564d55ed91ef25b33ff36255d2d1a4044bbe038f440",
+        "start_time_s": 119.2399999999035,
+        "pulse_events": [
+          {
+            "t": 119.33999999990327,
+            "bare_score": -0.061245275474536905,
+            "bare_tilt_deg": 47.13962824232574,
+            "in_descent_window": true,
+            "posture_tilt_deg": 36.23,
+            "roll_deg": -8.55,
+            "pitch_deg": 35.64,
+            "angular_speed_rad_s": 1.399,
+            "root_z": 0.2308,
+            "u_m": 0.573,
+            "incumbent_score": -0.061245275474536905,
+            "incumbent_tilt_deg": 47.13962824232574,
+            "hard_run": 0,
+            "predicted_benefit": 0.47028062634010226,
+            "training_similarity": 0.9783347358875464,
+            "selector": true,
+            "policy_probs": [
+              0.07252351496235371,
+              0.4726290261710204,
+              0.4548474588666259
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": false,
+            "learned_trigger": false,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "benefit_gate",
+      "split": "development",
+      "nominal": {
+        "seed": 106114,
+        "fell": true,
+        "seconds": 5.46,
+        "progress_m": 0.6721973847191385,
+        "max_tilt_deg": 79.66851883379583,
+        "snapshot_sha256": "47731d29ea114ece8e559d043adab1f8cbe61d78608c3254c52fe8338f21a4a5",
+        "report_sha256": "d6dd58ff0a9c79a73fba6b17f1b8f39821c42f4ced1e4470550551323a6b4890",
+        "start_time_s": 117.71999999990705,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106114,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.1450026707469791,
+        "max_tilt_deg": 49.05337733559733,
+        "snapshot_sha256": "47731d29ea114ece8e559d043adab1f8cbe61d78608c3254c52fe8338f21a4a5",
+        "report_sha256": "1973a4ce32ab42760b4b2109ee9ab20650c8fe9b9d48fae3f9fcf3ba7af953bb",
+        "start_time_s": 117.71999999990705,
+        "pulse_events": [
+          {
+            "t": 117.81999999990681,
+            "bare_score": 0.07929175218512266,
+            "bare_tilt_deg": 21.60970158871102,
+            "in_descent_window": true,
+            "posture_tilt_deg": 20.42,
+            "roll_deg": 6.25,
+            "pitch_deg": 19.58,
+            "angular_speed_rad_s": 2.376,
+            "root_z": 0.2218,
+            "u_m": 0.551,
+            "incumbent_score": 0.12370523732300469,
+            "incumbent_tilt_deg": 20.41611441515912,
+            "hard_run": 0,
+            "predicted_benefit": 0.12129985363867846,
+            "training_similarity": 0.9290132368451556,
+            "selector": true,
+            "policy_probs": [
+              0.07537823964111554,
+              0.4717207875488602,
+              0.4529009728100243
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": false,
+            "learned_trigger": false,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    },
+    {
+      "variant": "benefit_gate",
+      "split": "holdout",
+      "nominal": {
+        "seed": 106103,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.0892993999114984,
+        "max_tilt_deg": 46.784144896534066,
+        "snapshot_sha256": "7c580d40eeb92697212b4f5473d3995ba529e2cb804f71aa2160a27ec43f9308",
+        "report_sha256": "6a0bd37fb7ea173ea3602cbbfe4af43d077fb31dd1488c22f9367098d302e150",
+        "start_time_s": 118.81999999990448,
+        "pulse_events": []
+      },
+      "candidate": {
+        "seed": 106103,
+        "fell": false,
+        "seconds": 9.0,
+        "progress_m": 1.0868877076527974,
+        "max_tilt_deg": 48.55211123741304,
+        "snapshot_sha256": "7c580d40eeb92697212b4f5473d3995ba529e2cb804f71aa2160a27ec43f9308",
+        "report_sha256": "1c1d0054033932dafc645a9a3f40cd037d7de9409d99d170301d6cef1c67ed16",
+        "start_time_s": 118.81999999990448,
+        "pulse_events": [
+          {
+            "t": 119.21999999990355,
+            "bare_score": -0.030660431208433522,
+            "bare_tilt_deg": 20.269587609145404,
+            "in_descent_window": true,
+            "posture_tilt_deg": 15.65,
+            "roll_deg": 0.76,
+            "pitch_deg": 15.64,
+            "angular_speed_rad_s": 2.929,
+            "root_z": 0.2225,
+            "u_m": 0.566,
+            "incumbent_score": 0.1787827378122594,
+            "incumbent_tilt_deg": 23.133185088394836,
+            "hard_run": 0,
+            "predicted_benefit": 0.8638985372440295,
+            "training_similarity": 0.90510879072412,
+            "selector": true,
+            "policy_probs": [
+              0.07517972165307475,
+              0.47234859606996543,
+              0.4524716822769599
+            ],
+            "choice": 1,
+            "choice_name": "pattern6_6t",
+            "legacy_trigger": false,
+            "learned_trigger": false,
+            "applied": true,
+            "pattern": 6,
+            "scale": -0.24,
+            "pulse_len": 6
+          }
+        ]
+      },
+      "pre_intervention_max_error": 0.0
+    }
+  ],
+  "holdout_capture_failures": [
+    {
+      "seed": 106123,
+      "captured": false,
+      "reason": "baseline ended before crest; final physics row not retained by capture v1"
+    },
+    {
+      "seed": 106124,
+      "seconds": 76.72,
+      "fell": true,
+      "fall_reason": "tilt>75",
+      "collision": false,
+      "goal_reached": false,
+      "snapshot_captured": false
+    }
+  ],
+  "promotion": false,
+  "decision": "retain frozen V8; candidates caused development regressions",
+  "next_evidence_needed": [
+    "support-foot contacts",
+    "gait phase",
+    "joint state",
+    "paired action-benefit samples across those states"
+  ]
+}

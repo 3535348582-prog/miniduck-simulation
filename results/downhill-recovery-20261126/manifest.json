@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-26",
+  "files": {
+    "docs/assets/miniduck-benefit-development-9s.mp4": {
+      "bytes": 1786618,
+      "sha256": "849dbc7ca15cd625f6e6d2630f7af9fbd49a2279af6e25cb17da26868cc6539d"
+    },
+    "docs/assets/miniduck-recovery-v2-9s.mp4": {
+      "bytes": 1575238,
+      "sha256": "7e4362777ab3d7af6df1ad92984c7a2193a6e84eea2ccaa8d16b24f2a24cea0d"
+    },
+    "docs/assets/miniduck-recovery-v3-9s.mp4": {
+      "bytes": 1731062,
+      "sha256": "49474f39e85291d1ab19dc6890d44f78dbc05551b9334174153f05640816d164"
+    },
+    "experiments/recovery_selector/replay_benefit_fit.py": {
+      "bytes": 1258,
+      "sha256": "007a2b2f0496d33c0ea356420de8cbb3f72eae95959b3c0ee9302250253b9fd3"
+    },
+    "experiments/recovery_selector/replay_fit.py": {
+      "bytes": 3068,
+      "sha256": "5e7aeab69f6bac1c747109d8fb1b0f5e5db913fbad4b993600046d849f0cfd58"
+    },
+    "experiments/recovery_selector/train_risk_gate.py": {
+      "bytes": 4584,
+      "sha256": "08748c6df3ccc282153809d1702d238f9462ef7b6d2b7b1daecb57c5596cb4e2"
+    },
+    "experiments/recovery_selector/train_static_risk_gate.py": {
+      "bytes": 4131,
+      "sha256": "6635819abd0d8bcc8a20bdd5d7e89a666e6ef37d3647bd18d580c9dd88f43f9a"
+    },
+    "README.md": {
+      "bytes": 6824,
+      "sha256": "ed2ba13f168d6414b0aaa05447e5acb2f94678d48cbd324085ea4a68112e3d49"
+    },
+    "results/downhill-recovery-20261126/benefit-model.json": {
+      "bytes": 8957,
+      "sha256": "7cecd61560fd65d870d501298592a31852a9d81551748b16de01f83b9f250d83"
+    },
+    "results/downhill-recovery-20261126/direct-training-window.json": {
+      "bytes": 27278,
+      "sha256": "dde414cc09894a4e27d9b4d01d54559c67e9a7e8ce16144c7d97302034dc0cbf"
+    },
+    "results/downhill-recovery-20261126/gate-training/106100/n9_nominal/report.json": {
+      "bytes": 32750,
+      "sha256": "015d31d9e905ae0d57f315946e3f91df410abb8336bcd4016c5fc1625867caae"
+    },
+    "results/downhill-recovery-20261126/gate-training/106104/n9_nominal/report.json": {
+      "bytes": 19032,
+      "sha256": "aff2ede7066b09f6e2ff57451c2c031172dbe2fa5ab15051be3b14c27493b27d"
+    },
+    "results/downhill-recovery-20261126/gate-training/106107/n9_nominal/report.json": {
+      "bytes": 32727,
+      "sha256": "790358e75530295b274a8be78d2c9c67b15c174fe1f3a3531cc46d053d8d7718"
+    },
+    "results/downhill-recovery-20261126/gate-training/106114/n9_nominal/report.json": {
+      "bytes": 19671,
+      "sha256": "86bcaaa66adffe173b5a1fecec6cd14cae7926fe1d27d43fcf4b89baf8fd9271"
+    },
+    "results/downhill-recovery-20261126/README.md": {
+      "bytes": 6893,
+      "sha256": "9723afd9d04a86978da2f86ce337ed594cb7ee4510b2d57319d658ccea7146a0"
+    },
+    "results/downhill-recovery-20261126/risk-gate-static.json": {
+      "bytes": 66179,
+      "sha256": "7716fb634d1c13a088c4fa9f1230c5c5d6d51362246a22fb7f78a509ddb0bcae"
+    },
+    "results/downhill-recovery-20261126/risk-gate-temporal.json": {
+      "bytes": 94813,
+      "sha256": "5cc34849a79bb738af5ebe063de0ac4decaa22d42ebc364dfba8bc74781b03fb"
+    },
+    "results/downhill-recovery-20261126/selector-v2.json": {
+      "bytes": 16558,
+      "sha256": "58958ba1df15ef77e4cce838d86b9a5186dc637418fed82c8ecf16251416cc23"
+    },
+    "results/downhill-recovery-20261126/selector-v3.json": {
+      "bytes": 19594,
+      "sha256": "dc1b25ae8d1702ea5332be447bd539f59fef7d7fdea56800b7a1e8f3da89ac99"
+    },
+    "results/downhill-recovery-20261126/v2-development-replay.json": {
+      "bytes": 2946,
+      "sha256": "e46993e39805c998fb95c34d14f16124059c587a2c10796419ef450137ddd9be"
+    },
+    "results/downhill-recovery-20261126/v2-independent-replay.json": {
+      "bytes": 2212,
+      "sha256": "d98765ce8d98bd05c6726e8065d19f029331d15cdbecc7aeeaa4743cfaff3a48"
+    },
+    "results/downhill-recovery-20261126/v3-independent-replay.json": {
+      "bytes": 4134,
+      "sha256": "27d9141d66d297e95527dbea1193498ea39d8e75194afda430d8757ac91e7954"
+    },
+    "results/downhill-recovery-20261126/v8-maze-verified.json": {
+      "bytes": 20526,
+      "sha256": "cd035c4d2a7f9d7fc03713559f5c345d7a771a6f4cd7d4f9778a498a346e882c"
+    },
+    "work/miniduck_gate_20261126/capture_holdout.py": {
+      "bytes": 6665,
+      "sha256": "48c778ba5d58b6e7871240234c2ff49e61cf97146b22657f89b010307d23ea3d"
+    },
+    "work/miniduck_gate_20261126/replay_gate.py": {
+      "bytes": 31108,
+      "sha256": "76397cdc65820dd79fca37996fbe3f2f11d600021194bb7e8708dd58b9d0145c"
+    }
+  }
+}
