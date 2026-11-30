@@ -14,9 +14,9 @@
 
 ## 录像与数据
 
-- [急弯配速完整实录，原速 16:01](../../docs/assets/steel-will-speed-complete-1x.mp4)
-- [波浪坡候选完整实录，原速 16:06](../../docs/assets/steel-will-wave-complete-1x.mp4)
-- [波谷原速对比，35 秒](../../docs/assets/steel-will-wave-paired-35s.mp4) · [过线及胜利舞，20 秒](../../docs/assets/steel-will-wave-finish-20s.mp4)
+- [在线播放急弯配速完整实录，16:01](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#speed-full) · [下载原片](../../docs/assets/steel-will-speed-complete-1x.mp4?raw=true)
+- [在线播放波浪坡候选完整实录，16:06](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#wave-full) · [下载原片](../../docs/assets/steel-will-wave-complete-1x.mp4?raw=true)
+- [在线播放波谷对比，35 秒](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#wave-comparison) · [在线播放过线及胜利舞，20 秒](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#victory-dance)
 - [42 条导航配对](merge-paired-300.json) · [就近换路](local-route-choice.json) · [55 秒整图对照](speed-full-course-146308.json)
 - [波浪坡逐起点配对](wave-paired-290.json) · [整图评测](wave-full-course.json) · [全程舞蹈及连续状态](wave-finish-149053.json)
 - [点、线及终点挡板短段验证](precision-finish-probe.json) · [短段验证脚本](../../work/miniduck_fixed_maze/steel_will_finish_probe.py)

@@ -6,9 +6,9 @@
 
 ## 完整仿真录像
 
-**最新训练更新（2026-11-30）**　[十级综合场、波浪坡和 2 cm 庆祝验收](results/steel-will-20261130/) · [完整波浪坡实录，原速 16:06](docs/assets/steel-will-wave-complete-1x.mp4)
+**最新训练更新（2026-11-30）**　[在线播放十级综合场录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html) · [波浪坡与 2 cm 庆祝验收](results/steel-will-20261130/)
 
-[在 MiniDuck 项目网页播放](https://3535348582-prog.github.io/miniduck-simulation/) · [在 GitHub 查看或下载完整 MP4](docs/assets/miniduck-maze-recovery-1x.mp4)
+[在线播放封闭迷宫录像](https://3535348582-prog.github.io/miniduck-simulation/#demo) · [下载原始 MP4](docs/assets/miniduck-maze-recovery-1x.mp4?raw=true)
 
 录像为种子 `105391` 的整次原生仿真回放，**3 分 40.56 秒，1 倍速**。从中心起步直到出口庆祝与舞后稳站均保留。橙色表示上坡，黄色表示坡顶，青色表示下坡。录像的校验值见[评测数据](results/evaluation-summary.json)。
 

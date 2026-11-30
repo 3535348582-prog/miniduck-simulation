@@ -160,6 +160,18 @@ figcaption {
 
 figcaption a { color: var(--teal); white-space: nowrap; }
 
+.recordings-main { padding-block: clamp(2rem, 6vw, 4rem) 2.7rem; }
+.recordings-title { font: 700 clamp(1.8rem, 4vw, 3rem)/1.25 var(--font); letter-spacing: 0; }
+.recordings-main > p { margin-top: .6rem; color: var(--muted); }
+.recordings-nav { margin-block: 1.2rem 1.5rem; }
+.recordings-nav a { color: var(--teal); text-decoration: underline; }
+.recordings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.25rem;
+}
+
 .results { border-top: .2rem solid var(--teal); }
 .results h2 { padding-block: .72rem; border-bottom: 1px solid var(--line); }
 .results dl > div { border-bottom: 1px solid var(--line); padding-block: .8rem .93rem; }
@@ -198,7 +210,7 @@ figcaption a { color: var(--teal); white-space: nowrap; }
 
 @media (max-width: 47rem) {
   .wrap { width: min(100% - 1.5rem, 76rem); }
-  .intro, .run-record { grid-template-columns: 1fr; }
+  .intro, .run-record, .recordings-grid { grid-template-columns: 1fr; }
   .results dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
   .criteria { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .criteria h2 { grid-column: 1 / -1; }
