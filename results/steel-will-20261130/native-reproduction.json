@@ -1,0 +1,341 @@
+{
+  "schema": "steel_will_release_reproduction_v1",
+  "source_commit": "e93acd410566f4d60dda23172dcd2c7e137e7232",
+  "execution": {
+    "python": "3.13.12",
+    "mujoco": "3.6.0",
+    "numpy": "2.4.0",
+    "backend": "native CPU MuJoCo",
+    "full_course": true,
+    "live_finish": true,
+    "max_simulation_s": 2720,
+    "policy": "frozen",
+    "prior_route_memory_loaded": true
+  },
+  "full_course_runs": [
+    {
+      "seed": 146308,
+      "variant": "reference",
+      "metrics": {
+        "arrival_s": 948.94,
+        "finish_crossing_s": 942.42,
+        "final_error_m": 0.03529039174042423,
+        "peak_tilt_deg": 45.14418128948222,
+        "fell": false,
+        "collision": false,
+        "memory_navigation_pass": true,
+        "strict_all_wall_pass": false,
+        "walls_reobserved": [
+          2,
+          14
+        ],
+        "slope_segments_passed": 16,
+        "pit_sections_passed": 2,
+        "celebration_pass": true,
+        "dance_ticks": 500,
+        "dance_duration_s": 10.0,
+        "post_dance_hold_s": 2.0,
+        "completed_s": 961.0,
+        "continuous_physics": true,
+        "navigation_and_celebration_pass": true,
+        "actor_sha256": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+        "map_source_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c"
+      },
+      "changed_metrics": {},
+      "trace_comparison": {
+        "fields": {
+          "gait": {
+            "shape": [
+              47447,
+              8
+            ],
+            "matches_archived": true
+          },
+          "memory_dance_ctrl": {
+            "shape": [
+              603,
+              10
+            ],
+            "matches_archived": true
+          },
+          "memory_dance_qpos": {
+            "shape": [
+              603,
+              17
+            ],
+            "matches_archived": true
+          },
+          "memory_dance_t": {
+            "shape": [
+              603
+            ],
+            "matches_archived": true
+          },
+          "memory_dance_tilt_deg": {
+            "shape": [
+              603
+            ],
+            "matches_archived": true
+          },
+          "memory_nav_final_state": {
+            "shape": [
+              160
+            ],
+            "matches_archived": true
+          },
+          "memory_pre_dance_state": {
+            "shape": [
+              160
+            ],
+            "matches_archived": true
+          },
+          "path": {
+            "shape": [
+              23724,
+              4
+            ],
+            "matches_archived": true
+          },
+          "phase": {
+            "shape": [
+              23724
+            ],
+            "matches_archived": true
+          },
+          "qpos": {
+            "shape": [
+              23724,
+              17
+            ],
+            "matches_archived": true
+          },
+          "ray_hits": {
+            "shape": [
+              464385,
+              2
+            ],
+            "matches_archived": true
+          },
+          "scans_at": {
+            "shape": [
+              9490,
+              2
+            ],
+            "matches_archived": true
+          },
+          "snapshot_actions": {
+            "shape": [
+              1059,
+              3,
+              10
+            ],
+            "matches_archived": true
+          },
+          "snapshot_metadata": {
+            "shape": [
+              1059,
+              9
+            ],
+            "matches_archived": true
+          },
+          "snapshot_state": {
+            "shape": [
+              1059,
+              160
+            ],
+            "matches_archived": true
+          },
+          "terminal_metrics": {
+            "shape": [
+              47447,
+              6
+            ],
+            "matches_archived": true
+          }
+        },
+        "archived_only": [],
+        "reproduced_only": [],
+        "reproduced_sha256": "8e4f1491e1d217db5168b8549ff6057c7e3ecc245490debb24c84bd4788b4c61",
+        "archived_sha256": "8e4f1491e1d217db5168b8549ff6057c7e3ecc245490debb24c84bd4788b4c61"
+      },
+      "inputs": {
+        "actor_sha256": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+        "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+        "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+        "controller_sha256": "4996d19e0061c4b6548b206c4006ceb3885295f6bf3d7c2e4bdb91c7a421ad57",
+        "script_sha256": "5c0053973c469f517c84524f29fdcd85fd2114daf7c4a482f0a5a00d2435e563",
+        "curriculum_sha256": "41b9c40ed368804258f53cda330a8c6377100f982daf904e6869504d4e65131c",
+        "recovery_sha256": "5f562d1fa6e592b79dddb88158c52fbd90d935aa7d9282de1a07f5c5e372e579"
+      },
+      "fresh_report_sha256": "a8dd67ce8b234d45feef1b9a3058f105c6a071ff6679d8800d0dd1144a76499c"
+    },
+    {
+      "seed": 149053,
+      "variant": "capture_transitions",
+      "metrics": {
+        "arrival_s": 954.14,
+        "finish_crossing_s": 947.82,
+        "final_error_m": 0.0443273744601235,
+        "peak_tilt_deg": 48.33647795161068,
+        "fell": false,
+        "collision": false,
+        "memory_navigation_pass": true,
+        "strict_all_wall_pass": false,
+        "walls_reobserved": [
+          2,
+          14
+        ],
+        "slope_segments_passed": 16,
+        "pit_sections_passed": 2,
+        "celebration_pass": true,
+        "dance_ticks": 500,
+        "dance_duration_s": 10.0,
+        "post_dance_hold_s": 2.0,
+        "completed_s": 966.1999999999999,
+        "continuous_physics": true,
+        "navigation_and_celebration_pass": true,
+        "actor_sha256": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+        "map_source_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c"
+      },
+      "changed_metrics": {},
+      "trace_comparison": {
+        "fields": {
+          "gait": {
+            "shape": [
+              47707,
+              8
+            ],
+            "matches_archived": true
+          },
+          "memory_dance_ctrl": {
+            "shape": [
+              603,
+              10
+            ],
+            "matches_archived": true
+          },
+          "memory_dance_qpos": {
+            "shape": [
+              603,
+              17
+            ],
+            "matches_archived": true
+          },
+          "memory_dance_t": {
+            "shape": [
+              603
+            ],
+            "matches_archived": true
+          },
+          "memory_dance_tilt_deg": {
+            "shape": [
+              603
+            ],
+            "matches_archived": true
+          },
+          "memory_nav_final_state": {
+            "shape": [
+              160
+            ],
+            "matches_archived": true
+          },
+          "memory_pre_dance_state": {
+            "shape": [
+              160
+            ],
+            "matches_archived": true
+          },
+          "path": {
+            "shape": [
+              23854,
+              4
+            ],
+            "matches_archived": true
+          },
+          "phase": {
+            "shape": [
+              23854
+            ],
+            "matches_archived": true
+          },
+          "qpos": {
+            "shape": [
+              23854,
+              17
+            ],
+            "matches_archived": true
+          },
+          "ray_hits": {
+            "shape": [
+              469296,
+              2
+            ],
+            "matches_archived": true
+          },
+          "scans_at": {
+            "shape": [
+              9542,
+              2
+            ],
+            "matches_archived": true
+          },
+          "snapshot_actions": {
+            "shape": [
+              1099,
+              3,
+              10
+            ],
+            "matches_archived": true
+          },
+          "snapshot_metadata": {
+            "shape": [
+              1099,
+              9
+            ],
+            "matches_archived": true
+          },
+          "snapshot_state": {
+            "shape": [
+              1099,
+              160
+            ],
+            "matches_archived": true
+          },
+          "terminal_metrics": {
+            "shape": [
+              47707,
+              6
+            ],
+            "matches_archived": true
+          }
+        },
+        "archived_only": [],
+        "reproduced_only": [],
+        "reproduced_sha256": "e12ea31d1575c26dad9709f85bbde548fa43e2b48cf1b82ac48188d49a3800f4",
+        "archived_sha256": "e12ea31d1575c26dad9709f85bbde548fa43e2b48cf1b82ac48188d49a3800f4"
+      },
+      "inputs": {
+        "actor_sha256": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+        "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+        "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+        "controller_sha256": "4996d19e0061c4b6548b206c4006ceb3885295f6bf3d7c2e4bdb91c7a421ad57",
+        "script_sha256": "5c0053973c469f517c84524f29fdcd85fd2114daf7c4a482f0a5a00d2435e563",
+        "curriculum_sha256": "41b9c40ed368804258f53cda330a8c6377100f982daf904e6869504d4e65131c",
+        "recovery_sha256": "5f562d1fa6e592b79dddb88158c52fbd90d935aa7d9282de1a07f5c5e372e579"
+      },
+      "fresh_report_sha256": "e9b0a40c4875cb392d3f40c7f02362082606dd0751f248af2d19da889ae894f8"
+    }
+  ],
+  "precision_finish_probe": {
+    "cases": 4,
+    "matches_archived_bytes": true,
+    "report_sha256": "3496e021328e2b2e5208c40fb65ab8ab65d1295f8c082ce8b20cb25665f15cd9",
+    "line_distance_m": 0.012531130853395078,
+    "line_stable_s": 3.04,
+    "line_dance_ticks": 500,
+    "point_dance_suppressed_outside_2cm": true,
+    "blocked_collision": false,
+    "blocked_dance": false,
+    "blocked_stop_event": "finish_corridor_blocked"
+  }
+}
