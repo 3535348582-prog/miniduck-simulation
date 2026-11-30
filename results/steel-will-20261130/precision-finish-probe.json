@@ -1,0 +1,149 @@
+[
+  {
+    "mode": "reference",
+    "precision": null,
+    "blocked_events": [],
+    "goal_reached": true,
+    "seconds": 13.28,
+    "final_xy": [
+      0.6713338716935097,
+      -0.023714014639351452
+    ],
+    "final_error_m": 0.03720351330720714,
+    "fell": false,
+    "collision": false,
+    "celebration": {
+      "finish_line_x_m": 0.53,
+      "finish_crossing_s": 6.859999999999999,
+      "arrival_s": 13.28,
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0,
+      "pass": true,
+      "fell": false,
+      "wall_hit": false,
+      "body_ground_hit": false,
+      "peak_tilt_deg": 36.00719226877292,
+      "amplitude": 1.7,
+      "body_height_range_m": 0.02563892883153815,
+      "max_arrival_distance_m": 0.07029905241771793,
+      "max_ctrl_delta_rad": 0.03856109563241894,
+      "dance_duration_s": 10.0,
+      "phases": {
+        "crouch_rise": 13.28,
+        "weight_sway": 14.479999999999999,
+        "alternating_steps": 16.48,
+        "three_bounces": 19.68,
+        "victory_recenter": 22.08
+      },
+      "celebration_started_s": 13.28,
+      "ended_s": 25.34
+    }
+  },
+  {
+    "mode": "point",
+    "precision": {
+      "allowed": false,
+      "mode": "point",
+      "stable_s": 0.0,
+      "required_stable_s": 3.0,
+      "position_bound_m": 0.0,
+      "endpoint_distance_m": 0.039864704191877674,
+      "distance_past_line_m": null,
+      "crossed_line": null
+    },
+    "blocked_events": [],
+    "goal_reached": true,
+    "seconds": 13.459999999999999,
+    "final_xy": [
+      0.6625311308533951,
+      -0.013611703977846137
+    ],
+    "final_error_m": 0.039864704191877674,
+    "fell": false,
+    "collision": false,
+    "celebration": null
+  },
+  {
+    "mode": "line",
+    "precision": {
+      "allowed": true,
+      "mode": "line",
+      "stable_s": 3.04,
+      "required_stable_s": 3.0,
+      "position_bound_m": 0.0,
+      "endpoint_distance_m": null,
+      "distance_past_line_m": 0.012531130853395078,
+      "crossed_line": true
+    },
+    "blocked_events": [],
+    "goal_reached": true,
+    "seconds": 13.459999999999999,
+    "final_xy": [
+      0.6625311308533951,
+      -0.013611703977846137
+    ],
+    "final_error_m": 0.039864704191877674,
+    "fell": false,
+    "collision": false,
+    "celebration": {
+      "finish_line_x_m": 0.65,
+      "finish_crossing_s": 9.66,
+      "arrival_s": 13.459999999999999,
+      "dance_ticks": 500,
+      "post_dance_hold_s": 2.0,
+      "pass": true,
+      "fell": false,
+      "wall_hit": false,
+      "body_ground_hit": false,
+      "peak_tilt_deg": 36.13862756407444,
+      "amplitude": 1.7,
+      "body_height_range_m": 0.025993329863544523,
+      "max_arrival_distance_m": 0.07248245237764854,
+      "max_ctrl_delta_rad": 0.03856109563241894,
+      "dance_duration_s": 10.0,
+      "phases": {
+        "crouch_rise": 13.459999999999999,
+        "weight_sway": 14.659999999999998,
+        "alternating_steps": 16.66,
+        "three_bounces": 19.86,
+        "victory_recenter": 22.259999999999998
+      },
+      "celebration_started_s": 13.459999999999999,
+      "ended_s": 25.52
+    }
+  },
+  {
+    "mode": "blocked",
+    "precision": {
+      "allowed": false,
+      "mode": "point",
+      "stable_s": 0.0,
+      "required_stable_s": 3.0,
+      "position_bound_m": 0.0,
+      "endpoint_distance_m": 0.5538193117433199,
+      "distance_past_line_m": null,
+      "crossed_line": null
+    },
+    "blocked_events": [
+      {
+        "event": "finish_corridor_blocked",
+        "time_s": 2.0,
+        "pose": [
+          0.14611236707701677,
+          -0.027382474600819447,
+          0.09203902705237495
+        ]
+      }
+    ],
+    "goal_reached": false,
+    "seconds": 24.0,
+    "final_xy": [
+      0.14651980479430848,
+      -0.019377914617269953
+    ],
+    "final_error_m": 0.5538193117433199,
+    "fell": false,
+    "collision": false,
+    "celebration": null
+  }
+]

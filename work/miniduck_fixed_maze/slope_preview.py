@@ -41,6 +41,7 @@ class BalancePreview:
         self.candidate_evaluations = 0
         self.extended = 0
         self.event_log = []
+        self.extra_risk = None
 
     def initialize(self):
         self.data = mujoco.MjData(A.model)
@@ -49,8 +50,8 @@ class BalancePreview:
         self.support = set(A.ground)
         self.feet = {geom: i for i, geom in enumerate(A.feet)}
 
-    def evaluate(self, command, reference, residual, horizon, rate=1., follow=0., steady_rate=1.):
-        data = self.data
+    def evaluate(self, command, reference, residual, horizon, rate=1., follow=0., steady_rate=1., scratch=None):
+        data = self.data if scratch is None else scratch
         mujoco.mj_setState(A.model, data, self.state, STATE)
         mujoco.mj_forward(A.model, data)
         branch = copy.copy(self.actor)
@@ -93,6 +94,8 @@ class BalancePreview:
                 risk += .70 * (max(0., forward_speed - forward_limit) / .10) ** 2
             risk += .50 * (max(0., abs(wrap(heading - reference)) - .12) / .52) ** 2
             risk += .55 * (max(11. - pitch, pitch - 36., 0.) / 24.) ** 2
+            if self.extra_risk is not None:
+                risk += self.extra_risk(data, c, s)
             gyro, accel = (data.sensordata[spec.adr[0]:spec.adr[0] + spec.dim[0]] for spec in self.sensors)
             branch.targets = np.asarray(data.ctrl, dtype=np.float32)
             obs = cls.build(branch, gyro, accel, command, data.qpos[A.qaddr],

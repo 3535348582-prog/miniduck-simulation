@@ -1,3 +1,9 @@
 # Keep the verified maze map bytes unchanged on Windows and Unix.
 work/miniduck_fixed_maze/map_center_exit.json -text
 *.mp4 binary
+# Preserve SHA-256 checks for the published controller snapshots and fixtures.
+results/steel-will-20261130/** -text
+work/miniduck_fixed_maze/*.py -text
+work/eval_miniduck_obstacle_frontier.py -text
+work/slope10_*.py -text
+work/slope10_final_candidate_v1_20261123/slope10_predictive_snapshots_20261123.py -text

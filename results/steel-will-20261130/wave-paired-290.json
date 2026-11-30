@@ -1,0 +1,1553 @@
+[
+  {
+    "seed": 146308,
+    "variant": "capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38881441570468,
+        1.0581550035920622
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 258.5496314931478,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 234.38000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.836556168388375,
+        0.7897522487410975
+      ],
+      "peak_tilt_deg": 43.16293830297508,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146353,
+    "variant": "capture",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 233.86,
+      "final_xy": [
+        -19.22586308728753,
+        -1.2379031681140038
+      ],
+      "peak_tilt_deg": 76.00381863151685,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.2772858625052,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.3,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.66312917878918,
+        0.9604785250056898
+      ],
+      "peak_tilt_deg": 43.57179371697441,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147481,
+    "variant": "capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38903305870216,
+        1.041155797489867
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.2064114656531,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 233.70000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.74481160443915,
+        0.8836537725276811
+      ],
+      "peak_tilt_deg": 41.589725741817816,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147487,
+    "variant": "capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 255.01243441549832,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.13683713136758,
+        1.0778187615581007
+      ],
+      "peak_tilt_deg": 47.63901847514107,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.8676795401052,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.82000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.68842579302365,
+        0.9417368637367172
+      ],
+      "peak_tilt_deg": 42.008469229244646,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147493,
+    "variant": "capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 252.76710511363711,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.670141560415052,
+        0.9380839980034176
+      ],
+      "peak_tilt_deg": 45.1206438347969,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 253.0150989585226,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 229.98000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.679461998933538,
+        0.9802474859854604
+      ],
+      "peak_tilt_deg": 43.99208741745677,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147499,
+    "variant": "capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 254.03323390602392,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.636826896661711,
+        0.9718684023627608
+      ],
+      "peak_tilt_deg": 44.48904802774673,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 253.82079306502186,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 229.98000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.663957545554307,
+        0.9299165173846051
+      ],
+      "peak_tilt_deg": 43.86997776902631,
+      "reached": false
+    }
+  },
+  {
+    "seed": 149053,
+    "variant": "capture",
+    "status": "still_failed",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": 231.50000000000003,
+      "ended_s": 254.12,
+      "final_xy": [
+        -18.417899315119005,
+        -1.092792492259018
+      ],
+      "peak_tilt_deg": 75.02784684155311,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146308,
+    "variant": "capture_exit_cap",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38881441570468,
+        1.0581550035920622
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 260.20625995087613,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 234.38000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.99265105614261,
+        0.6763779868231586
+      ],
+      "peak_tilt_deg": 43.16293830297508,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146353,
+    "variant": "capture_exit_cap",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 233.86,
+      "final_xy": [
+        -19.22586308728753,
+        -1.2379031681140038
+      ],
+      "peak_tilt_deg": 76.00381863151685,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 257.6277379031494,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.3,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.852115214163009,
+        0.8748354812386284
+      ],
+      "peak_tilt_deg": 43.57179371697441,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147481,
+    "variant": "capture_exit_cap",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38903305870216,
+        1.041155797489867
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 258.09123059752824,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 233.70000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.788134469517223,
+        0.8868153919517
+      ],
+      "peak_tilt_deg": 42.7730459907419,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147487,
+    "variant": "capture_exit_cap",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 255.01243441549832,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.13683713136758,
+        1.0778187615581007
+      ],
+      "peak_tilt_deg": 47.63901847514107,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 258.239479009355,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.82000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.846820248786644,
+        0.8775198514440771
+      ],
+      "peak_tilt_deg": 43.63456639754374,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147493,
+    "variant": "capture_exit_cap",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 252.76710511363711,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.670141560415052,
+        0.9380839980034176
+      ],
+      "peak_tilt_deg": 45.1206438347969,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 254.71160075839836,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 229.98000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.658051024747651,
+        0.9379052500896811
+      ],
+      "peak_tilt_deg": 43.99208741745677,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147499,
+    "variant": "capture_exit_cap",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 254.03323390602392,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.636826896661711,
+        0.9718684023627608
+      ],
+      "peak_tilt_deg": 44.48904802774673,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 254.58052486681538,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 229.98000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.634820626905553,
+        0.9775917854363126
+      ],
+      "peak_tilt_deg": 43.86997776902631,
+      "reached": false
+    }
+  },
+  {
+    "seed": 149053,
+    "variant": "capture_exit_cap",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 257.9888007231503,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 231.50000000000003,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.779145992833303,
+        0.8812431970036364
+      ],
+      "peak_tilt_deg": 42.26705978168143,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146308,
+    "variant": "capture_transitions",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38881441570468,
+        1.0581550035920622
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 258.3701163500589,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 234.38000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.79794077600599,
+        0.8537386217367829
+      ],
+      "peak_tilt_deg": 43.16293830297508,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146353,
+    "variant": "capture_transitions",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 233.86,
+      "final_xy": [
+        -19.22586308728753,
+        -1.2379031681140038
+      ],
+      "peak_tilt_deg": 76.00381863151685,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.12615785593187,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.3,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.659660891732088,
+        0.9629298776494407
+      ],
+      "peak_tilt_deg": 43.57179371697441,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147481,
+    "variant": "capture_transitions",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38903305870216,
+        1.041155797489867
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.7060138714309,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 233.70000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.761549987169582,
+        0.8863171930167693
+      ],
+      "peak_tilt_deg": 42.851997966566685,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147487,
+    "variant": "capture_transitions",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 255.01243441549832,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.13683713136758,
+        1.0778187615581007
+      ],
+      "peak_tilt_deg": 47.63901847514107,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.96656017546496,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.82000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.667173315332343,
+        0.9724322488070236
+      ],
+      "peak_tilt_deg": 42.90455283621755,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147493,
+    "variant": "capture_transitions",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 252.76710511363711,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.670141560415052,
+        0.9380839980034176
+      ],
+      "peak_tilt_deg": 45.1206438347969,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 253.3191683537649,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 229.98000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.670938144819354,
+        0.9547258387901464
+      ],
+      "peak_tilt_deg": 43.99208741745677,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147499,
+    "variant": "capture_transitions",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 254.03323390602392,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.636826896661711,
+        0.9718684023627608
+      ],
+      "peak_tilt_deg": 44.48904802774673,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 253.74776414387594,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 229.98000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.662582757329485,
+        0.9466770021205136
+      ],
+      "peak_tilt_deg": 43.86997776902631,
+      "reached": false
+    }
+  },
+  {
+    "seed": 149053,
+    "variant": "capture_transitions",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.2333977807783,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 231.50000000000003,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.681767424817977,
+        0.9685354742306732
+      ],
+      "peak_tilt_deg": 43.880051982705524,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146308,
+    "variant": "foot_placement",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38881441570468,
+        1.0581550035920622
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.815970110532815,
+        0.9027186048553706
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146353,
+    "variant": "foot_placement",
+    "status": "still_failed",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 233.86,
+      "final_xy": [
+        -19.22586308728753,
+        -1.2379031681140038
+      ],
+      "peak_tilt_deg": 76.00381863151685,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 233.86,
+      "final_xy": [
+        -19.22586308728753,
+        -1.2379031681140038
+      ],
+      "peak_tilt_deg": 76.00381863151685,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147481,
+    "variant": "foot_placement",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38903305870216,
+        1.041155797489867
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.849167071704588,
+        0.8385240890660767
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    }
+  },
+  {
+    "seed": 149053,
+    "variant": "foot_placement",
+    "status": "still_failed",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146308,
+    "variant": "guarded_capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38881441570468,
+        1.0581550035920622
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.815970110532815,
+        0.9027186048553706
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146353,
+    "variant": "guarded_capture",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 233.86,
+      "final_xy": [
+        -19.22586308728753,
+        -1.2379031681140038
+      ],
+      "peak_tilt_deg": 76.00381863151685,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 254.19318977692976,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.3,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.67318884305837,
+        0.9923607211226049
+      ],
+      "peak_tilt_deg": 46.46483636737041,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147481,
+    "variant": "guarded_capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38903305870216,
+        1.041155797489867
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.849167071704588,
+        0.8385240890660767
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147487,
+    "variant": "guarded_capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 255.01243441549832,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.13683713136758,
+        1.0778187615581007
+      ],
+      "peak_tilt_deg": 47.63901847514107,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 255.23749148483975,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 233.3,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.63628211807073,
+        0.9770693087110962
+      ],
+      "peak_tilt_deg": 44.84057780239661,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147493,
+    "variant": "guarded_capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 252.76710511363711,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.670141560415052,
+        0.9380839980034176
+      ],
+      "peak_tilt_deg": 45.1206438347969,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 255.31591570383205,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 230.14000000000001,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.688440588433235,
+        1.0155126708027025
+      ],
+      "peak_tilt_deg": 42.88358316120751,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147499,
+    "variant": "guarded_capture",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 254.03323390602392,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.636826896661711,
+        0.9718684023627608
+      ],
+      "peak_tilt_deg": 44.48904802774673,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 254.57252153558358,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 229.98000000000002,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.69371922877745,
+        1.0047147034979136
+      ],
+      "peak_tilt_deg": 47.041228488498106,
+      "reached": false
+    }
+  },
+  {
+    "seed": 149053,
+    "variant": "guarded_capture",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.83633477581674,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.14000000000001,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.673370602800045,
+        0.9407678430572081
+      ],
+      "peak_tilt_deg": 47.23542043561542,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146308,
+    "variant": "guarded_pace",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38881441570468,
+        1.0581550035920622
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.815970110532815,
+        0.9027186048553706
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146353,
+    "variant": "guarded_pace",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 233.86,
+      "final_xy": [
+        -19.22586308728753,
+        -1.2379031681140038
+      ],
+      "peak_tilt_deg": 76.00381863151685,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 255.88383408510123,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.22000000000003,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.673561469107097,
+        1.0145116859230836
+      ],
+      "peak_tilt_deg": 42.169052633223444,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147481,
+    "variant": "guarded_pace",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38903305870216,
+        1.041155797489867
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.85398590943953,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 235.58,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.690206246846692,
+        1.0213894459241462
+      ],
+      "peak_tilt_deg": 42.55101190836704,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147487,
+    "variant": "guarded_pace",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 255.01243441549832,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.13683713136758,
+        1.0778187615581007
+      ],
+      "peak_tilt_deg": 47.63901847514107,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.4433447908933,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 233.06,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.696873447216099,
+        0.9483129356827825
+      ],
+      "peak_tilt_deg": 43.11106848221068,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147493,
+    "variant": "guarded_pace",
+    "status": "regressed",
+    "baseline": {
+      "exit_s": 252.76710511363711,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.670141560415052,
+        0.9380839980034176
+      ],
+      "peak_tilt_deg": 45.1206438347969,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": 230.22000000000003,
+      "ended_s": 232.32000000000002,
+      "final_xy": [
+        -19.228232769607818,
+        -0.9310961316209295
+      ],
+      "peak_tilt_deg": 79.21486837429788,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147499,
+    "variant": "guarded_pace",
+    "status": "regressed",
+    "baseline": {
+      "exit_s": 254.03323390602392,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.636826896661711,
+        0.9718684023627608
+      ],
+      "peak_tilt_deg": 44.48904802774673,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": 230.94000000000003,
+      "ended_s": 240.92000000000002,
+      "final_xy": [
+        -19.27132504814998,
+        -1.1140445632566558
+      ],
+      "peak_tilt_deg": 79.58362352182542,
+      "reached": false
+    }
+  },
+  {
+    "seed": 149053,
+    "variant": "guarded_pace",
+    "status": "still_failed",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146308,
+    "variant": "pace_preview",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 257.6399269285393,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38881441570468,
+        1.0581550035920622
+      ],
+      "peak_tilt_deg": 42.816454483907584,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 257.3454579888863,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 234.34,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.724822502262597,
+        0.9164405971141355
+      ],
+      "peak_tilt_deg": 41.61992448885547,
+      "reached": false
+    }
+  },
+  {
+    "seed": 146353,
+    "variant": "pace_preview",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 233.86,
+      "final_xy": [
+        -19.22586308728753,
+        -1.2379031681140038
+      ],
+      "peak_tilt_deg": 76.00381863151685,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 254.5936284374654,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.06,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.676161659578884,
+        0.9885738155795832
+      ],
+      "peak_tilt_deg": 47.150488251839995,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147481,
+    "variant": "pace_preview",
+    "status": "regressed",
+    "baseline": {
+      "exit_s": 257.5982873255375,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.38903305870216,
+        1.041155797489867
+      ],
+      "peak_tilt_deg": 43.51038279961689,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": 233.62,
+      "ended_s": 236.3,
+      "final_xy": [
+        -19.12429659389685,
+        -0.9661036895736707
+      ],
+      "peak_tilt_deg": 75.21280077970506,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147487,
+    "variant": "pace_preview",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 255.01243441549832,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 320.0,
+      "final_xy": [
+        -13.13683713136758,
+        1.0778187615581007
+      ],
+      "peak_tilt_deg": 47.63901847514107,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 255.02231386183067,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 232.78,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.668376464503256,
+        1.0161977737773376
+      ],
+      "peak_tilt_deg": 43.607770860807804,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147493,
+    "variant": "pace_preview",
+    "status": "preserved",
+    "baseline": {
+      "exit_s": 252.76710511363711,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.670141560415052,
+        0.9380839980034176
+      ],
+      "peak_tilt_deg": 45.1206438347969,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 253.2002487405491,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 229.94000000000003,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.660370657523037,
+        0.9662943703826814
+      ],
+      "peak_tilt_deg": 47.34723553438844,
+      "reached": false
+    }
+  },
+  {
+    "seed": 147499,
+    "variant": "pace_preview",
+    "status": "regressed",
+    "baseline": {
+      "exit_s": 254.03323390602392,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": null,
+      "ended_s": 300.0,
+      "final_xy": [
+        -15.636826896661711,
+        0.9718684023627608
+      ],
+      "peak_tilt_deg": 44.48904802774673,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": 230.10000000000002,
+      "ended_s": 251.06,
+      "final_xy": [
+        -18.309740229748396,
+        -1.0830863129555417
+      ],
+      "peak_tilt_deg": 78.21231159923376,
+      "reached": false
+    }
+  },
+  {
+    "seed": 149053,
+    "variant": "pace_preview",
+    "status": "rescued",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": 256.14378708902666,
+      "fell": false,
+      "collision": false,
+      "completed": true,
+      "first_pose_change": 231.46,
+      "ended_s": 290.0,
+      "final_xy": [
+        -15.676609613932463,
+        1.0019796469431603
+      ],
+      "peak_tilt_deg": 42.386878213607154,
+      "reached": false
+    }
+  },
+  {
+    "seed": 149053,
+    "variant": "reference",
+    "status": "still_failed",
+    "baseline": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    },
+    "candidate": {
+      "exit_s": null,
+      "fell": true,
+      "collision": false,
+      "completed": false,
+      "first_pose_change": null,
+      "ended_s": 232.9,
+      "final_xy": [
+        -19.311784965847707,
+        -0.9656254380230063
+      ],
+      "peak_tilt_deg": 78.87846751621287,
+      "reached": false
+    }
+  }
+]

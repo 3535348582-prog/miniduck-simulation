@@ -1,0 +1,25 @@
+{
+  "cases": {
+    "development_crossings": [
+      146308,
+      147481
+    ],
+    "development_failures": [
+      149053,
+      146353
+    ],
+    "existing_untuned_pass_checks": [
+      147487,
+      147493,
+      147499
+    ]
+  },
+  "short_window_s": 290,
+  "start": "Native replay from same seeded pose with same road memory and same speed controller",
+  "adoption": "Rescue a previously failing physical crossing with zero loss of prior crossing before opening a full-course validation. Use actual first-wave lane exit before measuring speed.",
+  "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+  "treatment": [
+    "lateral capture-point penalty",
+    "independent hip-roll action choices"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "public_videos": [
+    {
+      "file": "docs/assets/steel-will-speed-complete-1x.mp4",
+      "sha256": "6e1512195e0b2b30994efee19ad892ca48498fc8ac37a7ff6bc94ea33d9cb492",
+      "bytes": 44421842
+    },
+    {
+      "file": "docs/assets/steel-will-wave-complete-1x.mp4",
+      "sha256": "fd0d970d56b338209494033ca56754a9f18c4d97c1605fc2d7cb8b9358ce81bc",
+      "bytes": 43008653
+    },
+    {
+      "file": "docs/assets/steel-will-wave-finish-20s.mp4",
+      "sha256": "e9d65376d4932289b7c22084332ca0b2cc48f69ab5eff669a020c79a8aeed061",
+      "bytes": 828727
+    },
+    {
+      "file": "docs/assets/steel-will-wave-paired-35s.mp4",
+      "sha256": "71e4c75cc4f17da4eeb0293f8f1da5879e1721a8671fe99d454421e038994f8e",
+      "bytes": 2610691
+    }
+  ],
+  "sources": [
+    "eval_miniduck_obstacle_frontier.py",
+    "miniduck_fixed_maze/evaluate.py",
+    "miniduck_fixed_maze/five_junction_maze.py",
+    "miniduck_fixed_maze/five_route_maze.py",
+    "miniduck_fixed_maze/heading_nav.py",
+    "miniduck_fixed_maze/slope_preview.py",
+    "miniduck_fixed_maze/steel_will.py",
+    "miniduck_fixed_maze/steel_will_clearflat_full.py",
+    "miniduck_fixed_maze/steel_will_curriculum.py",
+    "miniduck_fixed_maze/steel_will_dp6.py",
+    "miniduck_fixed_maze/steel_will_finish_probe.py",
+    "miniduck_fixed_maze/steel_will_fullcourse_audit.py",
+    "miniduck_fixed_maze/steel_will_learned_edges_probe.py",
+    "miniduck_fixed_maze/steel_will_memory_finish_live.py",
+    "miniduck_fixed_maze/steel_will_memory_native_cases.py",
+    "miniduck_fixed_maze/steel_will_memory_recheck_trial.py",
+    "miniduck_fixed_maze/steel_will_merge_experiment.py",
+    "miniduck_fixed_maze/steel_will_precision_finish.py",
+    "miniduck_fixed_maze/steel_will_recovery.py",
+    "miniduck_fixed_maze/steel_will_replay.py",
+    "miniduck_fixed_maze/steel_will_revisable_memory.py",
+    "miniduck_fixed_maze/steel_will_route_choice_ab.py",
+    "miniduck_fixed_maze/steel_will_single_full_video.py",
+    "miniduck_fixed_maze/steel_will_speed_pair_video.py",
+    "miniduck_fixed_maze/steel_will_valley_support_score.py",
+    "miniduck_fixed_maze/steel_will_valley_support_trial.py",
+    "slope10_downhill_continuation_20261123.py",
+    "slope10_final_candidate_v1_20261123/slope10_predictive_snapshots_20261123.py",
+    "slope10_finish_celebration.py",
+    "slope10_pace_sequence.py"
+  ],
+  "team_archive": {
+    "parts": 14,
+    "files": 1195,
+    "raw_traces": 102,
+    "videos": 14,
+    "bytes": 617469177
+  },
+  "source_hashes": {
+    "eval_miniduck_obstacle_frontier.py": "0374d1d38539229d9e7662403096a9e2090c72bd561d857f36d4002590ad3b06",
+    "miniduck_fixed_maze/evaluate.py": "cc111a26fa83dc13eef56e12d6c794dd20ff186622dddf8fc398b9a09ae64530",
+    "miniduck_fixed_maze/five_junction_maze.py": "cb3276a6cc459211bac2b589f56a639bd1f4be1d20605dec55d3c474f3daeb5e",
+    "miniduck_fixed_maze/five_route_maze.py": "cc6fa22921ddd67b30028ee1e3766d62a4f0a10e274841313b76ed238e655f74",
+    "miniduck_fixed_maze/heading_nav.py": "bcf8af67a2ea6db143a065817bbac4b6ff792854efe010d596af448dfd6119a9",
+    "miniduck_fixed_maze/slope_preview.py": "72dc297b639a754af3dfff156c4d92d7390a522e89c199552ac57150c158fea3",
+    "miniduck_fixed_maze/steel_will.py": "b77bad57869034f6f94dc6020ddc3800703585ca4843a8f0856755af2c272668",
+    "miniduck_fixed_maze/steel_will_clearflat_full.py": "b3a0149c6bdcb61aaa732524f02171feafb70352b0306f32af32cf57d3a515b6",
+    "miniduck_fixed_maze/steel_will_curriculum.py": "41b9c40ed368804258f53cda330a8c6377100f982daf904e6869504d4e65131c",
+    "miniduck_fixed_maze/steel_will_dp6.py": "1d6986ff2faea6823873ec01fda10ca954550a38b741e109d768de63279868aa",
+    "miniduck_fixed_maze/steel_will_finish_probe.py": "e122de769a3289976e297f9ac701fbc67f794bc230ac96c939acc719667e7977",
+    "miniduck_fixed_maze/steel_will_fullcourse_audit.py": "567bde39f5a6b2cb0ff371b460c17abd25c46a0a6a6d7ac330e2466cf952ea98",
+    "miniduck_fixed_maze/steel_will_learned_edges_probe.py": "0a7e57f26c413b4f3354b71e20c48a7321ad026960ff8ba88940b0ecb71857e4",
+    "miniduck_fixed_maze/steel_will_memory_finish_live.py": "cb7bc008c135ae6888483ae049d9ea0a9251dbf5793ce3159f80ea8471adc04f",
+    "miniduck_fixed_maze/steel_will_memory_native_cases.py": "fc000bb7f3fb081077299f3daf5e54d3923ca4798f0be0cc43e75b92ce208b77",
+    "miniduck_fixed_maze/steel_will_memory_recheck_trial.py": "550ad2cdf72ece9f80d4d78ba712db1142838f7f26ab4175a819795befa0ce08",
+    "miniduck_fixed_maze/steel_will_merge_experiment.py": "0834a6aaac844dfffac2de53faf19e14bc30dfd31b250763428d9004826d5990",
+    "miniduck_fixed_maze/steel_will_precision_finish.py": "69c2a91b983872a25dd232524c6ab39c58b6d04a6572bb9e5edc4e165baf679e",
+    "miniduck_fixed_maze/steel_will_recovery.py": "5f562d1fa6e592b79dddb88158c52fbd90d935aa7d9282de1a07f5c5e372e579",
+    "miniduck_fixed_maze/steel_will_replay.py": "18d19d6aa4f6cff828502858008aad75a7b59b4018e665c281cfd65dd65b21cc",
+    "miniduck_fixed_maze/steel_will_revisable_memory.py": "d39cecd7d0debce679217d85201a180259aa20ffcb4cce7b7554e2e900cb613c",
+    "miniduck_fixed_maze/steel_will_route_choice_ab.py": "1d013876caed4abdb5ade6a13f69f086c3f64830ba36d6bce43701fbb05c5456",
+    "miniduck_fixed_maze/steel_will_single_full_video.py": "7eff5073e7331d38365caf8fc3871cf6bc6bb88e2e534bd368f15153db7b12d4",
+    "miniduck_fixed_maze/steel_will_speed_pair_video.py": "beee76d30342563af416730851e5e7f42b5a9f6278f46377a32de5256f147fc5",
+    "miniduck_fixed_maze/steel_will_valley_support_score.py": "0865fd6bfde69d64c44b3a08aac69c9a437619c15f9fb1ef0dc97851f898758d",
+    "miniduck_fixed_maze/steel_will_valley_support_trial.py": "5c0053973c469f517c84524f29fdcd85fd2114daf7c4a482f0a5a00d2435e563",
+    "slope10_downhill_continuation_20261123.py": "5d99f6cf814400d9baec330e04924ed14d2861a30bf616630288dc24657ba7f2",
+    "slope10_final_candidate_v1_20261123/slope10_predictive_snapshots_20261123.py": "5cf8165f548d21e9e6292738f44157f1b49e8411028c2bd0730efc5bec32f232",
+    "slope10_finish_celebration.py": "4eeb02912ee9db58685945904e130f6e4e32c3b22a768d9e824317f95212f02b",
+    "slope10_pace_sequence.py": "ec36775a66892fb81893a0fec2f41d8d40f8ca63675b81eb93eb0b3a16aa0227"
+  },
+  "precision_finish_probe_sha256": "3496e021328e2b2e5208c40fb65ab8ab65d1295f8c082ce8b20cb25665f15cd9"
+}

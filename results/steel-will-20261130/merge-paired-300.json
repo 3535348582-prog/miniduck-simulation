@@ -1,0 +1,2194 @@
+{
+  "schema": "steel_will_merge_pairs_v1",
+  "limit_s": 300,
+  "code_sha256": "fb3056efefaedc4233f2ba39b55a1f4c4dc23a09007d2212bbc2f762a12af4fb",
+  "protocol_sha256": "f908ebc98ab3ef111d647ddd48aa5eeda604666e9b7b24e599d1035c2cf18ffc",
+  "scope": "Partial 300-s route experiments; raw x exit and A1 wave-corridor exit are distinct. Time gains are baseline minus candidate among co-crossers only. Adverse events are counted even when a crossing was never reached.",
+  "complete": 42,
+  "rows": [
+    {
+      "scene": "b_closed",
+      "seed": 146304,
+      "mode": "adaptive",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146304\\adaptive",
+      "status": "complete",
+      "trace_sha256": "c7fcc5536c30b8836d38d3178cbcf3b22c9ca964df0353ec2d053638ded76076",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.843366985024648,
+        -0.0015453763459344447,
+        -0.009839318860396244
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 252.67411054960536,
+      "wave_lane_exit_s": 252.67411054960536,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -14.68565530362129,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146304,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146304\\early",
+      "status": "complete",
+      "trace_sha256": "d4ba793583544601ff9e51ea7efe6ee87430a50510f6d6058b88382c9bb2bea5",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.843366985024648,
+        -0.0015453763459344447,
+        -0.009839318860396244
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 252.93283448943032,
+      "wave_lane_exit_s": 252.93283448943032,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.663783402610875,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146304,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\146304\\lead",
+      "status": "complete",
+      "trace_sha256": "6a9e7e0acae62f4d1e012717f405024c6151e0f6e8bfea0bf50952a40252bc69",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.843366985024648,
+        -0.0015453763459344447,
+        -0.009839318860396244
+      ],
+      "strict_j1_s": 190.13417047570547,
+      "wave_exit_s": 255.97177134621117,
+      "wave_lane_exit_s": 255.97177134621117,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.64927704453698,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146305,
+      "mode": "adaptive",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146305\\adaptive",
+      "status": "complete",
+      "trace_sha256": "aaa9dd053f026eb839e5e249b1e5582ebcf81e83c4155a511b2bd1dd0d7e63df",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854166519962078,
+        0.0004323388400312789,
+        -0.0029106989219639928
+      ],
+      "strict_j1_s": 196.992846257516,
+      "wave_exit_s": 262.13863694594653,
+      "wave_lane_exit_s": 262.13863694594653,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.668939193600247,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146305,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146305\\early",
+      "status": "complete",
+      "trace_sha256": "81a755623254385ba67cbd1d6f452dec212ec251d02065e423ab70bfdad06312",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854166519962078,
+        0.0004323388400312789,
+        -0.0029106989219639928
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 255.12001241820016,
+      "wave_lane_exit_s": 255.12001241820016,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.857212723580883,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146305,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\146305\\lead",
+      "status": "complete",
+      "trace_sha256": "8ff261ff175c9e6e73b3761b8738398ee2b21d3ffacb153f6290d92ae30c9df3",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854166519962078,
+        0.0004323388400312789,
+        -0.0029106989219639928
+      ],
+      "strict_j1_s": 191.6804173617211,
+      "wave_exit_s": 258.92379237515735,
+      "wave_lane_exit_s": 258.92379237515735,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -16.061934829616188,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146306,
+      "mode": "adaptive",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146306\\adaptive",
+      "status": "complete",
+      "trace_sha256": "36ad630740e186caedcfcd68008972bd4677a0bb0658f2f2d05591bf8e17d3c0",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854123919033466,
+        -0.007475122580062225,
+        -0.00536410132526846
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 262.1796299925774,
+      "wave_lane_exit_s": 262.1796299925774,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.65107994500835,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146306,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146306\\early",
+      "status": "complete",
+      "trace_sha256": "a111f1b53fb45add766151b1ca7b2e4c9a760a267efeb42052e01544f8f7fbf7",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854123919033466,
+        -0.007475122580062225,
+        -0.00536410132526846
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 256.52422034836957,
+      "wave_lane_exit_s": 256.52422034836957,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.736660674633667,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146306,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\146306\\lead",
+      "status": "complete",
+      "trace_sha256": "4ae72a68b8cfc2b66210d5b7fe09ce4065499c0ab727a0c7ec837305413c6062",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854123919033466,
+        -0.007475122580062225,
+        -0.00536410132526846
+      ],
+      "strict_j1_s": 192.69536610136583,
+      "wave_exit_s": 259.62303302909083,
+      "wave_lane_exit_s": 259.62303302909083,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.988400189033726,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146307,
+      "mode": "adaptive",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146307\\adaptive",
+      "status": "complete",
+      "trace_sha256": "9fa594b7a966bb8c561b7fd1fbaa0297b30dcd238a5ad659e8000e6cea08e286",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.85439466006865,
+        0.009909424820827026,
+        -0.015270966663362135
+      ],
+      "strict_j1_s": 197.41798055856,
+      "wave_exit_s": 264.0126975982586,
+      "wave_lane_exit_s": 264.0126975982586,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.649240449380036,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146307,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146307\\early",
+      "status": "complete",
+      "trace_sha256": "2511131192a5346d727743a410c8f18b98bfd4c8f4a124de4650257a39a0821c",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.85439466006865,
+        0.009909424820827026,
+        -0.015270966663362135
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 252.76057000273985,
+      "wave_lane_exit_s": 252.76057000273985,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.631867953070552,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146307,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\146307\\lead",
+      "status": "complete",
+      "trace_sha256": "e66a54a63c6736ec1be688e22c55be59808cc3b7466a80a9f7e06555330daa08",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.85439466006865,
+        0.009909424820827026,
+        -0.015270966663362135
+      ],
+      "strict_j1_s": 188.56675842945216,
+      "wave_exit_s": 252.6140368847858,
+      "wave_lane_exit_s": 252.6140368847858,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.682889070072871,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146308,
+      "mode": "adaptive",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146308\\adaptive",
+      "status": "complete",
+      "trace_sha256": "422bfe12a8358ef252ceca230ded5d3d3ebe2a2bae395069f529b88a10acddc9",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.845524956277913,
+        0.0032077794226227684,
+        -0.014522267962472827
+      ],
+      "strict_j1_s": 196.79002861304517,
+      "wave_exit_s": 263.6510078075678,
+      "wave_lane_exit_s": 263.6510078075678,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.662648501292303,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146308,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146308\\early",
+      "status": "complete",
+      "trace_sha256": "813773da5cb62d9e6233504a8dbc430500f582501821f568dfe6f00e89e35b05",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.845524956277913,
+        0.0032077794226227684,
+        -0.014522267962472827
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": null,
+      "wave_lane_exit_s": null,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": true,
+      "collision": false,
+      "seconds": 234.38000000000002,
+      "end_x": -19.304544469623636,
+      "branches": [],
+      "fall_reason": "tilt>75",
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146308,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\146308\\lead",
+      "status": "complete",
+      "trace_sha256": "9ba87a4b6015b799147c3069b3024eddc67737ef53f4eca74859eb79faa8eaad",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.845524956277913,
+        0.0032077794226227684,
+        -0.014522267962472827
+      ],
+      "strict_j1_s": 191.16986358856508,
+      "wave_exit_s": 257.6399269285393,
+      "wave_lane_exit_s": 257.6399269285393,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.75369253844281,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146309,
+      "mode": "adaptive",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146309\\adaptive",
+      "status": "complete",
+      "trace_sha256": "39ea91ccb7d64245f9674feaa7aa66a8ee46e1d9b7989dcc5762bbc9564a7b8e",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.856265322127495,
+        0.008569258663718795,
+        0.017579034315611388
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 258.33948798671224,
+      "wave_lane_exit_s": 258.33948798671224,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.21687337072799,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146309,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\b_closed\\146309\\early",
+      "status": "complete",
+      "trace_sha256": "7b05abd5fb809b2df1b48925943470e8f24e2dd54fafaa2909198f1527c114d5",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.856265322127495,
+        0.008569258663718795,
+        0.017579034315611388
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 253.53723581696838,
+      "wave_lane_exit_s": 253.53723581696838,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.655330420931394,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 146309,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\146309\\lead",
+      "status": "complete",
+      "trace_sha256": "7607fb4f6b642ce8dfaf84acdd52d93443bd855dfae81615b750cecdd14f8eb5",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.856265322127495,
+        0.008569258663718795,
+        0.017579034315611388
+      ],
+      "strict_j1_s": 186.71610326794558,
+      "wave_exit_s": 252.0931349093891,
+      "wave_lane_exit_s": 252.0931349093891,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.670181616152231,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147481,
+      "mode": "adaptive",
+      "folder": "level_10_codex_merge_20261130\\adaptive_300\\b_closed\\147481\\adaptive",
+      "status": "complete",
+      "trace_sha256": "fe82de13598e22c6e9a07f4576aa5869408922f4280c9fae8179233926ae05ed",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.848234673057522,
+        -0.001205742497510136,
+        0.004979079832689299
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": null,
+      "wave_lane_exit_s": null,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": true,
+      "collision": false,
+      "seconds": 226.8,
+      "end_x": -20.17398057682986,
+      "branches": [],
+      "fall_reason": "tilt>75",
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147481,
+      "mode": "early",
+      "folder": "level_10_codex_merge_20261130\\early_300\\b_closed\\147481\\early",
+      "status": "complete",
+      "trace_sha256": "fc619971db0ac5d12048d00cb9998ff64e2ba5a83755619a04d250712db04e51",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.848234673057522,
+        -0.001205742497510136,
+        0.004979079832689299
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 257.40894149130855,
+      "wave_lane_exit_s": 257.40894149130855,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.798034642985378,
+      "branches": [],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147481,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\147481\\lead",
+      "status": "complete",
+      "trace_sha256": "21d14e32b0ee192f0f4f5dac071fe49170a749c61713dc19b39e6f58ef195ba1",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.848234673057522,
+        -0.001205742497510136,
+        0.004979079832689299
+      ],
+      "strict_j1_s": 191.61762436927876,
+      "wave_exit_s": 257.5982873255375,
+      "wave_lane_exit_s": 257.5982873255375,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.82805068137849,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147487,
+      "mode": "adaptive",
+      "folder": "level_10_codex_merge_20261130\\adaptive_300\\b_closed\\147487\\adaptive",
+      "status": "complete",
+      "trace_sha256": "a8e34e087f59c2777c4ecfbfea3d27dc9c15b2935e982091f35c173e43bfc8b2",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.8494299541539,
+        -0.005820787620558098,
+        -0.014557881259678832
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 256.8463312133186,
+      "wave_lane_exit_s": 256.8463312133186,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.286516362109152,
+      "branches": [],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147487,
+      "mode": "early",
+      "folder": "level_10_codex_merge_20261130\\early_300\\b_closed\\147487\\early",
+      "status": "complete",
+      "trace_sha256": "8c013f7cd1cf6fb4a1313de1f2f912088481bf525c7850c5cf5c9ddc94caa353",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.8494299541539,
+        -0.005820787620558098,
+        -0.014557881259678832
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 258.06886821023573,
+      "wave_lane_exit_s": 258.06886821023573,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.807959153162484,
+      "branches": [],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147487,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\147487\\lead",
+      "status": "complete",
+      "trace_sha256": "83c48aeef7fb35723abf4f1b3010be577ca6a48cebb1d705a95b0c6e44112da8",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.8494299541539,
+        -0.005820787620558098,
+        -0.014557881259678832
+      ],
+      "strict_j1_s": 191.263390743756,
+      "wave_exit_s": 255.01243441549838,
+      "wave_lane_exit_s": 255.01243441549838,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.640708072704506,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147493,
+      "mode": "adaptive",
+      "folder": "level_10_codex_merge_20261130\\adaptive_300\\b_closed\\147493\\adaptive",
+      "status": "complete",
+      "trace_sha256": "83aa03b0309aa13d2bebfc60c8f9c058cbccc781965dbc9563eee99cefb7003a",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.845450996888193,
+        -0.010879924876951866,
+        0.0006838238015163451
+      ],
+      "strict_j1_s": 193.81550234180014,
+      "wave_exit_s": 259.87544186638763,
+      "wave_lane_exit_s": 259.87544186638763,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.47492404275073,
+      "branches": [],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147493,
+      "mode": "early",
+      "folder": "level_10_codex_merge_20261130\\early_300\\b_closed\\147493\\early",
+      "status": "complete",
+      "trace_sha256": "c049bf79c7fae86fc614fb77d5107900d7e3fbff6958cd8ef7e4e390d6e49e1c",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.845450996888193,
+        -0.010879924876951866,
+        0.0006838238015163451
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 253.69435685768343,
+      "wave_lane_exit_s": 253.69435685768343,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.66895318126857,
+      "branches": [],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147493,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\147493\\lead",
+      "status": "complete",
+      "trace_sha256": "aae28c218b018864103f3aec743ec510c84948b139c9d9ade921d3feedac3fa0",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.845450996888193,
+        -0.010879924876951866,
+        0.0006838238015163451
+      ],
+      "strict_j1_s": 186.91098087497298,
+      "wave_exit_s": 252.76710511363714,
+      "wave_lane_exit_s": 252.76710511363714,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.673402716673872,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147499,
+      "mode": "adaptive",
+      "folder": "level_10_codex_merge_20261130\\adaptive_300\\b_closed\\147499\\adaptive",
+      "status": "complete",
+      "trace_sha256": "5d66cb319b4c15830f64590467b3fe10ca125141d588e166b4ce6a292d488e67",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.84494077714977,
+        -0.004405483566399274,
+        -0.014598670240991025
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": 258.8062996377771,
+      "wave_lane_exit_s": 258.8062996377771,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.10419282142305,
+      "branches": [],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147499,
+      "mode": "early",
+      "folder": "level_10_codex_merge_20261130\\early_300\\b_closed\\147499\\early",
+      "status": "complete",
+      "trace_sha256": "291c42c50359d066afd623b65ad77f16b723201c0ab917f02aad7dd9d7f735e1",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.84494077714977,
+        -0.004405483566399274,
+        -0.014598670240991025
+      ],
+      "strict_j1_s": null,
+      "wave_exit_s": null,
+      "wave_lane_exit_s": null,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": true,
+      "collision": false,
+      "seconds": 239.64000000000001,
+      "end_x": -19.184190302416322,
+      "branches": [],
+      "fall_reason": "tilt>75",
+      "split": "holdout"
+    },
+    {
+      "scene": "b_closed",
+      "seed": 147499,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\b_closed\\147499\\lead",
+      "status": "complete",
+      "trace_sha256": "8b214187b8a156d43e1fdd78217357c6053c9feb3257c67de4bd03a9dbc6e106",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "4c57f93a627f42432bbd8f08af0c0ac6c6675aa5c3102672b99c82228d38a38c",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.84494077714977,
+        -0.004405483566399274,
+        -0.014598670240991025
+      ],
+      "strict_j1_s": 189.07945812556014,
+      "wave_exit_s": 254.03323390602398,
+      "wave_lane_exit_s": 254.03323390602398,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -15.641215305692084,
+      "branches": [
+        null
+      ],
+      "fall_reason": null,
+      "split": "holdout"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146304,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\a_closed\\146304\\early",
+      "status": "complete",
+      "trace_sha256": "3ffe9734886bab0885ac469274cb826ef47cd8232f9d04c1035024c98d7d14e9",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.843366985024648,
+        -0.0015453763459344447,
+        -0.009839318860396244
+      ],
+      "strict_j1_s": 113.77119091206495,
+      "wave_exit_s": 178.3689571512958,
+      "wave_lane_exit_s": 178.3689571512958,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -9.30410563011125,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146304,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\a_closed\\146304\\lead",
+      "status": "complete",
+      "trace_sha256": "3ffe9734886bab0885ac469274cb826ef47cd8232f9d04c1035024c98d7d14e9",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.843366985024648,
+        -0.0015453763459344447,
+        -0.009839318860396244
+      ],
+      "strict_j1_s": 113.77119091206495,
+      "wave_exit_s": 178.3689571512958,
+      "wave_lane_exit_s": 178.3689571512958,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -9.30410563011125,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146305,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\a_closed\\146305\\early",
+      "status": "complete",
+      "trace_sha256": "3e2425c4016f37d567a6d882f2bbb9b4c43dc1ac598a0f4b0b6d38102be9e7be",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854166519962078,
+        0.0004323388400312789,
+        -0.0029106989219639928
+      ],
+      "strict_j1_s": 117.55135038797695,
+      "wave_exit_s": 184.20689807899436,
+      "wave_lane_exit_s": 184.20689807899436,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -9.557780556389247,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146305,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\a_closed\\146305\\lead",
+      "status": "complete",
+      "trace_sha256": "3e2425c4016f37d567a6d882f2bbb9b4c43dc1ac598a0f4b0b6d38102be9e7be",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854166519962078,
+        0.0004323388400312789,
+        -0.0029106989219639928
+      ],
+      "strict_j1_s": 117.55135038797695,
+      "wave_exit_s": 184.20689807899436,
+      "wave_lane_exit_s": 184.20689807899436,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -9.557780556389247,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146306,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\a_closed\\146306\\early",
+      "status": "complete",
+      "trace_sha256": "cb3b4d1a238342aaf6d28ffd03ca201afcaa52d13a85beae3d4778e5e67c50d5",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854123919033466,
+        -0.007475122580062225,
+        -0.00536410132526846
+      ],
+      "strict_j1_s": 116.15056416235309,
+      "wave_exit_s": null,
+      "wave_lane_exit_s": null,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": true,
+      "collision": false,
+      "seconds": 149.62,
+      "end_x": -20.125083690442324,
+      "branches": [],
+      "fall_reason": "tilt>75",
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146306,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\a_closed\\146306\\lead",
+      "status": "complete",
+      "trace_sha256": "cb3b4d1a238342aaf6d28ffd03ca201afcaa52d13a85beae3d4778e5e67c50d5",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.854123919033466,
+        -0.007475122580062225,
+        -0.00536410132526846
+      ],
+      "strict_j1_s": 116.15056416235309,
+      "wave_exit_s": null,
+      "wave_lane_exit_s": null,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": true,
+      "collision": false,
+      "seconds": 149.62,
+      "end_x": -20.125083690442324,
+      "branches": [],
+      "fall_reason": "tilt>75",
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146307,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\a_closed\\146307\\early",
+      "status": "complete",
+      "trace_sha256": "d8788789574f9e87e0eaa687664a804787d52d896d2d08f6a5f22182eb64f7a8",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.85439466006865,
+        0.009909424820827026,
+        -0.015270966663362135
+      ],
+      "strict_j1_s": 117.7064038634844,
+      "wave_exit_s": 183.8435738254889,
+      "wave_lane_exit_s": 183.8435738254889,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -9.454923867076388,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146307,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\a_closed\\146307\\lead",
+      "status": "complete",
+      "trace_sha256": "d8788789574f9e87e0eaa687664a804787d52d896d2d08f6a5f22182eb64f7a8",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.85439466006865,
+        0.009909424820827026,
+        -0.015270966663362135
+      ],
+      "strict_j1_s": 117.7064038634844,
+      "wave_exit_s": 183.8435738254889,
+      "wave_lane_exit_s": 183.8435738254889,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -9.454923867076388,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146308,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\a_closed\\146308\\early",
+      "status": "complete",
+      "trace_sha256": "04618ee2215a0327a9927e5b4037032e35d9d08c799f893cd0a8a5a1dcce6922",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.845524956277913,
+        0.0032077794226227684,
+        -0.014522267962472827
+      ],
+      "strict_j1_s": 114.52436133644632,
+      "wave_exit_s": 177.62715230769638,
+      "wave_lane_exit_s": 177.62715230769638,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -9.238208556443627,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146308,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\a_closed\\146308\\lead",
+      "status": "complete",
+      "trace_sha256": "04618ee2215a0327a9927e5b4037032e35d9d08c799f893cd0a8a5a1dcce6922",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.845524956277913,
+        0.0032077794226227684,
+        -0.014522267962472827
+      ],
+      "strict_j1_s": 114.52436133644632,
+      "wave_exit_s": 177.62715230769638,
+      "wave_lane_exit_s": 177.62715230769638,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": false,
+      "collision": false,
+      "seconds": 300.0,
+      "end_x": -9.238208556443627,
+      "branches": [],
+      "fall_reason": null,
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146309,
+      "mode": "early",
+      "folder": "level_10_slip_warning_20261130\\samples\\a_closed\\146309\\early",
+      "status": "complete",
+      "trace_sha256": "dbf7956ebe4f84e3bd12d8ba8be9855fc819fb6792011dc2d173161c14184d9c",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.856265322127495,
+        0.008569258663718795,
+        0.017579034315611388
+      ],
+      "strict_j1_s": 116.9131218805011,
+      "wave_exit_s": 184.74368218546155,
+      "wave_lane_exit_s": 184.74368218546155,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": true,
+      "collision": false,
+      "seconds": 250.14000000000001,
+      "end_x": -13.075182843990458,
+      "branches": [],
+      "fall_reason": "tilt>75",
+      "split": "dev"
+    },
+    {
+      "scene": "a_closed",
+      "seed": 146309,
+      "mode": "lead",
+      "folder": "level_10_codex_merge_20261130\\lead_300\\a_closed\\146309\\lead",
+      "status": "complete",
+      "trace_sha256": "dbf7956ebe4f84e3bd12d8ba8be9855fc819fb6792011dc2d173161c14184d9c",
+      "actor": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+      "layout_sha256": "cda483fdf9c11c2f353fb6edf6dba03e8ea536a5a1de90b2fd0fb1644588a28a",
+      "memory_sha256": "34a84624d4f8477e8cd70e9d6888b433f3e9a5819e60608e6c043df64c2acbad",
+      "start": [
+        -27.856265322127495,
+        0.008569258663718795,
+        0.017579034315611388
+      ],
+      "strict_j1_s": 116.9131218805011,
+      "wave_exit_s": 184.74368218546155,
+      "wave_lane_exit_s": 184.74368218546155,
+      "goal_entry_s": null,
+      "goal_reached": false,
+      "full_pass": false,
+      "fell": true,
+      "collision": false,
+      "seconds": 250.14000000000001,
+      "end_x": -13.075182843990458,
+      "branches": [],
+      "fall_reason": "tilt>75",
+      "split": "dev"
+    }
+  ],
+  "comparisons": {
+    "b_closed_dev_early_vs_adaptive": {
+      "scene": "b_closed",
+      "baseline": "adaptive",
+      "candidate": "early",
+      "pairs": 6,
+      "expected": 6,
+      "omitted": {},
+      "same_trace": [],
+      "strict_j1_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [
+          146305,
+          146307,
+          146308
+        ],
+        "neither": [
+          146304,
+          146306,
+          146309
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "wave_exit_s": {
+        "both": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146309
+        ],
+        "candidate_only": [],
+        "baseline_only": [
+          146308
+        ],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "146304": -0.258724,
+          "146305": 7.018625,
+          "146306": 5.65541,
+          "146307": 11.252128,
+          "146309": 4.802252
+        },
+        "mean_time_saved_s": 5.693937999478379,
+        "median_time_saved_s": 5.65540964420785
+      },
+      "wave_lane_exit_s": {
+        "both": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146309
+        ],
+        "candidate_only": [],
+        "baseline_only": [
+          146308
+        ],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "146304": -0.258724,
+          "146305": 7.018625,
+          "146306": 5.65541,
+          "146307": 11.252128,
+          "146309": 4.802252
+        },
+        "mean_time_saved_s": 5.693937999478379,
+        "median_time_saved_s": 5.65540964420785
+      },
+      "goal_entry_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "fell": {
+        "both": [],
+        "candidate_only": [
+          146308
+        ],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146309
+        ]
+      },
+      "collision": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "goal_reached": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "full_pass": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      }
+    },
+    "b_closed_dev_lead_vs_adaptive": {
+      "scene": "b_closed",
+      "baseline": "adaptive",
+      "candidate": "lead",
+      "pairs": 6,
+      "expected": 6,
+      "omitted": {},
+      "same_trace": [],
+      "strict_j1_s": {
+        "both": [
+          146305,
+          146307,
+          146308
+        ],
+        "candidate_only": [
+          146304,
+          146306,
+          146309
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "146305": 5.312429,
+          "146307": 8.851222,
+          "146308": 5.620165
+        },
+        "mean_time_saved_s": 6.594605349794269,
+        "median_time_saved_s": 5.620165024480087
+      },
+      "wave_exit_s": {
+        "both": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "146304": -3.297661,
+          "146305": 3.214845,
+          "146306": 2.556597,
+          "146307": 11.398661,
+          "146308": 6.011081,
+          "146309": 6.246353
+        },
+        "mean_time_saved_s": 4.354979234582402,
+        "median_time_saved_s": 4.61296272490884
+      },
+      "wave_lane_exit_s": {
+        "both": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "146304": -3.297661,
+          "146305": 3.214845,
+          "146306": 2.556597,
+          "146307": 11.398661,
+          "146308": 6.011081,
+          "146309": 6.246353
+        },
+        "mean_time_saved_s": 4.354979234582402,
+        "median_time_saved_s": 4.61296272490884
+      },
+      "goal_entry_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "fell": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "collision": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "goal_reached": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "full_pass": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      }
+    },
+    "b_closed_dev_lead_vs_early": {
+      "scene": "b_closed",
+      "baseline": "early",
+      "candidate": "lead",
+      "pairs": 6,
+      "expected": 6,
+      "omitted": {},
+      "same_trace": [],
+      "strict_j1_s": {
+        "both": [],
+        "candidate_only": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "wave_exit_s": {
+        "both": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146309
+        ],
+        "candidate_only": [
+          146308
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "146304": -3.038937,
+          "146305": -3.80378,
+          "146306": -3.098813,
+          "146307": 0.146533,
+          "146309": 1.444101
+        },
+        "mean_time_saved_s": -1.6701790937851968,
+        "median_time_saved_s": -3.0389368567808503
+      },
+      "wave_lane_exit_s": {
+        "both": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146309
+        ],
+        "candidate_only": [
+          146308
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "146304": -3.038937,
+          "146305": -3.80378,
+          "146306": -3.098813,
+          "146307": 0.146533,
+          "146309": 1.444101
+        },
+        "mean_time_saved_s": -1.6701790937851968,
+        "median_time_saved_s": -3.0389368567808503
+      },
+      "goal_entry_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "fell": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [
+          146308
+        ],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146309
+        ]
+      },
+      "collision": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "goal_reached": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "full_pass": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      }
+    },
+    "b_closed_holdout_early_vs_adaptive": {
+      "scene": "b_closed",
+      "baseline": "adaptive",
+      "candidate": "early",
+      "pairs": 4,
+      "expected": 4,
+      "omitted": {},
+      "same_trace": [],
+      "strict_j1_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [
+          147493
+        ],
+        "neither": [
+          147481,
+          147487,
+          147499
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "wave_exit_s": {
+        "both": [
+          147487,
+          147493
+        ],
+        "candidate_only": [
+          147481
+        ],
+        "baseline_only": [
+          147499
+        ],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "147487": -1.222537,
+          "147493": 6.181085
+        },
+        "mean_time_saved_s": 2.4792740058935294,
+        "median_time_saved_s": 2.4792740058935294
+      },
+      "wave_lane_exit_s": {
+        "both": [
+          147487,
+          147493
+        ],
+        "candidate_only": [
+          147481
+        ],
+        "baseline_only": [
+          147499
+        ],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "147487": -1.222537,
+          "147493": 6.181085
+        },
+        "mean_time_saved_s": 2.4792740058935294,
+        "median_time_saved_s": 2.4792740058935294
+      },
+      "goal_entry_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "fell": {
+        "both": [],
+        "candidate_only": [
+          147499
+        ],
+        "baseline_only": [
+          147481
+        ],
+        "neither": [
+          147487,
+          147493
+        ]
+      },
+      "collision": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      },
+      "goal_reached": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      },
+      "full_pass": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      }
+    },
+    "b_closed_holdout_lead_vs_adaptive": {
+      "scene": "b_closed",
+      "baseline": "adaptive",
+      "candidate": "lead",
+      "pairs": 4,
+      "expected": 4,
+      "omitted": {},
+      "same_trace": [],
+      "strict_j1_s": {
+        "both": [
+          147493
+        ],
+        "candidate_only": [
+          147481,
+          147487,
+          147499
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "147493": 6.904521
+        },
+        "mean_time_saved_s": 6.904521466827163,
+        "median_time_saved_s": 6.904521466827163
+      },
+      "wave_exit_s": {
+        "both": [
+          147487,
+          147493,
+          147499
+        ],
+        "candidate_only": [
+          147481
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "147487": 1.833897,
+          "147493": 7.108337,
+          "147499": 4.773066
+        },
+        "mean_time_saved_s": 4.5717664274412755,
+        "median_time_saved_s": 4.773065731753121
+      },
+      "wave_lane_exit_s": {
+        "both": [
+          147487,
+          147493,
+          147499
+        ],
+        "candidate_only": [
+          147481
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "147487": 1.833897,
+          "147493": 7.108337,
+          "147499": 4.773066
+        },
+        "mean_time_saved_s": 4.5717664274412755,
+        "median_time_saved_s": 4.773065731753121
+      },
+      "goal_entry_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "fell": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [
+          147481
+        ],
+        "neither": [
+          147487,
+          147493,
+          147499
+        ]
+      },
+      "collision": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      },
+      "goal_reached": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      },
+      "full_pass": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      }
+    },
+    "b_closed_holdout_lead_vs_early": {
+      "scene": "b_closed",
+      "baseline": "early",
+      "candidate": "lead",
+      "pairs": 4,
+      "expected": 4,
+      "omitted": {},
+      "same_trace": [],
+      "strict_j1_s": {
+        "both": [],
+        "candidate_only": [
+          147481,
+          147487,
+          147493,
+          147499
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "wave_exit_s": {
+        "both": [
+          147481,
+          147487,
+          147493
+        ],
+        "candidate_only": [
+          147499
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "147481": -0.189346,
+          "147487": 3.056434,
+          "147493": 0.927252
+        },
+        "mean_time_saved_s": 1.264779901518229,
+        "median_time_saved_s": 0.9272517440462877
+      },
+      "wave_lane_exit_s": {
+        "both": [
+          147481,
+          147487,
+          147493
+        ],
+        "candidate_only": [
+          147499
+        ],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "147481": -0.189346,
+          "147487": 3.056434,
+          "147493": 0.927252
+        },
+        "mean_time_saved_s": 1.264779901518229,
+        "median_time_saved_s": 0.9272517440462877
+      },
+      "goal_entry_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "fell": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [
+          147499
+        ],
+        "neither": [
+          147481,
+          147487,
+          147493
+        ]
+      },
+      "collision": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      },
+      "goal_reached": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      },
+      "full_pass": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          147481,
+          147487,
+          147493,
+          147499
+        ]
+      }
+    },
+    "a_closed_dev_lead_vs_early": {
+      "scene": "a_closed",
+      "baseline": "early",
+      "candidate": "lead",
+      "pairs": 6,
+      "expected": 6,
+      "omitted": {},
+      "same_trace": [
+        146304,
+        146305,
+        146306,
+        146307,
+        146308,
+        146309
+      ],
+      "strict_j1_s": {
+        "both": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [],
+        "paired_time_saved_s_by_seed": {
+          "146304": 0.0,
+          "146305": 0.0,
+          "146306": 0.0,
+          "146307": 0.0,
+          "146308": 0.0,
+          "146309": 0.0
+        },
+        "mean_time_saved_s": 0.0,
+        "median_time_saved_s": 0.0
+      },
+      "wave_exit_s": {
+        "both": [
+          146304,
+          146305,
+          146307,
+          146308,
+          146309
+        ],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146306
+        ],
+        "paired_time_saved_s_by_seed": {
+          "146304": 0.0,
+          "146305": 0.0,
+          "146307": 0.0,
+          "146308": 0.0,
+          "146309": 0.0
+        },
+        "mean_time_saved_s": 0.0,
+        "median_time_saved_s": 0.0
+      },
+      "wave_lane_exit_s": {
+        "both": [
+          146304,
+          146305,
+          146307,
+          146308,
+          146309
+        ],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146306
+        ],
+        "paired_time_saved_s_by_seed": {
+          "146304": 0.0,
+          "146305": 0.0,
+          "146307": 0.0,
+          "146308": 0.0,
+          "146309": 0.0
+        },
+        "mean_time_saved_s": 0.0,
+        "median_time_saved_s": 0.0
+      },
+      "goal_entry_s": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ],
+        "paired_time_saved_s_by_seed": {},
+        "mean_time_saved_s": null,
+        "median_time_saved_s": null
+      },
+      "fell": {
+        "both": [
+          146306,
+          146309
+        ],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146307,
+          146308
+        ]
+      },
+      "collision": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "goal_reached": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      },
+      "full_pass": {
+        "both": [],
+        "candidate_only": [],
+        "baseline_only": [],
+        "neither": [
+          146304,
+          146305,
+          146306,
+          146307,
+          146308,
+          146309
+        ]
+      }
+    }
+  }
+}

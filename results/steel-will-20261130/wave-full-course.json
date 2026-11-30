@@ -1,0 +1,314 @@
+[
+  {
+    "seed": 146308,
+    "variant": "capture_exit_cap",
+    "seconds": 329.12,
+    "finish_error_m": 40.548221088868296,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 80.90511930894468,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      -13.314448160455054,
+      1.0567619406115265
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149053,
+    "variant": "capture_exit_cap",
+    "seconds": 585.26,
+    "finish_error_m": 24.079914028477685,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 76.31133023613903,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      3.16868960420553,
+      1.1733404723375338
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 146308,
+    "variant": "capture_transitions",
+    "seconds": 323.3,
+    "finish_error_m": 40.35745949875782,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 76.06684878366296,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      -13.123635956657097,
+      1.0562078349464143
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149053,
+    "variant": "capture_transitions",
+    "seconds": 954.14,
+    "finish_error_m": 0.0443273744601235,
+    "settle_s": 3.04,
+    "peak_tilt_deg": 48.33647795161068,
+    "arrival": true,
+    "fell": false,
+    "collision": false,
+    "final_xy": [
+      27.1811851510339,
+      -0.02140849425501541
+    ],
+    "navigation_pass": true,
+    "dance_ticks": 500,
+    "hold_s": 2.0,
+    "combined_pass": true,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149071,
+    "variant": "capture_transitions",
+    "seconds": 377.94,
+    "finish_error_m": 36.73687931995197,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 78.20373221515524,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      -9.501172517110355,
+      -1.074146701961015
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149123,
+    "variant": "capture_transitions",
+    "seconds": 589.02,
+    "finish_error_m": 23.89988005769002,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 75.165968816931,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      3.344781807201552,
+      1.0854598188027083
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 146308,
+    "variant": "guarded_capture",
+    "seconds": 953.52,
+    "finish_error_m": 0.0434209114061471,
+    "settle_s": 3.04,
+    "peak_tilt_deg": 45.617976260033146,
+    "arrival": true,
+    "fell": false,
+    "collision": false,
+    "final_xy": [
+      27.184769206484848,
+      -0.025380440020481995
+    ],
+    "navigation_pass": true,
+    "dance_ticks": 500,
+    "hold_s": 2.0,
+    "combined_pass": true,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149053,
+    "variant": "guarded_capture",
+    "seconds": 391.5,
+    "finish_error_m": 35.91474138057047,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 78.48162713481358,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      -8.678425460026011,
+      -1.0824499638399434
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149071,
+    "variant": "guarded_capture",
+    "seconds": 379.96,
+    "finish_error_m": 36.710621701838136,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 81.79155559644424,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      -9.474949929457718,
+      -1.0725648745227916
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149123,
+    "variant": "guarded_capture",
+    "seconds": 818.78,
+    "finish_error_m": 9.000720562839264,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 76.36148399727834,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      18.27144328757837,
+      0.9676277253631088
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149053,
+    "variant": "pace_preview",
+    "seconds": 320.14,
+    "finish_error_m": 40.30361934479263,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 76.78663664523808,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      -13.069150984748246,
+      1.0798357366293148
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149071,
+    "variant": "reference",
+    "seconds": 379.96,
+    "finish_error_m": 36.710621701838136,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 81.79155559644424,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      -9.474949929457718,
+      -1.0725648745227916
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  },
+  {
+    "seed": 149123,
+    "variant": "reference",
+    "seconds": 406.03999999999996,
+    "finish_error_m": 35.71157754426833,
+    "settle_s": 0.0,
+    "peak_tilt_deg": 81.02411770315877,
+    "arrival": false,
+    "fell": true,
+    "collision": false,
+    "final_xy": [
+      -8.4761927542147,
+      -1.0481381370028735
+    ],
+    "navigation_pass": false,
+    "dance_ticks": 0,
+    "hold_s": 0.0,
+    "combined_pass": false,
+    "original_all_walls_pass": false,
+    "walls": [
+      2,
+      14
+    ]
+  }
+]

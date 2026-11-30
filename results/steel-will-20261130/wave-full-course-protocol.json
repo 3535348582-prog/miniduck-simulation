@@ -1,0 +1,11 @@
+{
+  "new_seeds": [
+    149071,
+    149123
+  ],
+  "map": "B-closed",
+  "eligibility": "Short window must rescue >=1 prior wave failure and pass all paired previously crossing cases specified in the protocol",
+  "horizon_s": 2720,
+  "course": "Native physical goal, full slope and mandatory-pit coverage, separate wall audit and real finish",
+  "no_hyperparameter_adjustment_on_these_seeds": true
+}

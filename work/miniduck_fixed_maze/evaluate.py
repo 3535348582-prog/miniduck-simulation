@@ -14,7 +14,6 @@ HERE = Path(__file__).resolve().parent
 WORK = HERE.parent
 INVOCATION_DIR = Path.cwd()
 os.environ.setdefault("MINIDUCK_ROOT", str(WORK / "miniduck_native_gate_20261123"))
-os.environ.setdefault("MINIDUCK_TRAINING", str(WORK.parent / "miniducktraining_classroom"))
 os.environ.setdefault("MINIDUCK_ASSET_ROOT", os.environ["MINIDUCK_TRAINING"])
 os.environ.setdefault("MINIDUCK_XML_DIR", str(Path(os.environ["MINIDUCK_TRAINING"])
                       / "training/adapted/playground/open_duck_mini_v2/xmls"))
@@ -91,7 +90,8 @@ def add_rough_ground(spec, config):
     floor.pos[2] -= .035
     floor.contype = floor.conaffinity = 0
     spec.worldbody.add_geom(name="rough_ground", type=mujoco.mjtGeom.mjGEOM_HFIELD,
-                           hfieldname="rough_ground_asset", pos=[(x1 + x0) / 2, (y1 + y0) / 2, 0.],
+                           hfieldname="rough_ground_asset",
+                           pos=[(x1 + x0) / 2, (y1 + y0) / 2, config.get("z_offset_m", 0.)],
                            group=3, contype=1, conaffinity=1, friction=[.78, .02, .01],
                            rgba=[.47, .55, .47, 1.])
 
