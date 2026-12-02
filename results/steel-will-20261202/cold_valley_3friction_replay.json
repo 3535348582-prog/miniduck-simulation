@@ -1,0 +1,579 @@
+[
+  {
+    "clock": 403.82,
+    "ratio": 0.92,
+    "feedback": false,
+    "seconds": 7.26,
+    "passed": false,
+    "end_x": -8.61771873812352,
+    "failed": true,
+    "peak": 84.6494125324078,
+    "side": 0.05763813457333189,
+    "corrections": []
+  },
+  {
+    "clock": 403.82,
+    "ratio": 0.92,
+    "feedback": true,
+    "seconds": 9.3,
+    "passed": true,
+    "end_x": -8.25989035893383,
+    "failed": false,
+    "peak": 40.78669294984305,
+    "side": 0.06674065260559692,
+    "corrections": [
+      [
+        5.52,
+        "hip_knee_+0.20"
+      ],
+      [
+        5.88,
+        "hips_+0.20"
+      ],
+      [
+        6.24,
+        "left_leg_-0.20"
+      ],
+      [
+        6.36,
+        "hip_knee_+0.20"
+      ],
+      [
+        6.6,
+        "right_leg_-0.20"
+      ],
+      [
+        7.32,
+        "knees_-0.20"
+      ],
+      [
+        7.44,
+        "hip_ankle_+0.20"
+      ],
+      [
+        7.68,
+        "roll_+0.24"
+      ],
+      [
+        7.8,
+        "knees_+0.20"
+      ],
+      [
+        8.04,
+        "ankles_+0.20"
+      ]
+    ]
+  },
+  {
+    "clock": 403.82,
+    "ratio": 1.0,
+    "feedback": false,
+    "seconds": 7.34,
+    "passed": false,
+    "end_x": -8.6347749351048,
+    "failed": true,
+    "peak": 84.0357693737953,
+    "side": 0.06499039064649015,
+    "corrections": []
+  },
+  {
+    "clock": 403.82,
+    "ratio": 1.0,
+    "feedback": true,
+    "seconds": 9.42,
+    "passed": true,
+    "end_x": -8.25833474111596,
+    "failed": false,
+    "peak": 40.78695963949952,
+    "side": 0.07463136756065203,
+    "corrections": [
+      [
+        5.4,
+        "knees_+0.20"
+      ],
+      [
+        5.76,
+        "right_leg_-0.20"
+      ],
+      [
+        6.24,
+        "hip_knee_+0.20"
+      ],
+      [
+        6.36,
+        "hip_knee_+0.20"
+      ],
+      [
+        6.72,
+        "hips_+0.20"
+      ],
+      [
+        7.2,
+        "hips_-0.20"
+      ],
+      [
+        7.32,
+        "roll_+0.24"
+      ],
+      [
+        7.44,
+        "right_leg_-0.20"
+      ],
+      [
+        7.56,
+        "knees_+0.20"
+      ],
+      [
+        7.8,
+        "hips_-0.20"
+      ]
+    ]
+  },
+  {
+    "clock": 403.82,
+    "ratio": 0.9,
+    "feedback": false,
+    "seconds": 7.38,
+    "passed": false,
+    "end_x": -8.598755744610479,
+    "failed": true,
+    "peak": 75.97678483920178,
+    "side": 0.06096039685011978,
+    "corrections": []
+  },
+  {
+    "clock": 403.82,
+    "ratio": 0.9,
+    "feedback": true,
+    "seconds": 9.9,
+    "passed": true,
+    "end_x": -8.259673349496618,
+    "failed": false,
+    "peak": 40.786329468184356,
+    "side": 0.06895411598443135,
+    "corrections": [
+      [
+        5.76,
+        "right_leg_-0.20"
+      ],
+      [
+        6.6,
+        "right_leg_-0.20"
+      ],
+      [
+        7.08,
+        "right_leg_+0.20"
+      ],
+      [
+        7.32,
+        "cross_roll_+0.24"
+      ],
+      [
+        7.44,
+        "knees_-0.20"
+      ],
+      [
+        7.92,
+        "right_leg_+0.20"
+      ],
+      [
+        8.16,
+        "ankles_+0.20"
+      ],
+      [
+        8.28,
+        "right_leg_-0.20"
+      ],
+      [
+        9.0,
+        "right_leg_-0.20"
+      ],
+      [
+        9.12,
+        "hips_+0.20"
+      ]
+    ]
+  },
+  {
+    "clock": 404.22,
+    "ratio": 0.92,
+    "feedback": false,
+    "seconds": 6.5,
+    "passed": false,
+    "end_x": -8.615644823286035,
+    "failed": true,
+    "peak": 79.55954689075558,
+    "side": 0.0978696855148673,
+    "corrections": []
+  },
+  {
+    "clock": 404.22,
+    "ratio": 0.92,
+    "feedback": true,
+    "seconds": 9.3,
+    "passed": false,
+    "end_x": -8.509610449700704,
+    "failed": true,
+    "peak": 81.64078467939768,
+    "side": 0.12113508614239676,
+    "corrections": [
+      [
+        4.92,
+        "cross_roll_+0.24"
+      ],
+      [
+        5.52,
+        "right_leg_+0.20"
+      ],
+      [
+        6.12,
+        "cross_roll_-0.24"
+      ],
+      [
+        6.24,
+        "hips_+0.20"
+      ],
+      [
+        6.48,
+        "ankles_+0.20"
+      ],
+      [
+        6.6,
+        "left_leg_-0.20"
+      ],
+      [
+        6.84,
+        "hip_knee_+0.20"
+      ],
+      [
+        7.2,
+        "hip_ankle_+0.20"
+      ]
+    ]
+  },
+  {
+    "clock": 404.22,
+    "ratio": 1.0,
+    "feedback": false,
+    "seconds": 6.28,
+    "passed": false,
+    "end_x": -8.622389172702853,
+    "failed": true,
+    "peak": 82.97019894768982,
+    "side": 0.10123937509982417,
+    "corrections": []
+  },
+  {
+    "clock": 404.22,
+    "ratio": 1.0,
+    "feedback": true,
+    "seconds": 9.42,
+    "passed": true,
+    "end_x": -8.25850935852509,
+    "failed": false,
+    "peak": 40.160338211993206,
+    "side": 0.13297694265473936,
+    "corrections": [
+      [
+        0.12,
+        "left_leg_-0.20"
+      ],
+      [
+        4.44,
+        "ankles_-0.20"
+      ],
+      [
+        4.8,
+        "cross_roll_+0.24"
+      ],
+      [
+        5.4,
+        "hip_ankle_+0.20"
+      ],
+      [
+        5.52,
+        "right_leg_-0.20"
+      ],
+      [
+        5.88,
+        "ankles_-0.20"
+      ],
+      [
+        6.6,
+        "left_leg_-0.20"
+      ],
+      [
+        6.72,
+        "left_leg_+0.20"
+      ],
+      [
+        6.96,
+        "knees_+0.20"
+      ],
+      [
+        7.68,
+        "cross_roll_+0.24"
+      ]
+    ]
+  },
+  {
+    "clock": 404.22,
+    "ratio": 0.9,
+    "feedback": false,
+    "seconds": 6.96,
+    "passed": false,
+    "end_x": -8.602234143893227,
+    "failed": true,
+    "peak": 76.54145122517832,
+    "side": 0.08705242779029687,
+    "corrections": []
+  },
+  {
+    "clock": 404.22,
+    "ratio": 0.9,
+    "feedback": true,
+    "seconds": 9.02,
+    "passed": true,
+    "end_x": -8.259404895812374,
+    "failed": false,
+    "peak": 40.21645219779286,
+    "side": 0.1326285328012331,
+    "corrections": [
+      [
+        0.24,
+        "left_leg_+0.20"
+      ],
+      [
+        4.32,
+        "hips_+0.20"
+      ],
+      [
+        5.52,
+        "left_leg_+0.20"
+      ],
+      [
+        6.24,
+        "right_leg_-0.20"
+      ],
+      [
+        6.84,
+        "left_leg_-0.20"
+      ],
+      [
+        6.96,
+        "left_leg_+0.20"
+      ],
+      [
+        7.08,
+        "knees_+0.20"
+      ],
+      [
+        7.2,
+        "hip_ankle_+0.20"
+      ],
+      [
+        7.68,
+        "knees_-0.20"
+      ],
+      [
+        7.92,
+        "knees_+0.20"
+      ]
+    ]
+  },
+  {
+    "clock": 404.42,
+    "ratio": 0.92,
+    "feedback": false,
+    "seconds": 6.22,
+    "passed": false,
+    "end_x": -8.604687476134156,
+    "failed": true,
+    "peak": 79.2942022028092,
+    "side": 0.07128543983861446,
+    "corrections": []
+  },
+  {
+    "clock": 404.42,
+    "ratio": 0.92,
+    "feedback": true,
+    "seconds": 9.42,
+    "passed": true,
+    "end_x": -8.259521308030093,
+    "failed": false,
+    "peak": 39.20471991066458,
+    "side": 0.08352527940157595,
+    "corrections": [
+      [
+        4.8,
+        "knees_+0.20"
+      ],
+      [
+        5.28,
+        "knees_-0.20"
+      ],
+      [
+        5.4,
+        "hip_ankle_+0.20"
+      ],
+      [
+        6.12,
+        "cross_roll_-0.24"
+      ],
+      [
+        6.48,
+        "hip_knee_-0.20"
+      ],
+      [
+        6.6,
+        "right_leg_+0.20"
+      ],
+      [
+        6.84,
+        "hip_knee_-0.20"
+      ],
+      [
+        6.96,
+        "ankles_+0.20"
+      ],
+      [
+        7.08,
+        "cross_roll_+0.24"
+      ],
+      [
+        7.44,
+        "knees_-0.20"
+      ]
+    ]
+  },
+  {
+    "clock": 404.42,
+    "ratio": 1.0,
+    "feedback": false,
+    "seconds": 6.140000000000001,
+    "passed": false,
+    "end_x": -8.617807296115455,
+    "failed": true,
+    "peak": 80.95383163703448,
+    "side": 0.06364759995906266,
+    "corrections": []
+  },
+  {
+    "clock": 404.42,
+    "ratio": 1.0,
+    "feedback": true,
+    "seconds": 9.24,
+    "passed": true,
+    "end_x": -8.259719633249064,
+    "failed": false,
+    "peak": 39.40357750108363,
+    "side": 0.09045758720053376,
+    "corrections": [
+      [
+        4.56,
+        "right_leg_+0.20"
+      ],
+      [
+        5.28,
+        "hip_knee_+0.20"
+      ],
+      [
+        6.0,
+        "hip_knee_-0.20"
+      ],
+      [
+        6.6,
+        "cross_roll_-0.24"
+      ],
+      [
+        6.84,
+        "cross_roll_-0.24"
+      ],
+      [
+        6.96,
+        "roll_+0.24"
+      ],
+      [
+        7.32,
+        "knees_-0.20"
+      ],
+      [
+        7.68,
+        "left_leg_+0.20"
+      ],
+      [
+        7.8,
+        "hips_+0.20"
+      ],
+      [
+        8.28,
+        "cross_roll_+0.24"
+      ]
+    ]
+  },
+  {
+    "clock": 404.42,
+    "ratio": 0.9,
+    "feedback": false,
+    "seconds": 8.3,
+    "passed": false,
+    "end_x": -8.588454010720023,
+    "failed": true,
+    "peak": 82.52839253515961,
+    "side": 0.06952757472838411,
+    "corrections": []
+  },
+  {
+    "clock": 404.42,
+    "ratio": 0.9,
+    "feedback": true,
+    "seconds": 10.040000000000001,
+    "passed": true,
+    "end_x": -8.259814937145425,
+    "failed": false,
+    "peak": 39.19757242723517,
+    "side": 0.10066086160812682,
+    "corrections": [
+      [
+        4.8,
+        "knees_-0.20"
+      ],
+      [
+        5.52,
+        "roll_+0.24"
+      ],
+      [
+        5.64,
+        "roll_-0.24"
+      ],
+      [
+        6.0,
+        "cross_roll_-0.24"
+      ],
+      [
+        6.12,
+        "right_leg_-0.20"
+      ],
+      [
+        6.36,
+        "left_leg_-0.20"
+      ],
+      [
+        6.6,
+        "knees_-0.20"
+      ],
+      [
+        7.08,
+        "cross_roll_+0.24"
+      ],
+      [
+        7.2,
+        "cross_roll_+0.24"
+      ],
+      [
+        7.68,
+        "roll_-0.24"
+      ]
+    ]
+  }
+]

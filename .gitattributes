@@ -3,6 +3,8 @@ work/miniduck_fixed_maze/map_center_exit.json -text
 *.mp4 binary
 # Preserve SHA-256 checks for the published controller snapshots and fixtures.
 results/steel-will-20261130/** -text
+results/steel-will-20261202/** -text
+work/steel_will_cold_start_20261202/** -text
 work/miniduck_fixed_maze/*.py -text
 work/eval_miniduck_obstacle_frontier.py -text
 work/slope10_*.py -text

@@ -1,0 +1,21 @@
+{
+  "condition": "sliding90",
+  "mujoco": "3.6.0",
+  "physics_step_s": 0.002,
+  "source_sha256": "0bcf4f117597085244562a1d7679a911bba70c1c1ee082f8a9d3e97b68798ec1",
+  "geom_sliding": {
+    "rough_ground": [
+      0.78,
+      0.7176
+    ],
+    "left_foot_bottom_tpu": [
+      1.0,
+      0.92
+    ],
+    "right_foot_bottom_tpu": [
+      1.0,
+      0.92
+    ]
+  },
+  "explicit_pair_ids": []
+}

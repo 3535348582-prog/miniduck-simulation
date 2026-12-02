@@ -6,7 +6,9 @@
 
 ## 完整仿真录像
 
-**最新训练更新（2026-11-30）**　[在线播放十级综合场录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html) · [波浪坡与 2 cm 庆祝验收](results/steel-will-20261130/)
+**最新训练更新（2026-12-02）**　[空路线记忆整程结果与复跑](results/steel-will-20261202/) · [完整原速录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#cold-complete) · [下载 MP4](docs/assets/steel-will-cold-complete-1x.mp4?raw=true)
+
+[上一轮波浪坡与 2 cm 庆祝验收](results/steel-will-20261130/)
 
 [在线播放封闭迷宫录像](https://3535348582-prog.github.io/miniduck-simulation/#demo) · [下载原始 MP4](docs/assets/miniduck-maze-recovery-1x.mp4?raw=true)
 

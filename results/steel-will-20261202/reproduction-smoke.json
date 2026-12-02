@@ -1,0 +1,30 @@
+{
+  "mode": "235 simulated seconds from start with the team runtime ZIP",
+  "seed": 610107,
+  "matched_rows": {
+    "path": 5875,
+    "qpos": 5875,
+    "gait": 11750,
+    "phase": 5875
+  },
+  "exact_prefix_arrays": {
+    "path": true,
+    "qpos": true,
+    "gait": true,
+    "phase": true
+  },
+  "physics": {
+    "rough_ground": [
+      0.78,
+      0.7176
+    ],
+    "left_foot_bottom_tpu": [
+      1.0,
+      0.92
+    ],
+    "right_foot_bottom_tpu": [
+      1.0,
+      0.92
+    ]
+  }
+}
