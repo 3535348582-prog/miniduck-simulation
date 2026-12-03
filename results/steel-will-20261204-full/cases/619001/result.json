@@ -1,0 +1,279 @@
+{
+  "scope": "full",
+  "seed": 619001,
+  "mode": "predict",
+  "barrier": false,
+  "every_tick_brake_prediction": true,
+  "actor_sha256": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+  "layout_sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+  "runner_sha256": "3f6628a415112f3b6e4860c89153a90bd20d7b3fd12d5b80cc0c0803a5eb4f29",
+  "stop_s": 1222.42,
+  "goal_reached": true,
+  "final_xy": [
+    27.15816485618447,
+    -0.026898350563411205
+  ],
+  "final_line_depth_m": 0.008164856184471603,
+  "precision": {
+    "allowed": true,
+    "mode": "line",
+    "stable_s": 3.04,
+    "required_stable_s": 3.0,
+    "position_bound_m": 0.0,
+    "endpoint_distance_m": null,
+    "distance_past_line_m": 0.008164856184471603,
+    "crossed_line": true
+  },
+  "collision": false,
+  "fell": false,
+  "finish_events": [
+    {
+      "event": "line_brake_forecast",
+      "time_s": 1218.82,
+      "pose": [
+        27.15928589351851,
+        0.008614672404150555,
+        0.005290603300370057
+      ],
+      "forecast_depth_m": 0.0050657226444990044,
+      "forecast_stable_s": 3.0,
+      "forecast_sample_s": 1222.3600000000001,
+      "friction_hypotheses": [
+        1.0,
+        0.92,
+        0.9
+      ]
+    }
+  ],
+  "dance": {
+    "finish_line_x_m": 27.15,
+    "finish_crossing_s": 1218.66,
+    "arrival_s": 1222.42,
+    "dance_ticks": 500,
+    "post_dance_hold_s": 2.0,
+    "pass": true,
+    "fell": false,
+    "wall_hit": false,
+    "body_ground_hit": false,
+    "peak_tilt_deg": 33.2315706316403,
+    "amplitude": 1.7,
+    "body_height_range_m": 0.02878847997632894,
+    "max_arrival_distance_m": 0.07497660143525504,
+    "max_ctrl_delta_rad": 0.03856109563241894,
+    "dance_duration_s": 10.0,
+    "phases": {
+      "crouch_rise": 1222.42,
+      "weight_sway": 1223.6200000000001,
+      "alternating_steps": 1225.6200000000001,
+      "three_bounces": 1228.8200000000002,
+      "victory_recenter": 1231.22
+    },
+    "celebration_started_s": 1222.42,
+    "ended_s": 1234.48,
+    "amplitude_selection": {
+      "requested": 1.7,
+      "selected": 1.7,
+      "previews": [
+        {
+          "amplitude": 1.7,
+          "pass": true,
+          "dance_ticks": 500,
+          "peak_tilt_deg": 33.2315706316403,
+          "post_dance_hold_s": 2.0,
+          "max_arrival_distance_m": 0.07497660143525504
+        }
+      ]
+    }
+  },
+  "continuous_physics": {
+    "same_live_mjdata": true,
+    "same_live_model": true,
+    "nav_integration_sha256": "ca4e2bc4ae4d9ff4c80d820c32d340144f3cffa03ab6dcdee88601035109e4b8",
+    "first_step_input_integration_sha256": "ca4e2bc4ae4d9ff4c80d820c32d340144f3cffa03ab6dcdee88601035109e4b8",
+    "nav_physics_time_s": 1222.4199999849175,
+    "pre_dance_physics_time_s": 1222.4199999849175,
+    "end_physics_time_s": 1234.4799999846323,
+    "physics_samples": 603,
+    "max_interval_error_s": 4.729376612555569e-13,
+    "elapsed_s": 12.059999999714819,
+    "clock_contiguous": true
+  },
+  "full_route_and_dance_pass": true,
+  "navigation_audit": {
+    "original_strict_navigation": false,
+    "original_strict_run_passed": false,
+    "memory_assisted_route_completed": true,
+    "crossed_finish": true,
+    "required_slopes": [
+      "1:0:up",
+      "1:1:down",
+      "1:2:up",
+      "1:3:down",
+      "3:0:up",
+      "3:1:down",
+      "3:2:up",
+      "3:3:down",
+      "5:0:up",
+      "5:1:down",
+      "5:2:up",
+      "5:3:down",
+      "8:0:up",
+      "8:2:down",
+      "9:0:up",
+      "9:2:down"
+    ],
+    "supported_slopes": [
+      "1:0:up",
+      "1:1:down",
+      "1:2:up",
+      "1:3:down",
+      "3:0:up",
+      "3:1:down",
+      "3:2:up",
+      "3:3:down",
+      "5:0:up",
+      "5:1:down",
+      "5:2:up",
+      "5:3:down",
+      "8:0:up",
+      "8:2:down",
+      "9:0:up",
+      "9:2:down"
+    ],
+    "required_pits": [
+      "shallow_depression_2",
+      "shallow_depression_8"
+    ],
+    "supported_pits": [
+      "shallow_depression_2",
+      "shallow_depression_8"
+    ],
+    "obstacle_events_consistent": true,
+    "actual_walls": [
+      [
+        "A2_cross",
+        "A2_exit"
+      ],
+      [
+        "A5_cross",
+        "A5_exit"
+      ],
+      [
+        "A8_cross",
+        "A8_exit"
+      ],
+      [
+        "B0_cross",
+        "B0_exit"
+      ],
+      [
+        "C0_cross",
+        "C0_exit"
+      ],
+      [
+        "C1_cross",
+        "C1_exit"
+      ],
+      [
+        "C2_cross",
+        "C2_exit"
+      ],
+      [
+        "C3_cross",
+        "C3_exit"
+      ],
+      [
+        "C4_cross",
+        "C4_exit"
+      ],
+      [
+        "C5_cross",
+        "C5_exit"
+      ],
+      [
+        "C6_cross",
+        "C6_exit"
+      ],
+      [
+        "C7_cross",
+        "C7_exit"
+      ],
+      [
+        "C8_cross",
+        "C8_exit"
+      ],
+      [
+        "C9_cross",
+        "C9_exit"
+      ]
+    ],
+    "reobserved_or_newly_detected": [
+      [
+        "A2_cross",
+        "A2_exit"
+      ],
+      [
+        "A5_cross",
+        "A5_exit"
+      ],
+      [
+        "A8_cross",
+        "A8_exit"
+      ],
+      [
+        "C0_cross",
+        "C0_exit"
+      ],
+      [
+        "C1_cross",
+        "C1_exit"
+      ]
+    ],
+    "unobserved_prior_walls_on_layout": [],
+    "unobserved_without_prior": [
+      [
+        "B0_cross",
+        "B0_exit"
+      ],
+      [
+        "C2_cross",
+        "C2_exit"
+      ],
+      [
+        "C3_cross",
+        "C3_exit"
+      ],
+      [
+        "C4_cross",
+        "C4_exit"
+      ],
+      [
+        "C5_cross",
+        "C5_exit"
+      ],
+      [
+        "C6_cross",
+        "C6_exit"
+      ],
+      [
+        "C7_cross",
+        "C7_exit"
+      ],
+      [
+        "C8_cross",
+        "C8_exit"
+      ],
+      [
+        "C9_cross",
+        "C9_exit"
+      ]
+    ],
+    "stale_prior_walls_on_open_edges": [],
+    "false_detections": [],
+    "wall_coverage_this_run": [
+      5,
+      14
+    ],
+    "prior_evidence_scope": "network history only; unobserved priors receive no detection credit"
+  }
+}

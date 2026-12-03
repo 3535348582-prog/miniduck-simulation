@@ -1,0 +1,316 @@
+{
+  "handover": {
+    "time_s": 206.100000000256,
+    "xy": [
+      -18.2040455068455,
+      -1.066028507457303
+    ],
+    "edge": [
+      "A1_cross",
+      "A1_exit"
+    ],
+    "reason": "flat_confirmed_with_recent_both_feet_support"
+  },
+  "test_entry": {
+    "time_s": 382.60000000109875,
+    "xy": [
+      -10.322263622279328,
+      -0.9882628939435594
+    ]
+  },
+  "finish_pace_entry": {
+    "time_s": 1236.139999984593,
+    "xy": [
+      26.790133614180114,
+      -0.0008813718001009639
+    ],
+    "cap_m_s": 0.06997995787298272
+  },
+  "scope": "terrain",
+  "seed": 619011,
+  "mode": "predict",
+  "barrier": false,
+  "every_tick_brake_prediction": true,
+  "actor_sha256": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+  "layout_sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+  "runner_sha256": "3f6628a415112f3b6e4860c89153a90bd20d7b3fd12d5b80cc0c0803a5eb4f29",
+  "stop_s": 1246.52,
+  "goal_reached": true,
+  "final_xy": [
+    27.157187334690764,
+    -0.024496906016371976
+  ],
+  "final_line_depth_m": 0.007187334690765823,
+  "precision": {
+    "allowed": true,
+    "mode": "line",
+    "stable_s": 3.04,
+    "required_stable_s": 3.0,
+    "position_bound_m": 0.0,
+    "endpoint_distance_m": null,
+    "distance_past_line_m": 0.007187334690765823,
+    "crossed_line": true
+  },
+  "collision": false,
+  "fell": false,
+  "finish_events": [
+    {
+      "event": "line_brake_forecast",
+      "time_s": 1242.98,
+      "pose": [
+        27.15395010756978,
+        -0.05877145192761284,
+        0.022898296485463047
+      ],
+      "forecast_depth_m": 0.005736227886636414,
+      "forecast_stable_s": 3.0,
+      "forecast_sample_s": 1246.5,
+      "friction_hypotheses": [
+        1.0,
+        0.92,
+        0.9
+      ]
+    }
+  ],
+  "dance": {
+    "finish_line_x_m": 27.15,
+    "finish_crossing_s": 1242.86,
+    "arrival_s": 1246.52,
+    "dance_ticks": 500,
+    "post_dance_hold_s": 2.0,
+    "pass": true,
+    "fell": false,
+    "wall_hit": false,
+    "body_ground_hit": false,
+    "peak_tilt_deg": 34.19895863245423,
+    "amplitude": 1.7,
+    "body_height_range_m": 0.028075349818188766,
+    "max_arrival_distance_m": 0.07561682704762986,
+    "max_ctrl_delta_rad": 0.03856109563241894,
+    "dance_duration_s": 10.0,
+    "phases": {
+      "crouch_rise": 1246.52,
+      "weight_sway": 1247.72,
+      "alternating_steps": 1249.72,
+      "three_bounces": 1252.92,
+      "victory_recenter": 1255.32
+    },
+    "celebration_started_s": 1246.52,
+    "ended_s": 1258.58,
+    "amplitude_selection": {
+      "requested": 1.7,
+      "selected": 1.7,
+      "previews": [
+        {
+          "amplitude": 1.7,
+          "pass": true,
+          "dance_ticks": 500,
+          "peak_tilt_deg": 34.19895863245423,
+          "post_dance_hold_s": 2.0,
+          "max_arrival_distance_m": 0.07561682704762986
+        }
+      ]
+    }
+  },
+  "continuous_physics": {
+    "same_live_mjdata": true,
+    "same_live_model": true,
+    "nav_integration_sha256": "a04e1725b382090e2b2ac2999286c2c9bf3c31b65f310d461893be9bc031ec28",
+    "first_step_input_integration_sha256": "a04e1725b382090e2b2ac2999286c2c9bf3c31b65f310d461893be9bc031ec28",
+    "nav_physics_time_s": 1246.5199999843476,
+    "pre_dance_physics_time_s": 1246.5199999843476,
+    "end_physics_time_s": 1258.5799999840624,
+    "physics_samples": 603,
+    "max_interval_error_s": 4.729376612555569e-13,
+    "elapsed_s": 12.059999999714819,
+    "clock_contiguous": true
+  },
+  "full_route_and_dance_pass": true,
+  "navigation_audit": {
+    "original_strict_navigation": false,
+    "original_strict_run_passed": false,
+    "memory_assisted_route_completed": true,
+    "crossed_finish": true,
+    "required_slopes": [
+      "1:0:up",
+      "1:1:down",
+      "1:2:up",
+      "1:3:down",
+      "3:0:up",
+      "3:1:down",
+      "3:2:up",
+      "3:3:down",
+      "5:0:up",
+      "5:1:down",
+      "5:2:up",
+      "5:3:down",
+      "8:0:up",
+      "8:2:down",
+      "9:0:up",
+      "9:2:down"
+    ],
+    "supported_slopes": [
+      "1:0:up",
+      "1:1:down",
+      "1:2:up",
+      "1:3:down",
+      "3:0:up",
+      "3:1:down",
+      "3:2:up",
+      "3:3:down",
+      "5:0:up",
+      "5:1:down",
+      "5:2:up",
+      "5:3:down",
+      "8:0:up",
+      "8:2:down",
+      "9:0:up",
+      "9:2:down"
+    ],
+    "required_pits": [
+      "shallow_depression_2",
+      "shallow_depression_8"
+    ],
+    "supported_pits": [
+      "shallow_depression_2",
+      "shallow_depression_8"
+    ],
+    "obstacle_events_consistent": true,
+    "actual_walls": [
+      [
+        "A2_cross",
+        "A2_exit"
+      ],
+      [
+        "A5_cross",
+        "A5_exit"
+      ],
+      [
+        "A8_cross",
+        "A8_exit"
+      ],
+      [
+        "B0_cross",
+        "B0_exit"
+      ],
+      [
+        "C0_cross",
+        "C0_exit"
+      ],
+      [
+        "C1_cross",
+        "C1_exit"
+      ],
+      [
+        "C2_cross",
+        "C2_exit"
+      ],
+      [
+        "C3_cross",
+        "C3_exit"
+      ],
+      [
+        "C4_cross",
+        "C4_exit"
+      ],
+      [
+        "C5_cross",
+        "C5_exit"
+      ],
+      [
+        "C6_cross",
+        "C6_exit"
+      ],
+      [
+        "C7_cross",
+        "C7_exit"
+      ],
+      [
+        "C8_cross",
+        "C8_exit"
+      ],
+      [
+        "C9_cross",
+        "C9_exit"
+      ]
+    ],
+    "reobserved_or_newly_detected": [
+      [
+        "A2_cross",
+        "A2_exit"
+      ],
+      [
+        "A5_cross",
+        "A5_exit"
+      ],
+      [
+        "A8_cross",
+        "A8_exit"
+      ],
+      [
+        "C0_cross",
+        "C0_exit"
+      ],
+      [
+        "C1_cross",
+        "C1_exit"
+      ]
+    ],
+    "unobserved_prior_walls_on_layout": [],
+    "unobserved_without_prior": [
+      [
+        "B0_cross",
+        "B0_exit"
+      ],
+      [
+        "C2_cross",
+        "C2_exit"
+      ],
+      [
+        "C3_cross",
+        "C3_exit"
+      ],
+      [
+        "C4_cross",
+        "C4_exit"
+      ],
+      [
+        "C5_cross",
+        "C5_exit"
+      ],
+      [
+        "C6_cross",
+        "C6_exit"
+      ],
+      [
+        "C7_cross",
+        "C7_exit"
+      ],
+      [
+        "C8_cross",
+        "C8_exit"
+      ],
+      [
+        "C9_cross",
+        "C9_exit"
+      ]
+    ],
+    "stale_prior_walls_on_open_edges": [],
+    "false_detections": [],
+    "wall_coverage_this_run": [
+      5,
+      14
+    ],
+    "prior_evidence_scope": "network history only; unobserved priors receive no detection credit"
+  },
+  "ablation": "none",
+  "test_edge": [
+    "A3_cross",
+    "A3_exit"
+  ],
+  "flat_speed_m_s": null,
+  "fall_reason": null,
+  "max_tilt_deg": 46.094054763822726,
+  "initial_memory_sha256": "f1a3b075fd46acdf5a93d8a5c5f047ef8c980f25f5345f866916c1e3bb819063",
+  "trace_sha256": "2239395dfd088c389513a721889b361e3f51f348dc3f954b7a8dcafcacc99562"
+}

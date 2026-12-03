@@ -1,0 +1,1542 @@
+{
+  "seed": 619012,
+  "preferred_when_equal": "auto",
+  "start_xyz": [
+    -27.856308397855276,
+    -0.010511535106252757,
+    -0.046451088969019734
+  ],
+  "chosen_branches": [],
+  "blocked_branches": [],
+  "dead_end_recovered": false,
+  "turned_deg": 0.0,
+  "retreat_m": 0.0,
+  "final_xy": [
+    -19.31970885329485,
+    -1.0784330182631456
+  ],
+  "final_error_m": 46.514212280242695,
+  "seconds": 187.98000000000002,
+  "max_tilt_deg": 76.59492359303555,
+  "collision": false,
+  "fell": true,
+  "fall_reason": "tilt>75",
+  "phase": "explore",
+  "goal_reached": false,
+  "done": false,
+  "events": [
+    {
+      "event": "planned",
+      "time_s": 0.0,
+      "pose": [
+        -27.856308397855276,
+        -0.010511535106252757,
+        -0.046451088969019734
+      ],
+      "from_node": "start",
+      "remaining": [
+        "start",
+        "J0",
+        "C0_cross",
+        "C0_exit",
+        "J1",
+        "C1_cross",
+        "C1_exit",
+        "J2",
+        "C2_cross",
+        "C2_exit",
+        "J3",
+        "C3_cross",
+        "C3_exit",
+        "J4",
+        "C4_cross",
+        "C4_exit",
+        "J5",
+        "C5_cross",
+        "C5_exit",
+        "J6",
+        "C6_cross",
+        "C6_exit",
+        "J7",
+        "C7_cross",
+        "C7_exit",
+        "J8",
+        "C8_cross",
+        "C8_exit",
+        "J9",
+        "C9_cross",
+        "C9_exit",
+        "J10",
+        "finish"
+      ],
+      "expected_seconds": 530.869097994951,
+      "trip_lane_penalties": {}
+    },
+    {
+      "event": "blocked_connector",
+      "time_s": 23.5,
+      "pose": [
+        -25.384325222979744,
+        0.016634361229880438,
+        -0.08622582600155643
+      ],
+      "lane": "C",
+      "edge": [
+        "C0_cross",
+        "C0_exit"
+      ],
+      "scans": 2
+    },
+    {
+      "event": "retreat_heading_stable",
+      "time_s": 25.62,
+      "pose": [
+        -25.384830320714023,
+        -0.020082616500432318,
+        -0.0348823315527512
+      ],
+      "yaw_error_deg": 1.9986103775486534
+    },
+    {
+      "event": "returned_to_local_junction",
+      "time_s": 43.18,
+      "pose": [
+        -26.16588470122014,
+        0.019080235323036553,
+        -0.04408702034006371
+      ],
+      "node": "C0_cross"
+    },
+    {
+      "event": "planned",
+      "time_s": 43.18,
+      "pose": [
+        -26.16588470122014,
+        0.019080235323036553,
+        -0.04408702034006371
+      ],
+      "from_node": "C0_cross",
+      "remaining": [
+        "C0_cross",
+        "A0_cross",
+        "A0_exit",
+        "J1",
+        "C1_cross",
+        "C1_exit",
+        "J2",
+        "C2_cross",
+        "C2_exit",
+        "J3",
+        "C3_cross",
+        "C3_exit",
+        "J4",
+        "C4_cross",
+        "C4_exit",
+        "J5",
+        "C5_cross",
+        "C5_exit",
+        "J6",
+        "C6_cross",
+        "C6_exit",
+        "J7",
+        "C7_cross",
+        "C7_exit",
+        "J8",
+        "C8_cross",
+        "C8_exit",
+        "J9",
+        "C9_cross",
+        "C9_exit",
+        "J10",
+        "finish"
+      ],
+      "expected_seconds": 543.8896566489321,
+      "trip_lane_penalties": {}
+    },
+    {
+      "event": "junction_turn_settled",
+      "time_s": 48.08,
+      "pose": [
+        -26.192077739122755,
+        0.017436204730107676,
+        -1.5109165643989808
+      ],
+      "edge": [
+        "C0_cross",
+        "A0_cross"
+      ],
+      "yaw_error_deg": -3.4308576635321466
+    },
+    {
+      "event": "junction_turn_settled",
+      "time_s": 69.3,
+      "pose": [
+        -26.292299243154606,
+        -0.9898745229095216,
+        -0.12844298709050447
+      ],
+      "edge": [
+        "A0_cross",
+        "A0_exit"
+      ],
+      "yaw_error_deg": 7.359241068339223
+    },
+    {
+      "event": "trip_connector_traversed",
+      "time_s": 99.62,
+      "pose": [
+        -23.034701492183284,
+        -1.1146805764099168,
+        -0.031167089088838328
+      ],
+      "edge": [
+        "A0_cross",
+        "A0_exit"
+      ],
+      "family": "A"
+    },
+    {
+      "event": "junction_turn_settled",
+      "time_s": 117.3,
+      "pose": [
+        -22.130634437212013,
+        -0.08517077531531005,
+        0.13874631179196262
+      ],
+      "edge": [
+        "J1",
+        "C1_cross"
+      ],
+      "yaw_error_deg": -7.949578088685664
+    },
+    {
+      "event": "confirmed_early_sheet",
+      "time_s": 131.4,
+      "pose": [
+        -20.662952226355046,
+        0.007243353712728463,
+        0.040455103720724674
+      ],
+      "edge": [
+        "C1_cross",
+        "C1_exit"
+      ],
+      "distance_m": 1.262952226355047,
+      "plane_m": 1.5300000000000011,
+      "lateral_span_m": 0.4001220895935717,
+      "hit_count": 7,
+      "left_rail_m": 0.505,
+      "right_rail_m": 0.505,
+      "max_uncovered_gap_m": 0.07508671284199275,
+      "full_width_m": 1.01,
+      "full_width_hits": 15
+    },
+    {
+      "event": "blocked_connector",
+      "time_s": 131.4,
+      "pose": [
+        -20.662952226355046,
+        0.007243353712728463,
+        0.040455103720724674
+      ],
+      "lane": "C",
+      "edge": [
+        "C1_cross",
+        "C1_exit"
+      ],
+      "scans": 2
+    },
+    {
+      "event": "retreat_heading_stable",
+      "time_s": 132.14,
+      "pose": [
+        -20.664667504506802,
+        -0.018664578803430882,
+        -0.13819141377922348
+      ],
+      "yaw_error_deg": 7.917784774495501
+    },
+    {
+      "event": "returned_to_local_junction",
+      "time_s": 135.84,
+      "pose": [
+        -20.82504192689288,
+        -0.012613803814453615,
+        -0.13624400220552227
+      ],
+      "node": "C1_cross"
+    },
+    {
+      "event": "planned",
+      "time_s": 135.84,
+      "pose": [
+        -20.82504192689288,
+        -0.012613803814453615,
+        -0.13624400220552227
+      ],
+      "from_node": "C1_cross",
+      "remaining": [
+        "C1_cross",
+        "A1_cross",
+        "A1_exit",
+        "J2",
+        "A2_cross",
+        "A2_exit",
+        "J3",
+        "A3_cross",
+        "A3_exit",
+        "J4",
+        "A4_cross",
+        "A4_exit",
+        "J5",
+        "A5_cross",
+        "A5_exit",
+        "J6",
+        "A6_cross",
+        "A6_exit",
+        "J7",
+        "B7_cross",
+        "B7_exit",
+        "J8",
+        "A8_cross",
+        "A8_exit",
+        "J9",
+        "A9_cross",
+        "A9_exit",
+        "J10",
+        "finish"
+      ],
+      "expected_seconds": 630.8247226987568,
+      "trip_lane_penalties": {
+        "C": 36.0
+      }
+    },
+    {
+      "event": "junction_turn_settled",
+      "time_s": 140.92,
+      "pose": [
+        -20.85330730371298,
+        0.01818992770378182,
+        -1.5147659553470478
+      ],
+      "edge": [
+        "C1_cross",
+        "A1_cross"
+      ],
+      "yaw_error_deg": -3.2103038085120437
+    },
+    {
+      "event": "junction_turn_settled",
+      "time_s": 163.24,
+      "pose": [
+        -20.965472255436143,
+        -1.0122773569421761,
+        -0.1357547487629939
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "yaw_error_deg": 7.778174152978384
+    },
+    {
+      "event": "rough_surface_ahead",
+      "time_s": 167.7,
+      "pose": [
+        -20.550574572990314,
+        -1.0448086112248456,
+        -0.0320778934510697
+      ],
+      "relative_heights_m": [
+        0.0,
+        0.0,
+        0.0,
+        7.336682993924759e-05,
+        0.0044744126190044975
+      ]
+    },
+    {
+      "event": "preslope_stand_started",
+      "time_s": 167.7,
+      "pose": [
+        -20.550574572990314,
+        -1.0448086112248456,
+        -0.0320778934510697
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "rise_ahead_m": 0.026599624442586622
+    },
+    {
+      "event": "preslope_alignment_started",
+      "time_s": 168.5,
+      "pose": [
+        -20.56336820257911,
+        -1.075284922504868,
+        -0.2215305261074232
+      ],
+      "error_rad": 0.2215305261074232
+    },
+    {
+      "event": "preslope_stand_released",
+      "time_s": 169.7,
+      "pose": [
+        -20.568351567215487,
+        -1.0605795935629274,
+        -0.07808677462210743
+      ],
+      "stable_s": 0.16
+    },
+    {
+      "event": "rough_surface_ahead",
+      "time_s": 170.4,
+      "pose": [
+        -20.552116888549126,
+        -1.0810210156513382,
+        -0.11414934567810357
+      ],
+      "relative_heights_m": [
+        0.0,
+        0.0,
+        0.0,
+        6.136155917546571e-05,
+        0.004366365544190287
+      ]
+    },
+    {
+      "event": "dual_friction_recovery",
+      "time_s": 177.06,
+      "pose": [
+        -20.12889061066935,
+        -1.0791615641369845,
+        0.08992701658470083
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "speed_m_s": 0.062,
+      "phase_rate": 1.24,
+      "heading_rad": 0.020686972372010774,
+      "hold_s": 0.6451612903225807,
+      "baseline": [
+        [
+          -0.43013067226520124,
+          23.673869664777275,
+          0.07149013851510036
+        ],
+        [
+          0.8057497985615433,
+          23.76769265432808,
+          -0.04115088066765241
+        ]
+      ],
+      "estimates": [
+        [
+          -0.530481907428372,
+          23.374771866933806,
+          0.08593864126828525
+        ],
+        [
+          -0.5124229477892637,
+          23.383866088003963,
+          0.08396778351793478
+        ]
+      ]
+    },
+    {
+      "event": "rounded_crest_lateral_support_support_forecast",
+      "time_s": 178.4,
+      "pose": [
+        -20.042292988035612,
+        -1.065706989749261,
+        0.06382731340111589
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "profile": [
+        0.062,
+        0.0,
+        1.2400000000000002,
+        -0.00241841784389326
+      ],
+      "baseline_profile": [
+        0.062,
+        0.0,
+        1.2400000000000002,
+        -0.00241841784389326
+      ],
+      "admitted": true,
+      "baseline": [
+        {
+          "friction_ratio": 0.92,
+          "corrective": false,
+          "advance_m": -0.057809055179212976,
+          "peak_deg": 52.113252936922905,
+          "max_lateral_m": 0.05530565890517192,
+          "failed": false,
+          "passed": false,
+          "seconds": 2.18,
+          "pulse_count": 0
+        },
+        {
+          "friction_ratio": 1.0,
+          "corrective": false,
+          "advance_m": 0.054534865985221614,
+          "peak_deg": 47.646962817589824,
+          "max_lateral_m": 0.05329556648011624,
+          "failed": false,
+          "passed": false,
+          "seconds": 4.3,
+          "pulse_count": 0
+        },
+        {
+          "friction_ratio": 0.9,
+          "corrective": false,
+          "advance_m": -0.052377235750125095,
+          "peak_deg": 50.62943198235261,
+          "max_lateral_m": 0.04636470411776372,
+          "failed": false,
+          "passed": false,
+          "seconds": 2.84,
+          "pulse_count": 0
+        }
+      ],
+      "corrected": [
+        {
+          "friction_ratio": 0.92,
+          "corrective": true,
+          "advance_m": 0.32101448062420346,
+          "peak_deg": 24.29549994290551,
+          "max_lateral_m": 0.04403020983596351,
+          "failed": false,
+          "passed": true,
+          "seconds": 4.96,
+          "pulse_count": 2
+        },
+        {
+          "friction_ratio": 1.0,
+          "corrective": true,
+          "advance_m": 0.3209098824858181,
+          "peak_deg": 23.849604757300593,
+          "max_lateral_m": 0.06342977601601962,
+          "failed": false,
+          "passed": true,
+          "seconds": 5.04,
+          "pulse_count": 1
+        },
+        {
+          "friction_ratio": 0.9,
+          "corrective": true,
+          "advance_m": 0.3206087725539497,
+          "peak_deg": 23.097174514527744,
+          "max_lateral_m": 0.04978217617112457,
+          "failed": false,
+          "passed": true,
+          "seconds": 5.4,
+          "pulse_count": 2
+        }
+      ]
+    },
+    {
+      "event": "rounded_crest_lateral_support_begin",
+      "time_s": 178.4,
+      "pose": [
+        -20.042292988035612,
+        -1.065706989749261,
+        0.06382731340111589
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "profile": [
+        0.062,
+        0.0,
+        1.2400000000000002,
+        -0.00241841784389326
+      ]
+    },
+    {
+      "event": "dual_friction_recovery",
+      "time_s": 178.7,
+      "pose": [
+        -20.02678358677102,
+        -1.0667126885249312,
+        -0.06468499142464984
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "speed_m_s": 0.062,
+      "phase_rate": 1.24,
+      "heading_rad": -0.04342449555244904,
+      "hold_s": 0.6451612903225807,
+      "baseline": [
+        [
+          0.9984769583812574,
+          18.878216033396228,
+          -0.05731634811728418
+        ],
+        [
+          19.015873015873016,
+          90.0,
+          -0.18552809475299498
+        ]
+      ],
+      "estimates": [
+        [
+          -0.41430796789377033,
+          18.74178335163186,
+          0.0696842473585758
+        ],
+        [
+          -0.3860106592836994,
+          18.179755234543883,
+          0.0683543543039209
+        ]
+      ]
+    },
+    {
+      "event": "steep_toe_support_pulse",
+      "time_s": 179.36,
+      "pose": [
+        -19.983438374497332,
+        -1.0739380154576714,
+        -0.02823017921065439
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "grade_deg": 8.496142461234333,
+      "valley": false,
+      "applied_profile": [
+        0.062,
+        0.0,
+        1.2400000000000002,
+        -0.00241841784389326
+      ],
+      "pulse": "cross_roll_+0.24",
+      "baseline": [
+        {
+          "cost": -0.1953789714203205,
+          "tilt": 19.81648518573777,
+          "advance": 0.053766607474789604,
+          "lateral": -0.02675840952455556
+        },
+        {
+          "cost": 0.15121823168554557,
+          "tilt": 19.072045573107058,
+          "advance": 0.004461638645489846,
+          "lateral": 0.004130205873551894
+        },
+        {
+          "cost": -0.0743793031544944,
+          "tilt": 19.651924718383665,
+          "advance": 0.04285071923951827,
+          "lateral": -0.00582710668771116
+        }
+      ],
+      "selected": [
+        {
+          "cost": -0.33403836819090194,
+          "tilt": 19.643039996570003,
+          "advance": 0.07382446265164722,
+          "lateral": 0.001998586658751513
+        },
+        {
+          "cost": -0.34414133487308396,
+          "tilt": 19.73705299424645,
+          "advance": 0.07326998688819074,
+          "lateral": 0.00014020559718021797
+        },
+        {
+          "cost": -0.30766032012646594,
+          "tilt": 19.632429200483518,
+          "advance": 0.06866389495590089,
+          "lateral": 0.003274741321392308
+        }
+      ]
+    },
+    {
+      "event": "dual_friction_recovery",
+      "time_s": 181.04,
+      "pose": [
+        -19.86988953956715,
+        -1.0444581795246954,
+        0.08220816991895613
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "speed_m_s": 0.062,
+      "phase_rate": 1.24,
+      "heading_rad": -0.067352544323656,
+      "hold_s": 0.6451612903225807,
+      "baseline": [
+        [
+          1.2139100591154022,
+          19.192812138383857,
+          -0.0789579708208259
+        ],
+        [
+          3.1532683822382928,
+          53.61511193118063,
+          -0.18916230673256101
+        ]
+      ],
+      "estimates": [
+        [
+          -0.4034191305360335,
+          20.44394159019539,
+          0.0853523158676766
+        ],
+        [
+          -0.4127302918704624,
+          20.701673451643664,
+          0.08793496175089455
+        ]
+      ]
+    },
+    {
+      "event": "dual_friction_recovery",
+      "time_s": 181.98,
+      "pose": [
+        -19.82249530537358,
+        -1.0957928670869321,
+        -0.1325562596190762
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "speed_m_s": 0.052,
+      "phase_rate": 1.24,
+      "heading_rad": 0.001960210811144312,
+      "hold_s": 0.6451612903225807,
+      "baseline": [
+        [
+          1.16816969303589,
+          23.281554369701777,
+          -0.06492225055959759
+        ],
+        [
+          2.282084540701895,
+          43.85034483366614,
+          -0.12620264065497383
+        ]
+      ],
+      "estimates": [
+        [
+          -0.3405878021344632,
+          20.12031689643649,
+          0.06311439094029746
+        ],
+        [
+          -0.28520949656353967,
+          18.69090619954983,
+          0.05326893588979557
+        ]
+      ]
+    },
+    {
+      "event": "steep_toe_support_pulse",
+      "time_s": 182.0,
+      "pose": [
+        -19.820404590382978,
+        -1.0987714430730775,
+        -0.13478030664646662
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "grade_deg": 7.2864743343418406,
+      "valley": false,
+      "applied_profile": [
+        0.062,
+        0.0,
+        1.2400000000000002,
+        -0.00241841784389326
+      ],
+      "pulse": "hip_ankle_-0.20",
+      "baseline": [
+        {
+          "cost": 0.3880792804752828,
+          "tilt": 18.774768662222836,
+          "advance": -0.013004083124811583,
+          "lateral": 0.06071467817690013
+        },
+        {
+          "cost": 0.4864348418560471,
+          "tilt": 18.78541939469011,
+          "advance": -0.019324928485295077,
+          "lateral": 0.062003896902639126
+        },
+        {
+          "cost": 0.10588569842444592,
+          "tilt": 18.765106474022176,
+          "advance": 0.012064275484795725,
+          "lateral": 0.06120568698383837
+        }
+      ],
+      "selected": [
+        {
+          "cost": -0.256458851054173,
+          "tilt": 17.943039694005286,
+          "advance": 0.0607223414915138,
+          "lateral": 0.050859811285541734
+        },
+        {
+          "cost": -0.2893474209070621,
+          "tilt": 18.812752875808663,
+          "advance": 0.06558498598123325,
+          "lateral": 0.04747187355581648
+        },
+        {
+          "cost": -0.27105534168258916,
+          "tilt": 19.56342628990103,
+          "advance": 0.06367396195469352,
+          "lateral": 0.04820114617599332
+        }
+      ]
+    },
+    {
+      "event": "steep_toe_support_exit",
+      "time_s": 183.36,
+      "pose": [
+        -19.72127850741141,
+        -1.1040174812783006,
+        -0.04946607019798738
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "flat": false,
+      "clear": true,
+      "advance_m": 0.32101448062420346
+    },
+    {
+      "event": "dual_friction_recovery",
+      "time_s": 186.0,
+      "pose": [
+        -19.573661502496734,
+        -1.0841173999287996,
+        0.03358018575366021
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "speed_m_s": 0.04,
+      "phase_rate": 0.88,
+      "heading_rad": 0.025197870471793695,
+      "hold_s": 0.9090909090909092,
+      "baseline": [
+        [
+          19.07936507936508,
+          90.0,
+          0.1858176808010793
+        ],
+        [
+          19.07936507936508,
+          90.0,
+          0.18420381775019942
+        ]
+      ],
+      "estimates": [
+        [
+          -0.8436388016915284,
+          40.65119769826416,
+          0.1234928945150833
+        ],
+        [
+          -0.8629250285362674,
+          41.756735797489455,
+          0.12808850445159092
+        ]
+      ]
+    },
+    {
+      "event": "wave_valley_pace",
+      "time_s": 186.88,
+      "pose": [
+        -19.476183001620615,
+        -1.1180500468375116,
+        0.08537207487520145
+      ],
+      "sensed_rear_drop_m": 0.021850333917679876
+    },
+    {
+      "event": "dual_friction_recovery",
+      "time_s": 186.92,
+      "pose": [
+        -19.472188850823745,
+        -1.1115571566821132,
+        0.07192227129334038
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "speed_m_s": 0.04,
+      "phase_rate": 0.88,
+      "heading_rad": 0.0899201644922689,
+      "hold_s": 0.9090909090909092,
+      "baseline": [
+        [
+          19.142857142857142,
+          90.0,
+          0.13552276609443437
+        ],
+        [
+          -0.4707571055274541,
+          43.03750738054056,
+          0.08920631294474123
+        ]
+      ],
+      "estimates": [
+        [
+          -0.5760630816498559,
+          42.87766495784809,
+          0.10426749329099734
+        ],
+        [
+          -0.4660255483320561,
+          43.57127634548806,
+          0.09199807240946259
+        ]
+      ]
+    },
+    {
+      "event": "independent_valley_support_forecast",
+      "time_s": 187.2,
+      "pose": [
+        -19.437155195781823,
+        -1.0381493401131312,
+        -0.26257750773791994
+      ],
+      "edge": [
+        "A1_cross",
+        "A1_exit"
+      ],
+      "profile": [
+        0.04,
+        0.0,
+        1.24,
+        0.0
+      ],
+      "admitted": false,
+      "baseline": [
+        {
+          "friction_ratio": 0.92,
+          "corrective": false,
+          "advance_m": 0.021376399334211982,
+          "peak_deg": 45.17277993223216,
+          "max_lateral_m": 0.02393785858565889,
+          "failed": false,
+          "passed": false,
+          "seconds": 0.28,
+          "pulse_count": 0
+        },
+        {
+          "friction_ratio": 1.0,
+          "corrective": false,
+          "advance_m": 0.021621283714985395,
+          "peak_deg": 45.268223267819465,
+          "max_lateral_m": 0.023912998313295297,
+          "failed": false,
+          "passed": false,
+          "seconds": 0.28,
+          "pulse_count": 0
+        },
+        {
+          "friction_ratio": 0.9,
+          "corrective": false,
+          "advance_m": 0.021407524126036748,
+          "peak_deg": 45.16549211407736,
+          "max_lateral_m": 0.02394214616051804,
+          "failed": false,
+          "passed": false,
+          "seconds": 0.28,
+          "pulse_count": 0
+        }
+      ],
+      "corrected": [
+        {
+          "friction_ratio": 0.92,
+          "corrective": true,
+          "advance_m": 0.026865737162257375,
+          "peak_deg": 45.469810416785606,
+          "max_lateral_m": 0.036853167197868686,
+          "failed": false,
+          "passed": false,
+          "seconds": 0.32,
+          "pulse_count": 0
+        },
+        {
+          "friction_ratio": 1.0,
+          "corrective": true,
+          "advance_m": 0.0256218796669323,
+          "peak_deg": 45.06078147425423,
+          "max_lateral_m": 0.032150286499432745,
+          "failed": false,
+          "passed": false,
+          "seconds": 0.3,
+          "pulse_count": 0
+        },
+        {
+          "friction_ratio": 0.9,
+          "corrective": true,
+          "advance_m": 0.02683974157026725,
+          "peak_deg": 45.42634294858387,
+          "max_lateral_m": 0.03657686784655323,
+          "failed": false,
+          "passed": false,
+          "seconds": 0.32,
+          "pulse_count": 0
+        }
+      ]
+    }
+  ],
+  "strict_settle_s": 0.0,
+  "finish_yaw_error_deg": 24.351911152599612,
+  "verified_blocked_edges": [
+    [
+      "C0_cross",
+      "C0_exit"
+    ],
+    [
+      "C1_cross",
+      "C1_exit"
+    ]
+  ],
+  "verified_depression_replans": [],
+  "local_retreats": [
+    "C0_cross",
+    "C1_cross"
+  ],
+  "obstacle_decisions_confirmed": false,
+  "incline_support_ticks": {
+    "1": 621,
+    "3": 0,
+    "5": 0,
+    "8": 0,
+    "9": 0
+  },
+  "incline_segment_support_ticks": {
+    "1:0:up": 320,
+    "1:1:down": 134,
+    "1:2:up": 0,
+    "1:3:down": 0,
+    "3:0:up": 0,
+    "3:1:down": 0,
+    "3:2:up": 0,
+    "3:3:down": 0,
+    "5:0:up": 0,
+    "5:1:down": 0,
+    "5:2:up": 0,
+    "5:3:down": 0,
+    "8:0:up": 0,
+    "8:2:down": 0,
+    "9:0:up": 0,
+    "9:2:down": 0
+  },
+  "mandatory_depression_support_ticks": {
+    "shallow_depression_2": 0,
+    "shallow_depression_8": 0
+  },
+  "strict_navigation": false,
+  "strict_run_passed": false,
+  "recovery": {
+    "up": {
+      "applied": 0,
+      "forecasts": 38,
+      "events": []
+    },
+    "down": {
+      "applied": 0,
+      "forecasts": 3,
+      "events": [
+        {
+          "t_s": 187.74000000016832,
+          "x_m": -19.386821919458825,
+          "baseline_tilt": 90.0,
+          "baseline_cost": 19.7027027027027,
+          "selected_tilt": null,
+          "selected_rate": null
+        }
+      ]
+    },
+    "flat": {
+      "applied": 0,
+      "forecasts": 27,
+      "events": []
+    },
+    "toe": {
+      "applied": 154,
+      "forecasts": 47,
+      "events": [
+        {
+          "t_s": 177.72000000012048,
+          "x_m": -20.084670618097295,
+          "baseline_tilt": 90.0,
+          "selected_tilt": 20.442634614086593,
+          "vx_m_s": 0.062,
+          "cadence": 1.24,
+          "probe_hold_s": 0.6451612903225807
+        },
+        {
+          "t_s": 178.38000000012363,
+          "x_m": -20.04344395723219,
+          "baseline_tilt": 46.62587724140616,
+          "selected_tilt": 19.641629404009937,
+          "vx_m_s": 0.062,
+          "cadence": 1.24
+        },
+        {
+          "t_s": 179.08000000012697,
+          "x_m": -20.00922474287933,
+          "baseline_tilt": 55.40312520755593,
+          "selected_tilt": 19.733746277152687,
+          "vx_m_s": 0.062,
+          "cadence": 1.24
+        },
+        {
+          "t_s": 179.3600000001283,
+          "x_m": -19.983438374497332,
+          "baseline_tilt": 90.0,
+          "selected_tilt": 19.614994301769972,
+          "vx_m_s": 0.062,
+          "cadence": 1.24,
+          "probe_hold_s": 0.6451612903225807
+        },
+        {
+          "t_s": 180.02000000013146,
+          "x_m": -19.9340663554175,
+          "baseline_tilt": 49.9687888178645,
+          "selected_tilt": 19.892263839947997,
+          "vx_m_s": 0.062,
+          "cadence": 1.24
+        },
+        {
+          "t_s": 180.16000000013213,
+          "x_m": -19.922990780099394,
+          "baseline_tilt": 90.0,
+          "selected_tilt": 19.74830434874664,
+          "vx_m_s": 0.062,
+          "cadence": 1.24,
+          "probe_hold_s": 0.6451612903225807
+        },
+        {
+          "t_s": 181.38000000013795,
+          "x_m": -19.847319491812332,
+          "baseline_tilt": 90.0,
+          "selected_tilt": 19.782321087312965,
+          "vx_m_s": 0.062,
+          "cadence": 1.24,
+          "probe_hold_s": 0.6451612903225807
+        },
+        {
+          "t_s": 182.18000000014177,
+          "x_m": -19.809179193349156,
+          "baseline_tilt": 41.487961011592716,
+          "selected_tilt": 24.031930625991464,
+          "vx_m_s": 0.062,
+          "cadence": 1.24
+        }
+      ]
+    },
+    "plateau": {
+      "applied": 0,
+      "forecasts": 0,
+      "events": []
+    },
+    "plateau_descent": {
+      "applied": 0,
+      "forecasts": 0,
+      "events": []
+    },
+    "depression": {
+      "applied": 0,
+      "forecasts": 0,
+      "events": []
+    }
+  },
+  "precision_finish": {
+    "allowed": false,
+    "mode": "line",
+    "stable_s": 0.0,
+    "required_stable_s": 3.0,
+    "position_bound_m": 0.0,
+    "endpoint_distance_m": null,
+    "distance_past_line_m": -46.46970885329485,
+    "crossed_line": false
+  },
+  "snapshot_metadata_columns": [
+    "time_s",
+    "x_m",
+    "y_m",
+    "heading_reference_rad",
+    "phase",
+    "phase_rate",
+    "vx_m_s",
+    "vy_m_s",
+    "yaw_rate_rad_s"
+  ],
+  "independent_memory_finish": {
+    "gates": {
+      "memory_route": false,
+      "crossed": false,
+      "reported_goal": false,
+      "no_fall_or_hit": false,
+      "final_xy_error_under_5cm": false,
+      "final_yaw_within_3deg": false,
+      "stable_3s": false,
+      "current_decisions_consistent": true,
+      "required_slope_coverage": false,
+      "required_pit_coverage": false,
+      "physical_final_navigation_frame": false,
+      "precision_finish": false
+    },
+    "mode": "ineligible",
+    "original_gate": {
+      "strict_navigation": false,
+      "strict_run_passed": false,
+      "obstacle_decisions_confirmed": false,
+      "celebration": null
+    },
+    "navigation": {
+      "original_strict_navigation": false,
+      "original_strict_run_passed": false,
+      "memory_assisted_route_completed": false,
+      "crossed_finish": false,
+      "required_slopes": [
+        "1:0:up",
+        "1:1:down",
+        "1:2:up",
+        "1:3:down",
+        "3:0:up",
+        "3:1:down",
+        "3:2:up",
+        "3:3:down",
+        "5:0:up",
+        "5:1:down",
+        "5:2:up",
+        "5:3:down",
+        "8:0:up",
+        "8:2:down",
+        "9:0:up",
+        "9:2:down"
+      ],
+      "supported_slopes": [
+        "1:0:up",
+        "1:1:down"
+      ],
+      "required_pits": [
+        "shallow_depression_2",
+        "shallow_depression_8"
+      ],
+      "supported_pits": [],
+      "obstacle_events_consistent": true,
+      "actual_walls": [
+        [
+          "A2_cross",
+          "A2_exit"
+        ],
+        [
+          "A5_cross",
+          "A5_exit"
+        ],
+        [
+          "A8_cross",
+          "A8_exit"
+        ],
+        [
+          "B0_cross",
+          "B0_exit"
+        ],
+        [
+          "C0_cross",
+          "C0_exit"
+        ],
+        [
+          "C1_cross",
+          "C1_exit"
+        ],
+        [
+          "C2_cross",
+          "C2_exit"
+        ],
+        [
+          "C3_cross",
+          "C3_exit"
+        ],
+        [
+          "C4_cross",
+          "C4_exit"
+        ],
+        [
+          "C5_cross",
+          "C5_exit"
+        ],
+        [
+          "C6_cross",
+          "C6_exit"
+        ],
+        [
+          "C7_cross",
+          "C7_exit"
+        ],
+        [
+          "C8_cross",
+          "C8_exit"
+        ],
+        [
+          "C9_cross",
+          "C9_exit"
+        ]
+      ],
+      "reobserved_or_newly_detected": [
+        [
+          "C0_cross",
+          "C0_exit"
+        ],
+        [
+          "C1_cross",
+          "C1_exit"
+        ]
+      ],
+      "unobserved_prior_walls_on_layout": [],
+      "unobserved_without_prior": [
+        [
+          "A2_cross",
+          "A2_exit"
+        ],
+        [
+          "A5_cross",
+          "A5_exit"
+        ],
+        [
+          "A8_cross",
+          "A8_exit"
+        ],
+        [
+          "B0_cross",
+          "B0_exit"
+        ],
+        [
+          "C2_cross",
+          "C2_exit"
+        ],
+        [
+          "C3_cross",
+          "C3_exit"
+        ],
+        [
+          "C4_cross",
+          "C4_exit"
+        ],
+        [
+          "C5_cross",
+          "C5_exit"
+        ],
+        [
+          "C6_cross",
+          "C6_exit"
+        ],
+        [
+          "C7_cross",
+          "C7_exit"
+        ],
+        [
+          "C8_cross",
+          "C8_exit"
+        ],
+        [
+          "C9_cross",
+          "C9_exit"
+        ]
+      ],
+      "stale_prior_walls_on_open_edges": [],
+      "false_detections": [],
+      "wall_coverage_this_run": [
+        2,
+        14
+      ],
+      "prior_evidence_scope": "network history only; unobserved priors receive no detection credit"
+    },
+    "native_celebration_calls": 0,
+    "dance": null,
+    "continuity": null,
+    "passed": false
+  },
+  "full_course_audit": {
+    "original_strict_navigation": false,
+    "original_strict_run_passed": false,
+    "memory_assisted_route_completed": false,
+    "crossed_finish": false,
+    "required_slopes": [
+      "1:0:up",
+      "1:1:down",
+      "1:2:up",
+      "1:3:down",
+      "3:0:up",
+      "3:1:down",
+      "3:2:up",
+      "3:3:down",
+      "5:0:up",
+      "5:1:down",
+      "5:2:up",
+      "5:3:down",
+      "8:0:up",
+      "8:2:down",
+      "9:0:up",
+      "9:2:down"
+    ],
+    "supported_slopes": [
+      "1:0:up",
+      "1:1:down"
+    ],
+    "required_pits": [
+      "shallow_depression_2",
+      "shallow_depression_8"
+    ],
+    "supported_pits": [],
+    "obstacle_events_consistent": true,
+    "actual_walls": [
+      [
+        "A2_cross",
+        "A2_exit"
+      ],
+      [
+        "A5_cross",
+        "A5_exit"
+      ],
+      [
+        "A8_cross",
+        "A8_exit"
+      ],
+      [
+        "B0_cross",
+        "B0_exit"
+      ],
+      [
+        "C0_cross",
+        "C0_exit"
+      ],
+      [
+        "C1_cross",
+        "C1_exit"
+      ],
+      [
+        "C2_cross",
+        "C2_exit"
+      ],
+      [
+        "C3_cross",
+        "C3_exit"
+      ],
+      [
+        "C4_cross",
+        "C4_exit"
+      ],
+      [
+        "C5_cross",
+        "C5_exit"
+      ],
+      [
+        "C6_cross",
+        "C6_exit"
+      ],
+      [
+        "C7_cross",
+        "C7_exit"
+      ],
+      [
+        "C8_cross",
+        "C8_exit"
+      ],
+      [
+        "C9_cross",
+        "C9_exit"
+      ]
+    ],
+    "reobserved_or_newly_detected": [
+      [
+        "C0_cross",
+        "C0_exit"
+      ],
+      [
+        "C1_cross",
+        "C1_exit"
+      ]
+    ],
+    "unobserved_prior_walls_on_layout": [],
+    "unobserved_without_prior": [
+      [
+        "A2_cross",
+        "A2_exit"
+      ],
+      [
+        "A5_cross",
+        "A5_exit"
+      ],
+      [
+        "A8_cross",
+        "A8_exit"
+      ],
+      [
+        "B0_cross",
+        "B0_exit"
+      ],
+      [
+        "C2_cross",
+        "C2_exit"
+      ],
+      [
+        "C3_cross",
+        "C3_exit"
+      ],
+      [
+        "C4_cross",
+        "C4_exit"
+      ],
+      [
+        "C5_cross",
+        "C5_exit"
+      ],
+      [
+        "C6_cross",
+        "C6_exit"
+      ],
+      [
+        "C7_cross",
+        "C7_exit"
+      ],
+      [
+        "C8_cross",
+        "C8_exit"
+      ],
+      [
+        "C9_cross",
+        "C9_exit"
+      ]
+    ],
+    "stale_prior_walls_on_open_edges": [],
+    "false_detections": [],
+    "wall_coverage_this_run": [
+      2,
+      14
+    ],
+    "prior_evidence_scope": "network history only; unobserved priors receive no detection credit"
+  }
+}
