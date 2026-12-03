@@ -1,0 +1,13 @@
+{
+  "seed": 613607,
+  "controller": "V94",
+  "frames": 31187,
+  "fps": 25,
+  "duration_s": 1247.48,
+  "physical_start_s": 0.02,
+  "physical_end_s": 1247.4799999843249,
+  "sha256": "b6f34fb6b2bbcfb4b01bc066caea1cf55fdfbd8e7b4b4c998a62d857549a4aa4",
+  "bytes": 32057691,
+  "decoded_all_frames": true,
+  "repo_asset": "docs/assets/steel-will-support-v94-613607-1x.mp4"
+}

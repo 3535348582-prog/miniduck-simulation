@@ -1,0 +1,18 @@
+{
+  "seed": 613607,
+  "horizon_s": 235.00000000000003,
+  "fell": false,
+  "collision": false,
+  "prefix_rows": {
+    "path": 5875,
+    "qpos": 5875,
+    "phase": 5875,
+    "gait": 11750
+  },
+  "exact_match": {
+    "path": true,
+    "qpos": true,
+    "phase": true,
+    "gait": true
+  }
+}

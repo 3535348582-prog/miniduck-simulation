@@ -6,7 +6,11 @@
 
 ## 完整仿真录像
 
-**最新训练更新（2026-12-02）**　[空路线记忆整程结果与复跑](results/steel-will-20261202/) · [完整原速录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#cold-complete) · [下载 MP4](docs/assets/steel-will-cold-complete-1x.mp4?raw=true)
+**最新训练更新（2026-12-04）**　[V100 代码及整图开发复验](results/steel-will-20261204/) · [V100 的 B8、10° 坡和终点片段](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#support-runout) · [V94 完整原速录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#support-complete)
+
+V100 的开发种子 613705 完成整图。已结束的独立验收来自 V94，结果为 **2/7**。99/100 的整图目标仍待达成。
+
+[上一轮空路线记忆结果与复跑](results/steel-will-20261202/)
 
 [上一轮波浪坡与 2 cm 庆祝验收](results/steel-will-20261130/)
 

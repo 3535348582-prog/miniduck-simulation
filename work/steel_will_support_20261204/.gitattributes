@@ -1,0 +1,3 @@
+controllers/*.py -text whitespace=cr-at-eol
+tools/*.py -text whitespace=cr-at-eol,-blank-at-eof
+*.json -text whitespace=cr-at-eol

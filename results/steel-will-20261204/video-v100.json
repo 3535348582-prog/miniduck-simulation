@@ -1,0 +1,13 @@
+{
+  "seed": 613705,
+  "controller": "V100",
+  "frames": 4211,
+  "fps": 25,
+  "duration_s": 168.44,
+  "physical_start_s": 1088.0,
+  "physical_end_s": 1256.4199999841135,
+  "sha256": "dd1d73d615189b2ba9c59312ca9bdf68bae9b498f8710ec82e5e9bab229d005c",
+  "bytes": 4164612,
+  "decoded_all_frames": true,
+  "repo_asset": "docs/assets/steel-will-support-v100-613705-runout-1x.mp4"
+}
