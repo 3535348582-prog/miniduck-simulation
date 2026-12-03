@@ -1,0 +1,22 @@
+{
+  "geom_sliding_prediction_and_live": {
+    "rough_ground": [
+      0.78,
+      0.7176
+    ],
+    "left_foot_bottom_tpu": [
+      1.0,
+      0.92
+    ],
+    "right_foot_bottom_tpu": [
+      1.0,
+      0.92
+    ]
+  },
+  "calls": {
+    "live_steps": 624566,
+    "predictive_steps": 465539
+  },
+  "reference_sha256": "03fe2a19e81c7ea5b890c3b4326dd3c419ad62e49841d9f82d8bad284d33b13c",
+  "runner_sha256": "01d4189914e3203cd24db4c405e5a1f768e5ccea1bae15d2904af846a8bcc96e"
+}

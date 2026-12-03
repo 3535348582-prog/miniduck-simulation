@@ -1,0 +1,292 @@
+{
+  "scope": "Known development seeds on fixed map; not independent acceptance",
+  "policy_updates": 0,
+  "target_passed": 3,
+  "target_total": 3,
+  "regression_619011_passed": true,
+  "regression_619011_bitwise_equal": true,
+  "regression_619011_equal_fields": [
+    "path",
+    "qpos",
+    "gait",
+    "phase",
+    "memory_dance_t",
+    "memory_dance_qpos"
+  ],
+  "recipe": "work/steel_will_support_20261204/recipe-v103.json",
+  "recipe_sha256": "d3ca9257afddeb849602f12e5089d02821aef374372e0daa97ad8f62450c425c",
+  "rows": [
+    {
+      "seed": 619002,
+      "baseline_pass": false,
+      "baseline_end_s": 755.58,
+      "pass_after": true,
+      "stop_s": 1254.86,
+      "fell": false,
+      "collision": false,
+      "fall_reason": null,
+      "slopes": 16,
+      "pits": 2,
+      "finish_stable_s": 3.04,
+      "dance_ticks": 500,
+      "after_dance_s": 2.0,
+      "bridges": [
+        {
+          "event": "v101_bridge_enter",
+          "time_s": 753.66,
+          "pose": [
+            3.130973826418298,
+            1.0236170728313325,
+            -0.03473425637966421
+          ],
+          "edge": [
+            "B5_cross",
+            "B5_exit"
+          ],
+          "kind": "runout",
+          "profile": [
+            0.055,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "advance_m": 0.37,
+          "forecast_min_advance_m": 0.4353472555477409,
+          "forecast_max_tilt_deg": 32.99538647816526
+        },
+        {
+          "event": "v101_bridge_exit",
+          "time_s": 759.22,
+          "pose": [
+            3.5023755738755415,
+            1.0126239279282911,
+            -0.015696505749277986
+          ],
+          "edge": [
+            "B5_cross",
+            "B5_exit"
+          ],
+          "kind": "runout",
+          "advance_m": 0.37140174745724375,
+          "reached": true
+        },
+        {
+          "event": "v101_bridge_enter",
+          "time_s": 1104.4,
+          "pose": [
+            17.270007255608263,
+            1.1007446011113553,
+            -0.004621835075365511
+          ],
+          "edge": [
+            "B8_cross",
+            "B8_exit"
+          ],
+          "kind": "plateau",
+          "profile": [
+            0.058,
+            0.0,
+            1.32,
+            0.0
+          ],
+          "advance_m": 0.32,
+          "forecast_min_advance_m": 0.4092938235743624,
+          "forecast_max_tilt_deg": 30.446654488894257
+        },
+        {
+          "event": "v101_bridge_exit",
+          "time_s": 1109.98,
+          "pose": [
+            17.59028631716012,
+            1.1011861148782278,
+            -0.052261690935301766
+          ],
+          "edge": [
+            "B8_cross",
+            "B8_exit"
+          ],
+          "kind": "plateau",
+          "advance_m": 0.32027906155185804,
+          "reached": true
+        }
+      ],
+      "trace_sha256": "87f36559a88704d608fbd4252b3fd5a8908532b84dd1160b5344effe55169bfc",
+      "controller_sha256": "acc2629c21f757a434c68a4d063c404c20d63b5f3d638b9f4a8c0b53c63e289a"
+    },
+    {
+      "seed": 619012,
+      "baseline_pass": false,
+      "baseline_end_s": 187.98,
+      "pass_after": true,
+      "stop_s": 1246.72,
+      "fell": false,
+      "collision": false,
+      "fall_reason": null,
+      "slopes": 16,
+      "pits": 2,
+      "finish_stable_s": 3.04,
+      "dance_ticks": 500,
+      "after_dance_s": 2.0,
+      "bridges": [
+        {
+          "event": "v101_bridge_enter",
+          "time_s": 186.6,
+          "pose": [
+            -19.50317690555236,
+            -1.1186682388783304,
+            0.12733937518781788
+          ],
+          "edge": [
+            "A1_cross",
+            "A1_exit"
+          ],
+          "kind": "valley",
+          "profile": [
+            0.032,
+            0.0,
+            0.88,
+            0.025197870471793695
+          ],
+          "advance_m": 0.285,
+          "forecast_min_advance_m": 0.3329753050503328,
+          "forecast_max_tilt_deg": 41.43240793081488
+        },
+        {
+          "event": "v101_bridge_exit",
+          "time_s": 191.54,
+          "pose": [
+            -19.217487317663057,
+            -1.0490528441806672,
+            0.030443058721339726
+          ],
+          "edge": [
+            "A1_cross",
+            "A1_exit"
+          ],
+          "kind": "valley",
+          "advance_m": 0.2856895878893013,
+          "reached": true
+        },
+        {
+          "event": "v101_bridge_enter",
+          "time_s": 402.8,
+          "pose": [
+            -9.264681285570944,
+            -1.0389523610485087,
+            0.18527245165736542
+          ],
+          "edge": [
+            "A3_cross",
+            "A3_exit"
+          ],
+          "kind": "crest",
+          "profile": [
+            0.052,
+            0.0,
+            1.24,
+            0.0
+          ],
+          "advance_m": 0.44,
+          "probes": 18,
+          "forecast_min_advance_m": 0.48746297547622497,
+          "forecast_max_tilt_deg": 45.72206538995022
+        },
+        {
+          "event": "v101_bridge_exit",
+          "time_s": 408.56,
+          "pose": [
+            -8.824500108591675,
+            -1.0751513620839226,
+            -0.013995103569905971
+          ],
+          "edge": [
+            "A3_cross",
+            "A3_exit"
+          ],
+          "kind": "crest",
+          "advance_m": 0.4401811769792694,
+          "reached": true
+        }
+      ],
+      "trace_sha256": "779c82671d1792761eae7de9f50cdf61fc51115f231cd0239e7a63e6e9bb73df",
+      "controller_sha256": "acc2629c21f757a434c68a4d063c404c20d63b5f3d638b9f4a8c0b53c63e289a"
+    },
+    {
+      "seed": 619013,
+      "baseline_pass": false,
+      "baseline_end_s": 1094.24,
+      "pass_after": true,
+      "stop_s": 1235.16,
+      "fell": false,
+      "collision": false,
+      "fall_reason": null,
+      "slopes": 16,
+      "pits": 2,
+      "finish_stable_s": 3.04,
+      "dance_ticks": 500,
+      "after_dance_s": 2.0,
+      "bridges": [
+        {
+          "event": "v101_bridge_enter",
+          "time_s": 413.16,
+          "pose": [
+            -8.31847115604202,
+            -1.1092411533149071,
+            0.14085066902128077
+          ],
+          "edge": [
+            "A3_cross",
+            "A3_exit"
+          ],
+          "kind": "crest",
+          "profile": [
+            0.058,
+            0.0,
+            1.24,
+            0.0
+          ],
+          "advance_m": 0.44,
+          "probes": 2,
+          "forecast_min_advance_m": 0.5539016113019137,
+          "forecast_max_tilt_deg": 42.23146633905623
+        },
+        {
+          "event": "v101_bridge_exit",
+          "time_s": 418.82,
+          "pose": [
+            -7.875440815022548,
+            -1.1396142963147289,
+            0.017262036369860727
+          ],
+          "edge": [
+            "A3_cross",
+            "A3_exit"
+          ],
+          "kind": "crest",
+          "advance_m": 0.4430303410194725,
+          "reached": true
+        }
+      ],
+      "trace_sha256": "57432552516cccb0eb60fcf11afac770cc89445b1aa425dbf05d0c8b7577cfdd",
+      "controller_sha256": "acc2629c21f757a434c68a4d063c404c20d63b5f3d638b9f4a8c0b53c63e289a"
+    },
+    {
+      "seed": 619011,
+      "baseline_pass": true,
+      "baseline_end_s": 1246.52,
+      "pass_after": true,
+      "stop_s": 1246.52,
+      "fell": false,
+      "collision": false,
+      "fall_reason": null,
+      "slopes": 16,
+      "pits": 2,
+      "finish_stable_s": 3.04,
+      "dance_ticks": 500,
+      "after_dance_s": 2.0,
+      "bridges": [],
+      "trace_sha256": "2239395dfd088c389513a721889b361e3f51f348dc3f954b7a8dcafcacc99562",
+      "controller_sha256": "acc2629c21f757a434c68a4d063c404c20d63b5f3d638b9f4a8c0b53c63e289a"
+    }
+  ]
+}

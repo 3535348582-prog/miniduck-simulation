@@ -1,0 +1,164 @@
+{
+  "files": [
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619002/result.json",
+      "sha256": "705e497f8aebba5fe76896c917548134beff053b5e9b688f11c245808afed957",
+      "bytes": 6188
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619002/transition.json",
+      "sha256": "2907feec06fe28577e580ae096e8105e33c208b70677e13304609ab94822e545",
+      "bytes": 7106
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619002/memory_before.json",
+      "sha256": "f1a3b075fd46acdf5a93d8a5c5f047ef8c980f25f5345f866916c1e3bb819063",
+      "bytes": 256
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619002/friction_model_receipt.json",
+      "sha256": "1b42250fa0d2a1d6e28bf96c2fdf9c6b77a02d64fafa1d82bbdd77a2c7ee6124",
+      "bytes": 494
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619002/precision/report.json",
+      "sha256": "1cd9e676434c2bbead4418cf6aee9ea99e454a1adcfd372bd4e3143c2c6a3f38",
+      "bytes": 334104
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619002/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619002/precision/trace.npz",
+      "sha256": "87f36559a88704d608fbd4252b3fd5a8908532b84dd1160b5344effe55169bfc",
+      "bytes": 13050807
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619012/result.json",
+      "sha256": "47ca63de0f0b18a77d044e0fd2edb22ae89268172599ec862a004c5e76b26f49",
+      "bytes": 6179
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619012/transition.json",
+      "sha256": "35b02c2adcd5fa43521e676be26fd411baf2bf8d454ffd7b318ec9dac543d11e",
+      "bytes": 7099
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619012/memory_before.json",
+      "sha256": "f1a3b075fd46acdf5a93d8a5c5f047ef8c980f25f5345f866916c1e3bb819063",
+      "bytes": 256
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619012/friction_model_receipt.json",
+      "sha256": "be226e6409059c5d17e44e70d2a349a463dd12bd43cf16702496e987615c7c7d",
+      "bytes": 494
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619012/precision/report.json",
+      "sha256": "f56c7fabf01b875b1626f26a80f1d19643d0b456432ab8c9d04847f9446c5e46",
+      "bytes": 365394
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619012/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619012/precision/trace.npz",
+      "sha256": "779c82671d1792761eae7de9f50cdf61fc51115f231cd0239e7a63e6e9bb73df",
+      "bytes": 12960866
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619013/result.json",
+      "sha256": "df544bdf184f946773cbf78999980d659147758cbd7987750f4230e25747c601",
+      "bytes": 6202
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619013/transition.json",
+      "sha256": "319e4fdf1d52222f8d4d57b293ee2953f32e75285e90368059a83d531b9f97f8",
+      "bytes": 7124
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619013/memory_before.json",
+      "sha256": "f1a3b075fd46acdf5a93d8a5c5f047ef8c980f25f5345f866916c1e3bb819063",
+      "bytes": 256
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619013/friction_model_receipt.json",
+      "sha256": "3c7b07404f188b98c63e6167b41f3377ef98275609620ae49e38fea091f4d8a8",
+      "bytes": 494
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619013/precision/report.json",
+      "sha256": "196a225e00c67e47513672dbb82d7d092091793864e8594d91dedb1d184dbd3f",
+      "bytes": 317273
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619013/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619013/precision/trace.npz",
+      "sha256": "57432552516cccb0eb60fcf11afac770cc89445b1aa425dbf05d0c8b7577cfdd",
+      "bytes": 12815761
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619011/result.json",
+      "sha256": "ca837a7de6a5f15818474a3c01c32bd886ce9e932bcf37cd1e214d9fbd8b58f0",
+      "bytes": 6162
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619011/transition.json",
+      "sha256": "bca3ac59a7f66be2648bbd76c3141585b51ba1153c31965f2d398769506acc3d",
+      "bytes": 7082
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619011/memory_before.json",
+      "sha256": "f1a3b075fd46acdf5a93d8a5c5f047ef8c980f25f5345f866916c1e3bb819063",
+      "bytes": 256
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619011/friction_model_receipt.json",
+      "sha256": "b6de3ef7ed3364e5cab17d223cf9c2cedd327be4227a37eb556008c4ecc8a3e4",
+      "bytes": 494
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619011/precision/report.json",
+      "sha256": "08670b867a7eaa644543cc9299f0350fa3fd9d23566b7beea76d7f245a96d7cc",
+      "bytes": 355645
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619011/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/cases/619011/precision/trace.npz",
+      "sha256": "2239395dfd088c389513a721889b361e3f51f348dc3f954b7a8dcafcacc99562",
+      "bytes": 12940851
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/screen_long.json",
+      "sha256": "78cc9e3b6ef87bc8ec8a612664e6dbdcd9dbcd96a68e168ba88885987a0646b2",
+      "bytes": 295546
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/screen_a3.json",
+      "sha256": "90a2de737e243ce9b5bb5ef53e097a9745ada2f8f747f901da4752d531cf5c8a",
+      "bytes": 176121
+    },
+    {
+      "path": "docs/assets/steel-will-three-recovery-compared-1x.mp4",
+      "sha256": "a6eb553f9370d3e8fb5914419a5e0c922638c58fcd27e06ddb2e781dae36f52a",
+      "bytes": 623822
+    },
+    {
+      "path": "results/steel-will-20261204-three-recovery/acceptance.json",
+      "sha256": "22929126a41b35302b33610a3715059dec84bb39490cb2ca58ce141ed0fedca2",
+      "bytes": 7638
+    }
+  ]
+}
