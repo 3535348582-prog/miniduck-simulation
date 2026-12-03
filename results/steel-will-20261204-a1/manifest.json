@@ -1,0 +1,209 @@
+{
+  "files": [
+    {
+      "path": "docs/assets/steel-will-b8-v94-v100-613705-1x.mp4",
+      "sha256": "1049fb9590055f508225e961e202fcb98fca1ced62da08dc545509667da2579e",
+      "bytes": 353862
+    },
+    {
+      "path": "docs/assets/steel-will-v100-a1-619001-1x.mp4",
+      "sha256": "3678fd4bf0a7a03d07221a9804f7d08f7c5335b2da6b8b8093bf842ae6fd2393",
+      "bytes": 1023862
+    },
+    {
+      "path": "results/steel-will-20261204-a1/.gitattributes",
+      "sha256": "f9d9c3a9b0ec6966d329da4292d8ccac33177f9ddb94461c45873993ac4c6a7a",
+      "bytes": 26
+    },
+    {
+      "path": "results/steel-will-20261204-a1/a1-acceptance.json",
+      "sha256": "b99d38ee8a9805a583c11851e60629279b57bd8c0b9a5af67178599b819d69cf",
+      "bytes": 3462
+    },
+    {
+      "path": "results/steel-will-20261204-a1/a1-cadence.json",
+      "sha256": "7ada1684834be6e041faf594ba125f260385a2bea2360dae73ad957f1ff2866c",
+      "bytes": 49589
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619001/friction_model_receipt.json",
+      "sha256": "ff4f9fba1405b6855e66e283581dd988779100fdfe8d4d85b2cb080cf0c23820",
+      "bytes": 493
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619001/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619001/precision/report.json",
+      "sha256": "0683120a8044b284696028d744324bea82f5a0e17b9032760b2c1c28c1c7c111",
+      "bytes": 73936
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619001/precision/trace.npz",
+      "sha256": "c1a1875845be5a1087a889c3a5954fa258ae1da7e3783510bfa33baa61f64015",
+      "bytes": 2371091
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619001/transition.json",
+      "sha256": "e736595f1e5ef52b05abea5bc7b51bf09d875e678d259f88bae793084010fa82",
+      "bytes": 4419
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619002/friction_model_receipt.json",
+      "sha256": "38b61f6dc5c910bcffe9bfa36dc2b53401b780b48488ece17a2503f5f72847d0",
+      "bytes": 493
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619002/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619002/precision/report.json",
+      "sha256": "0ee44e3a38481af12d1d9f554d5d9dfdad140af2083b6c582ad0075a994bacf0",
+      "bytes": 70531
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619002/precision/trace.npz",
+      "sha256": "b92f6908fbdba06735c5ae9bc3d39b59e88f137af87ea481c6c68deae3a20867",
+      "bytes": 2418038
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619002/transition.json",
+      "sha256": "e9b951fb6cfb1063be0453b42cdd270fe7f9d203f9fe5c9a19301c92d695df21",
+      "bytes": 4417
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619003/friction_model_receipt.json",
+      "sha256": "fd8b1c694a668f1886a711fa921792ac2e218e4cff8edb33e8d9ea6d7d427bfe",
+      "bytes": 493
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619003/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619003/precision/report.json",
+      "sha256": "5c7a343c51621e1319839d2f31af6cdeb38340538ae48c98f42f64206a5f399f",
+      "bytes": 61212
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619003/precision/trace.npz",
+      "sha256": "ccb135064c9c0e932669f473c9b0bddaf49a26dc9ba5f7f55659a0d1676500c1",
+      "bytes": 2385277
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619003/transition.json",
+      "sha256": "1ca099bc9c776482b198c43ddd7af3833b4e12b60e790278c181136ed165bb18",
+      "bytes": 4416
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619004/friction_model_receipt.json",
+      "sha256": "27950c7947b9cb3e9538788041b663e23a83e8022e1ffbd41a4aaea6dff63a37",
+      "bytes": 493
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619004/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619004/precision/report.json",
+      "sha256": "5231100fa199dfac8eee3b51f269d73624c6a4fd29d120a8dc2ba84502fdff70",
+      "bytes": 75538
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619004/precision/trace.npz",
+      "sha256": "a70722058a641e00b2743183bcc5a1b5351130628e721bec9290397a6002e388",
+      "bytes": 2389161
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619004/transition.json",
+      "sha256": "39b5fbfa06639c0e1d626e60b0a5f3757168d95a580c6c41bfa3a2c824010e8a",
+      "bytes": 4420
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619005/friction_model_receipt.json",
+      "sha256": "24276dd909cb0a7af90ef6aaff3223855a661bfed97dedbed6c8822d41e99aaf",
+      "bytes": 493
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619005/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619005/precision/report.json",
+      "sha256": "3e6d646ef15f78a944035d70a6a97e74b17ed010bb7e4759ff9e230fcfade86c",
+      "bytes": 74755
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619005/precision/trace.npz",
+      "sha256": "96895785d1f5d3cad428a60bf53cc085cc10beefc0a0499c17e65997619e719c",
+      "bytes": 2399120
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619005/transition.json",
+      "sha256": "f73334c5d78b3b1421d65b363d440683990a66fc0007b7031b2c2a46fdb458b7",
+      "bytes": 4420
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619006/friction_model_receipt.json",
+      "sha256": "faa23c8e4eba5a14d7ab20226a4e23739cf18cdcd48346c5b0b2f457f095e699",
+      "bytes": 493
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619006/precision/layout.json",
+      "sha256": "69c74c1aca5c1129332932321453630f6eb31e871bf9bebf79d196ce0720a57a",
+      "bytes": 11977
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619006/precision/report.json",
+      "sha256": "6f2d7bad7ae2b4caca4593c6361f3d070c7c196abf62dff3f64028a3e4dd137f",
+      "bytes": 71069
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619006/precision/trace.npz",
+      "sha256": "5f08565907c96eca7e7d1ab011ec69dff9b2d32237d49196939403b93900d70a",
+      "bytes": 2420990
+    },
+    {
+      "path": "results/steel-will-20261204-a1/cases/trial_619006/transition.json",
+      "sha256": "a433fe3a07750c4ee98f73b09d68ca9799535ed0f89d10be2084cc66653ef956",
+      "bytes": 4416
+    },
+    {
+      "path": "results/steel-will-20261204-a1/README.md",
+      "sha256": "72219d1ae01a378f623e41c0526d530095272e61458f16116c6f34178d8aa4ff",
+      "bytes": 2913
+    },
+    {
+      "path": "results/steel-will-20261204-a1/video.json",
+      "sha256": "8fcd21fb8b7cc7d2a15e5606d885fa9444ccab18ff36bfe02a9ae3aa68f3ec71",
+      "bytes": 679
+    },
+    {
+      "path": "work/steel_will_cold_start_20261202/render_terminal_run.py",
+      "sha256": "8d3d20c7fff0870f46355b1d0f7630655aedff691ada23f4e1201d674af73ed3",
+      "bytes": 5015
+    },
+    {
+      "path": "work/steel_will_support_20261204/controllers/run_wave_v100_descent_support_load.py",
+      "sha256": "0f12694ba350d97a7e3b5ee01e17adb0bab5754b585134533040dab739f97c49",
+      "bytes": 217365
+    },
+    {
+      "path": "work/steel_will_support_20261204/recipe-v100.json",
+      "sha256": "851e5a207db34975e7460360da8784be32c94b0a72d6b0525175725024dd7fdd",
+      "bytes": 1036
+    },
+    {
+      "path": "work/steel_will_support_20261204/sweep_a1_cadence.py",
+      "sha256": "b12d5e930df944c2d17dbb910aa0457030b747256bf7271cbbc7d9c37be9c8c3",
+      "bytes": 4835
+    }
+  ]
+}

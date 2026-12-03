@@ -6,9 +6,9 @@
 
 ## 完整仿真录像
 
-**最新训练更新（2026-12-04）**　[V100 代码及整图开发复验](results/steel-will-20261204/) · [V100 的 B8、10° 坡和终点片段](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#support-runout) · [V94 完整原速录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#support-complete)
+**最新训练更新（2026-12-04）**　[A1 分段验收与步频试验](results/steel-will-20261204-a1/) · [A1、B8 原速录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#v100-a1) · [V100 控制器及整图开发复验](results/steel-will-20261204/) · [V94 完整原速录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#support-complete)
 
-V100 的开发种子 613705 完成整图。已结束的独立验收来自 V94，结果为 **2/7**。99/100 的整图目标仍待达成。
+V100 在 6 个新种子上均通过 A1 波浪坡，零跌倒、零碰撞。爬坡加步频的短回放有小幅改善，尚未写入部署配置。V100 的开发种子 613705 完成整图。V94 的独立整图验收为 **2/7**，不能用 A1 的 6/6 替代整图 99/100。
 
 [上一轮空路线记忆结果与复跑](results/steel-will-20261202/)
 

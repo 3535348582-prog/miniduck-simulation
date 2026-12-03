@@ -1,0 +1,24 @@
+[
+  {
+    "section": "A1",
+    "seed": 619001,
+    "physical_start_s": 159.0,
+    "physical_end_exclusive_s": 210.0,
+    "duration_s": 51.0,
+    "fps": 25,
+    "asset": "docs/assets/steel-will-v100-a1-619001-1x.mp4",
+    "sha256": "3678fd4bf0a7a03d07221a9804f7d08f7c5335b2da6b8b8093bf842ae6fd2393",
+    "bytes": 1023862
+  },
+  {
+    "section": "B8",
+    "seed": 613705,
+    "physical_start_s": 1094.02,
+    "physical_end_exclusive_s": 1102.82,
+    "duration_s": 8.8,
+    "fps": 25,
+    "asset": "docs/assets/steel-will-b8-v94-v100-613705-1x.mp4",
+    "sha256": "1049fb9590055f508225e961e202fcb98fca1ced62da08dc545509667da2579e",
+    "bytes": 353862
+  }
+]

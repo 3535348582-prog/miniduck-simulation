@@ -1,7 +1,8 @@
-"""Render the last hill through the dance from one continuous native run."""
+"""Render a continuous native navigation window or the complete finish and dance."""
 
 import argparse
 import json
+import math
 from pathlib import Path
 import subprocess
 import sys
@@ -16,6 +17,7 @@ def main():
     for name in ("repo", "training", "assets", "run", "out"):
         parser.add_argument("--" + name, required=True, type=lambda value: Path(value).resolve())
     parser.add_argument("--start", required=True, type=float)
+    parser.add_argument("--end", type=float, help="End a navigation-only segment at this simulation time")
     parser.add_argument("--show-walls", action="store_true")
     args = parser.parse_args()
     sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
@@ -28,17 +30,28 @@ def main():
     folder = args.run / "precision"
     layout = json.loads((folder / "layout.json").read_text(encoding="utf-8"))
     report = json.loads((folder / "report.json").read_text(encoding="utf-8"))
-    live = report["independent_memory_finish"]
-    if not live["passed"] or not live["continuity"]["clock_contiguous"]:
-        raise ValueError("A continuous physical finish and dance are required")
     with np.load(folder / "trace.npz", allow_pickle=False) as trace:
-        times = np.r_[trace["path"][:, 0], trace["memory_dance_t"]]
-        poses = np.vstack((trace["qpos"], trace["memory_dance_qpos"]))
+        times = trace["path"][:, 0]
+        poses = trace["qpos"]
+        if len(times) < 2 or len(poses) != len(times) or not np.allclose(np.diff(times), .04):
+            raise ValueError("Expected continuous native navigation poses at 25 Hz")
+        if args.end is None:
+            live = report["independent_memory_finish"]
+            if not live["passed"] or not live["continuity"]["clock_contiguous"]:
+                raise ValueError("A continuous physical finish and dance are required")
+            times = np.r_[times, trace["memory_dance_t"]]
+            poses = np.vstack((poses, trace["memory_dance_qpos"]))
     finish = report["seconds"]
-    end = times[-1]
-    deadline_label = "Navigation within 1350 s" if finish <= 1350. else "1350 s deadline exceeded"
-    if not times[0] <= args.start < finish < end:
-        parser.error("Start inside the recorded navigation")
+    if args.end is not None:
+        start, end = args.start, args.end
+        if not math.isfinite(start) or not math.isfinite(end) or not times[0] <= start < end <= times[-1] + 1e-8:
+            parser.error("The segment must stay within the recorded navigation poses")
+        deadline_label = "Segment only / no full-course result"
+    else:
+        end = times[-1]
+        if not times[0] <= args.start < finish < end:
+            parser.error("Start inside the recorded navigation")
+        deadline_label = "Navigation within 1350 s" if finish <= 1350. else "1350 s deadline exceeded"
     fps, width, view_height = 25, 832, 464
     height = view_height + 68
     ffmpeg = [get_ffmpeg_exe(), "-n", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
