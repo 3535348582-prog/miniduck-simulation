@@ -5,7 +5,7 @@ sys.path.insert(0,str(ROOT.parent/'pc-wifi-teleop-v5/kit/deployment/scripts'))
 from keymap import classify
 
 TABLE="""W / S        前进 / 后退
-1 / 7 / 8    普通 / 原平地快走 / 纠偏快走（先松方向键；快走仅作用于单独 W，板端仅无动力）
+1 / 7 / 8 / 9    普通 / 原平地快走 / 纠偏 / 长直行（松方向键选档；仅单独 W，板端无动力）
 A / D        向左转 / 向右转（不下横移指令）
 W+A / W+D    向前同时左转 / 右转（真实双轴指令）
 Q / E        左横移 / 右横移（不下转向指令）
@@ -56,7 +56,7 @@ def main():
     import tkinter as tk
     root=tk.Tk();root.title('MiniDuck | '+('实机 · 有动力' if a.live else '无电机测试'))
     root.resizable(False,False)
-    cap='V103 | 1 normal / 2 crest / 3 valley / 4 runout / 5 plateau / 6 crest_fast / 7 flat_fast / 8 flat_straight | no motors'
+    cap='V103 | 1 normal / 2 crest / 3 valley / 4 runout / 5 plateau / 6 crest_fast / 7 flat_fast / 8 flat_straight / 9 flat_endurance | no motors'
     tk.Label(root,text=TABLE+'\n'+cap,justify='left',padx=18,pady=10,font=('Microsoft YaHei',12)).pack()
     info=tk.StringVar(value='点击本窗口以取得焦点，再操作；切换窗口将退出。')
     tk.Label(root,textvariable=info,wraplength=650,justify='left',padx=10,pady=10).pack()
@@ -81,7 +81,7 @@ def main():
             q.put(None)
         threading.Thread(target=reader,daemon=True).start()
     cue='normal'
-    cue_names=('normal','crest','valley','runout','plateau','crest_fast','flat_fast','flat_straight')
+    cue_names=('normal','crest','valley','runout','plateau','crest_fast','flat_fast','flat_straight','flat_endurance')
     last_key,held_since=None,time.monotonic()
     def poll():
         nonlocal was_focused,note,last_key,held_since,cue

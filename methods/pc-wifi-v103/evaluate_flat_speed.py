@@ -9,13 +9,13 @@ EXTRA=[(.35,.94),(-.35,1.08),(.8,1.01),(-.8,.96),(1.25,.925),(-1.25,1.075)]
 FRESH=[(-1.4,.93),(1.4,1.07),(.6,.98),(-.6,1.02),(.2,1.09),(-.2,.91)]
 # Untouched when comparing .038 with .0365 on the first fifteen conditions.
 BLIND=[(-1.15,.97),(1.15,1.03),(-.55,.935),(.55,1.065),(-.1,1.045),(.1,.955),(-.95,1.085),(.95,.915)]
-def once(name,roll,mu,duration):
+def once(name,roll,mu,duration,release=.8):
     ev=[]
     def observe(sim,t,key):
         mat=sim.data.site_xmat[sim.imu].reshape(3,3)
         ev.append((float(t),key,float(sim.data.qpos[0]),float(sim.data.qpos[1]),math.atan2(float(mat[1,0]),float(mat[0,0])),
                    float(np.linalg.norm(sim.data.ctrl-sim.data.qpos[sim.qaddr],ord=np.inf))))
-    r=b.run("v103","forward",0,roll,mu,duration=duration,soft_stop=True,observe=observe,profile=name)
+    r=b.run("v103","forward",0,roll,mu,duration=duration,release=release,soft_stop=True,observe=observe,profile=name)
     i=next((i for i,x in enumerate(ev) if x[1]=="forward"),None)
     if i is None:
         return dict(roll=roll,friction=mu,held_s=0.,forward_cm=0.,avg_cm_s=0.,guard=r["guard"],full=False,board_pass=False,target_pass=False)
@@ -26,7 +26,11 @@ def once(name,roll,mu,duration):
     ts=np.array([x[0]-start[0] for x in ev[i:j+1]]); full=ev[j][1]=='idle' and abs(ts[-1]-duration)<=.025
     speed=float(f[-1]/ts[-1]) if ts[-1]>0 else 0.
     segments=[float((np.interp(t+10,ts,f)-np.interp(t,ts,f))/10) for t in range(0,int(duration),10) if ts[-1]+.001>=t+10]
+    after=ev[j:] if ev[j][1]=='idle' else []
+    release_dist=[100*math.hypot(x[2]-ev[j][2],x[3]-ev[j][3]) for x in after]
     row=dict(roll=roll,friction=mu,held_s=float(ts[-1]),forward_cm=float(f[-1]),avg_cm_s=speed,
+             release_observed_s=float(after[-1][0]-after[0][0]) if after else None,
+             release_peak_cm=max(release_dist,default=None),release_end_from_key_up_cm=release_dist[-1] if after else None,
              final_side_cm=float(l[-1]),side_at_5_10_20_30_cm=[float(np.interp(t,ts,l)) if ts[-1]+.001>=t else None for t in (5,10,20,30)],
              segments_10s_cm_s=segments,max_side_cm=float(np.max(np.abs(l))),heading_delta_deg=r["turn_deg"],
              max_joint_error_rad=max(x[5] for x in ev[i:j+1]),release_drift_cm=100*r["post_shift_m"],guard=r["guard"],

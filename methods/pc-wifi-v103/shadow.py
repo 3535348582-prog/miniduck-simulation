@@ -61,7 +61,7 @@ def main(seconds,pitch_trim=False):
             if trim is not None: trim.sample(data["gravity"],tick)
             assist.name=None if kb.lease.profile=='normal' else kb.lease.profile
             cmd=assist.command(kb.intent.motion,cmd) if armed else np.zeros(3)
-            ease.input(kb.intent.motion if armed else "brake",tick)
+            ease.input(kb.intent.motion if armed else "brake",tick,assist.name)
             row=proposal(policy,data,cmd,kb.intent.motion,armed,kb.dance_requested,trim)
             row.update(ankle_trim_action=trim.trim if trim is not None else 0.,pitch_trim=pitch_trim,profile=kb.lease.profile,phase_rate=assist.rate,gyro=data['gyro'].tolist(),
                        accel=data['accel'].tolist(),dq=data['dq'].tolist(),

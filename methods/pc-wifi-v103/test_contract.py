@@ -70,4 +70,21 @@ class Contract(unittest.TestCase):
         l=ProfileLease();self.assertEqual(l.accept(l.issue(0.)+' forward:flat_straight',.01),'conflict')
         self.assertEqual(l.accept(l.issue(.03)+' idle:flat_straight',.04),'idle')
         self.assertEqual(l.accept(l.issue(.06)+' forward:flat_straight',.07),'forward')
+    def test_endurance_profile_and_release_isolation(self):
+        from assist import ManualAssist
+        from release import NativeRelease
+        from cues import ProfileLease
+        a=ManualAssist('flat_endurance');w=np.array([.038,0.,0.]);obs=np.zeros(75,np.float32);obs[6]=w[0];obs[-1]=1.
+        np.testing.assert_array_equal(a.command('forward',w),w)
+        q=a.steering_observation(obs); self.assertAlmostEqual(float(np.degrees(np.arctan2(q[-2],q[-1]))),-1.25,places=5)
+        for key in ('idle','brake','conflict','up','down','back','arcR','arcL','sideR','sideL','left','right'):
+            a.command(key,w);self.assertIs(a.steering_observation(obs),obs)
+        lease=ProfileLease();self.assertEqual(lease.accept(lease.issue(0.)+' forward:flat_endurance',.01),'conflict')
+        self.assertEqual(lease.accept(lease.issue(.03)+' idle:flat_endurance',.04),'idle')
+        p=fp.HeadingPolicy.load(board.MODEL);s=NativeRelease(p);t=0.
+        for old,key,expected in [('flat_endurance','forward',.60),('flat_straight','forward',.45),('flat_endurance','arcL',.45),('flat_endurance','up',.45)]:
+            s.input(key,t,old);s.input('idle',t+.02,'normal')
+            self.assertEqual(s.transition_s,expected)
+            s.input('idle',t+.04);self.assertEqual(s.transition_s,expected)
+            s.input('brake',t+.06);self.assertIsNone(s.at);t+=1
 if __name__=='__main__':unittest.main()

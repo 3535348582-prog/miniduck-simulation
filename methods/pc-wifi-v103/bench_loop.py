@@ -85,7 +85,7 @@ def run(model,key,lead,roll=0.,friction=1.,grade=0.,variant=None,duration=4.,rel
                 if assist.name is not None:
                     from assist import PROFILES
                     if assist.name not in PROFILES: raise ValueError("unknown terrain cue")
-            if easing is not None: easing.input(ev,t)
+            if easing is not None: easing.input(ev,t,assist.name)
             if observe is not None: observe(sim,t,ev)
             arm=self.intent.receive(ev,t)
             vec,self.dance_requested=self.intent.commands(t,self.speeds)
