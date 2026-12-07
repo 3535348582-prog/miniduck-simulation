@@ -5,6 +5,7 @@
   python methods/pc-wifi-v103/pc.py --keys
   python methods/pc-wifi-v103/keyboard_sim.py --grade 5
 平地快走（V103 原生仿真）：python methods/pc-wifi-v103/keyboard_sim.py --flat
+若要降低侧偏：松方向键按 8，再持续按 W。7 为旧快走对照，1 为普通档；参见 methods/pc-wifi-v103/FLAT-STRAIGHT.md。
 在键盘控制小窗点按空格解锁，等一秒；松开方向键按 7，再持续按 W。松 W 停，松键按 1 回普通档。坡道、转弯和后退不使用该提速。见 methods/pc-wifi-v103/FLAT-SPEED.md；仿真结果不等同于真机。
 10° 研究档（仅按住 W，不含自主感知）：python methods/pc-wifi-v103/keyboard_sim.py --grade 10 --pitch-trim
 板端另按 methods/pc-wifi-v103/README.md 准备，同版本放到 ~/miniduck-simulation，保留这台机器自己的标定。

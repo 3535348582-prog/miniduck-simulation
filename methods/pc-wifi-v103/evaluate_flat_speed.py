@@ -27,6 +27,7 @@ def once(name,roll,mu,duration):
     speed=float(f[-1]/ts[-1]) if ts[-1]>0 else 0.
     segments=[float((np.interp(t+10,ts,f)-np.interp(t,ts,f))/10) for t in range(0,int(duration),10) if ts[-1]+.001>=t+10]
     row=dict(roll=roll,friction=mu,held_s=float(ts[-1]),forward_cm=float(f[-1]),avg_cm_s=speed,
+             final_side_cm=float(l[-1]),side_at_5_10_20_30_cm=[float(np.interp(t,ts,l)) if ts[-1]+.001>=t else None for t in (5,10,20,30)],
              segments_10s_cm_s=segments,max_side_cm=float(np.max(np.abs(l))),heading_delta_deg=r["turn_deg"],
              max_joint_error_rad=max(x[5] for x in ev[i:j+1]),release_drift_cm=100*r["post_shift_m"],guard=r["guard"],
              full=bool(full),board_pass=r["passed"])

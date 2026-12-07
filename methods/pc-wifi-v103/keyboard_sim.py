@@ -12,7 +12,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     terrain=parser.add_mutually_exclusive_group()
     terrain.add_argument("--grade",type=int,choices=(1,5,8,10),default=5)
-    terrain.add_argument("--flat",action="store_true",help="Level floor: 1 normal / 7 flat_fast. Select with motion keys up.")
+    terrain.add_argument("--flat",action="store_true",help="Level floor: 1 normal / 7 flat_fast / 8 flat_straight. Select with motion keys up.")
     parser.add_argument("--legacy-stop",action="store_true",help="Compare with immediate return home")
     parser.add_argument("--pitch-trim",action="store_true",help="Experimental IMU ankle feedback on straight W only")
     a=parser.parse_args()
@@ -22,8 +22,8 @@ def main():
     root=tk.Tk();root.title("V103 | keyboard control | simulation only")
     msg=tk.StringVar(value="Click here, press and release Space to arm, then hold W after one second.")
     tk.Label(root,textvariable=msg,padx=16,pady=16).pack()
-    modes=((None,"crest","valley","runout","plateau","crest_fast","flat_fast") if a.flat else (None,"crest","valley","runout","plateau","crest_fast"))
-    tk.Label(root,text="W/S / A/D / WA/WD / Q/E / Shift+W/S / Space pause / Esc quit\n1 normal / 2 crest / 3 valley / 4 runout / 5 plateau / 6 crest_fast"+(" / 7 flat_fast" if a.flat else "")+" (select with motion keys released)").pack()
+    modes=((None,"crest","valley","runout","plateau","crest_fast","flat_fast","flat_straight") if a.flat else (None,"crest","valley","runout","plateau","crest_fast"))
+    tk.Label(root,text="W/S / A/D / WA/WD / Q/E / Shift+W/S / Space pause / Esc quit\n1 normal / 2 crest / 3 valley / 4 runout / 5 plateau / 6 crest_fast"+(" / 7 flat_fast / 8 flat_straight" if a.flat else "")+" (select with motion keys released)").pack()
     root.update()
     viewer=None; wall=None; started=None;focused=False;mode=None;closed=False
     def close():

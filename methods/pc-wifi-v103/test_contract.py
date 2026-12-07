@@ -55,4 +55,19 @@ class Contract(unittest.TestCase):
         l=ProfileLease()
         for i,(m,expected) in enumerate([('forward:flat_fast','conflict'),('idle:flat_fast','idle'),('forward:flat_fast','forward')]):
             t=.04*i;self.assertEqual(l.accept(l.issue(t)+' '+m,t+.01),expected)
+    def test_straight_reference_only_no_sensor_or_guard_mutation(self):
+        from assist import ManualAssist
+        from cues import ProfileLease
+        w=np.array([.038,0.,0.]);obs=np.zeros(75,np.float32);obs[6]=.038;obs[-1]=1.
+        a=ManualAssist('flat_straight'); pristine=obs.copy()
+        np.testing.assert_array_equal(a.command('forward',w),w)
+        steered=a.steering_observation(obs)
+        self.assertAlmostEqual(np.degrees(np.arctan2(steered[-2],steered[-1])),-2.,places=5)
+        np.testing.assert_array_equal(steered[:-2],obs[:-2]);np.testing.assert_array_equal(obs,pristine)
+        for m in ('idle','arcL','arcR','left','right','sideL','sideR','back','up','down','brake','conflict'):
+            a.command(m,w);self.assertIs(a.steering_observation(obs),obs)
+        a.name='flat_fast';a.command('forward',w);self.assertIs(a.steering_observation(obs),obs)
+        l=ProfileLease();self.assertEqual(l.accept(l.issue(0.)+' forward:flat_straight',.01),'conflict')
+        self.assertEqual(l.accept(l.issue(.03)+' idle:flat_straight',.04),'idle')
+        self.assertEqual(l.accept(l.issue(.06)+' forward:flat_straight',.07),'forward')
 if __name__=='__main__':unittest.main()
