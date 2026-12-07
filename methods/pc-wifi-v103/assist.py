@@ -5,7 +5,7 @@ Do not import simulation into hardware or infer ground height from IMU alone.
 import numpy as np
 # vx m/s, phase increment per accepted motor write. Keep *current* operator
 # heading reference, not the archived absolute/map-dependent heading.
-PROFILES={"crest":(.052,1.24),"crest_fast":(.058,1.24),"valley":(.032,.88),"runout":(.055,1.0),"plateau":(.058,1.32)}
+PROFILES={"crest":(.052,1.24),"crest_fast":(.058,1.24),"valley":(.032,.88),"runout":(.055,1.0),"plateau":(.058,1.32),"flat_fast":(.038,1.)}
 class ManualAssist:
     def __init__(self,name):
         self.name=name
@@ -14,6 +14,14 @@ class ManualAssist:
         self.active_ticks=0
     def command(self,motion,vec):
         self.rate=1.
+        if self.name=="flat_fast":
+            # Human-selected level ground only. Never boost turns, slopes or reverse.
+            if motion=="forward" and vec[0]>.01 and not np.any(vec[1:]):
+                if not getattr(self,"last",0.): self.last=float(vec[0])
+                self.last=min(PROFILES["flat_fast"][0],max(float(vec[0]),self.last+.0005))
+                vec=vec.copy();vec[0]=self.last
+            else:self.last=0.
+            return vec
         if self.name and motion in ("forward","up","down") and vec[0]>.01 and not np.any(vec[1:]):
             speed,self.rate=PROFILES[self.name]
             vec=vec.copy()

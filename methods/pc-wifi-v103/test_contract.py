@@ -39,4 +39,20 @@ class Contract(unittest.TestCase):
         self.assertEqual(out['servo_position_writes'],0);self.assertEqual(len(out['proposed_target']),10)
         for armed,dance in ((False,False),(True,True)):
             self.assertEqual(shadow.proposal(p,data,[.025,0,0],'forward',armed,dance)['command'],[0.,0.,0.])
+    def test_flat_fast_only_changes_pure_w(self):
+        from assist import ManualAssist
+        from cues import ProfileLease
+        a=ManualAssist('flat_fast'); normal=ManualAssist(None)
+        w=np.array([.025,0.,0.]); test=lambda motion,v:a.command(motion,v)
+        self.assertAlmostEqual(test('forward',w)[0],.0255)
+        for _ in range(50):out=test('forward',w)
+        self.assertAlmostEqual(out[0],.038)
+        self.assertEqual(a.rate,1.);np.testing.assert_array_equal(normal.command('forward',w),w)
+        for motion,v in [('arcL',[.025,0,.1]),('arcR',[.025,0,-.1]),('back',[-.02,0,0]),('up',w),('down',w),('forward',[.025,.001,0]),('idle',[0.,0,0])]:
+            vec=np.asarray(v);np.testing.assert_array_equal(test(motion,vec),vec)
+            self.assertEqual(a.last,0.)
+        self.assertAlmostEqual(test('forward',w)[0],.0255)
+        l=ProfileLease()
+        for i,(m,expected) in enumerate([('forward:flat_fast','conflict'),('idle:flat_fast','idle'),('forward:flat_fast','forward')]):
+            t=.04*i;self.assertEqual(l.accept(l.issue(t)+' '+m,t+.01),expected)
 if __name__=='__main__':unittest.main()

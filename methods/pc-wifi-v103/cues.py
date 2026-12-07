@@ -1,6 +1,6 @@
 """V103-only extension of the existing board heartbeat, for NO-MOTOR modes."""
 from wifi_keys import Lease,WifiKeyboard
-CHOICES=('normal','crest','valley','runout','plateau','crest_fast')
+CHOICES=('normal','crest','valley','runout','plateau','crest_fast','flat_fast')
 class ProfileLease(Lease):
     def __init__(self,timeout=.25):
         super().__init__(timeout);self.profile='normal'

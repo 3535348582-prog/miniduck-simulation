@@ -16,6 +16,7 @@ def files():
       'control/__init__.py','control/victory_dance.py','control/victory_dance_10s.py']]
     common += [KIT/'pc_control.py',KIT/'队友上机提示词.txt',KIT/'environment/robot.txt']
     method=[H/s for s in ['board.py','pc.py','assist.py','cues.py','shadow.py','release.py','bench_loop.py','ridge.py','pitch_trim.py','keyboard_sim.py','evaluate_pitch.py','test_contract.py','test_pitch_trim.py','model/policy.json','model/policy.onnx','model/reference.npz','pitch-paired.json']]
+    method += [H/s for s in ['evaluate_flat_speed.py','render_flat_speed.py','flat-speed-30s.json','FLAT-SPEED.md']]
     out={p.relative_to(ROOT).as_posix():p.read_bytes() for p in common+method}
     for path in method:
         if path.parent == H and path.suffix in ('.py','.json'):
