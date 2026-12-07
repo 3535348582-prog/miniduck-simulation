@@ -5,7 +5,7 @@ Do not import simulation into hardware or infer ground height from IMU alone.
 import numpy as np
 # vx m/s, phase increment per accepted motor write. Keep *current* operator
 # heading reference, not the archived absolute/map-dependent heading.
-PROFILES={"crest":(.052,1.24),"valley":(.032,.88),"runout":(.055,1.0),"plateau":(.058,1.32)}
+PROFILES={"crest":(.052,1.24),"crest_fast":(.058,1.24),"valley":(.032,.88),"runout":(.055,1.0),"plateau":(.058,1.32)}
 class ManualAssist:
     def __init__(self,name):
         self.name=name

@@ -13,6 +13,7 @@ def proposal(policy,packet,command,motion,armed,requested_dance):
     if max(abs(cmd))>.01: policy.commit(action,target)
     else:
         policy.reset()
+        policy.targets=target.copy()
     return dict(mode="sensor_shadow",motion=motion,armed=armed,command=cmd.tolist(),
                 proposed_action=action.tolist(),proposed_target=target.tolist(),observed_q=packet["q"].tolist(),
                 imu_heading_rad=packet["heading"],contacts=packet["contacts"].tolist(),
@@ -26,7 +27,9 @@ def main(seconds):
     from mini_bdx_runtime.feet_contacts import FeetContacts
     from mini_bdx_runtime.rustypot_position_hwi import HWI
     from foot_order import OrderedFeet,checked_order
-    from wifi_keys import WifiKeyboard
+    from cues import ProfileKeys
+    from assist import ManualAssist
+    from release import NativeRelease
     if not (Path.home()/".config/miniduck/imu_calib_data.pkl").is_file():raise RuntimeError("Calibrate this board's IMU first")
     order=checked_order()
     cfg=Path.home()/"duck_config.json"
@@ -41,7 +44,8 @@ def main(seconds):
     fp.wait_heading_ready(imu,fp.HeadingPolicy(policy.contract))
     feet=OrderedFeet(FeetContacts(),order)
     try:
-        kb=WifiKeyboard((.025,.020,.025,.20),1,False)
+        assist=ManualAssist(None);assist.bind(policy);ease=NativeRelease(policy)
+        kb=ProfileKeys((.025,.020,.025,.20),1,False)
         armed=False; start=time.monotonic()
         while time.monotonic()-start<seconds:
             tick=time.monotonic()
@@ -49,7 +53,13 @@ def main(seconds):
             if kb.force_pause:armed=False
             elif buttons.A.triggered:armed=not armed
             data=fp.read_packet(bus,imu,feet,time)
+            assist.name=None if kb.lease.profile=='normal' else kb.lease.profile
+            cmd=assist.command(kb.intent.motion,cmd) if armed else np.zeros(3)
+            ease.input(kb.intent.motion if armed else "brake",tick)
             row=proposal(policy,data,cmd,kb.intent.motion,armed,kb.dance_requested)
+            row.update(profile=kb.lease.profile,phase_rate=assist.rate,gyro=data['gyro'].tolist(),
+                       accel=data['accel'].tolist(),dq=data['dq'].tolist(),
+                       packet_age_s=data['age'],pitch_deg=data['pitch'],roll_deg=data['roll'])
             if not hasattr(kb,'next_shadow') or tick>=kb.next_shadow:
                 print('SHADOW '+json.dumps(row),flush=True);kb.next_shadow=tick+.25
             time.sleep(max(0,.02-(time.monotonic()-tick)))

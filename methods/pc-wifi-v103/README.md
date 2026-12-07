@@ -34,7 +34,7 @@ python methods/pc-wifi-v103/evaluate_ridge.py --out ridge-local.json
 python methods/pc-wifi-v103/keyboard_sim.py --grade 5
 ```
 
-仿真窗看鸭子，**焦点放在按键小窗**；按一下空格解锁，等一秒，再按住方向键。W/S 前进/倒退；A/D 原地左转/右转；WA/WD 边走边转；Q/E 横移；Shift+W/S 面对坡面向前上/下坡（Shift+S 不是倒车）；松键归零；Esc 退出。Tab 只代表操作者确认平地终点后请求庆祝，不是识别终点的传感器。这是按键含义，不是通过能力列表。数字 1–5（松开方向键时选择）是正常/crest/valley/runout/plateau 手动辅助，仅在仿真中生效。GUI 默认使用新松键过渡；加 --legacy-stop 可复现实验对照。要重录相同对照，可安装 Pillow、imageio-ffmpeg 并执行 `python methods/pc-wifi-v103/record.py --out ridge-local.mp4`。
+仿真窗看鸭子，**焦点放在按键小窗**；按一下空格解锁，等一秒，再按住方向键。W/S 前进/倒退；A/D 原地左转/右转；WA/WD 边走边转；Q/E 横移；Shift+W/S 面对坡面向前上/下坡（Shift+S 不是倒车）；松键归零；Esc 退出。Tab 只代表操作者确认平地终点后请求庆祝，不是识别终点的传感器。这是按键含义，不是通过能力列表。数字 1–6（松开方向键时选择）是正常/crest/valley/runout/plateau/crest_fast 手动提示，可在仿真和真实板端无动力预演中使用。GUI 默认使用新松键过渡；加 --legacy-stop 可复现实验对照。要重录相同对照，可安装 Pillow、imageio-ffmpeg 并执行 `python methods/pc-wifi-v103/record.py --out ridge-local.mp4`。
 
 ## 3. 组长：板端无动力联调
 
@@ -59,3 +59,5 @@ python methods/pc-wifi-v103/pc.py robot@ROBOT_IP --shadow --seconds 30
 ```text
 python methods/pc-wifi-v103/trace_parity.py --project . --classroom PATH_TO_MINIDUCK_CLASSROOM --assets PATH_TO_NATIVE_GATE --out snapshot-local.json
 ```
+
+**坡段交接实验**：[原图 5 个实际恢复点、3 种方式、各最多 2 秒](native-handovers.json)。从同一运动中快照、同一动作历史和原图摩擦开始；普通 W 在 5 段中有 3 段提前触发航向姿态保护。给出当时正确档位（由原轨迹提供，不是自主识别），使用相对 IMU 航向，5 段都完成 100 个 tick，其中 619012 坡顶前进 10.8 cm。不含冷启动、实机或板端完整保护，不是整程成绩。用与 trace_parity.py 相同的参数运行 probe_handover.py 即可复核。

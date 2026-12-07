@@ -19,7 +19,7 @@ def main():
     root=tk.Tk();root.title("V103 | keyboard control | simulation only")
     msg=tk.StringVar(value="Click here, press and release Space to arm, then hold W after one second.")
     tk.Label(root,textvariable=msg,padx=16,pady=16).pack()
-    tk.Label(root,text="W/S / A/D / WA/WD / Q/E / Shift+W/S / Space pause / Esc quit\n1 normal / 2 crest / 3 valley / 4 runout / 5 plateau (select with motion keys released)").pack()
+    tk.Label(root,text="W/S / A/D / WA/WD / Q/E / Shift+W/S / Space pause / Esc quit\n1 normal / 2 crest / 3 valley / 4 runout / 5 plateau / 6 crest_fast (select with motion keys released)").pack()
     root.update()
     viewer=None; wall=None; started=None;focused=False;mode=None;closed=False
     def close():
@@ -42,7 +42,7 @@ def main():
         keys={k for k,n in dict(w=87,a=65,s=83,d=68,q=81,e=69,shift=16,space=32,tab=9,esc=27).items() if focus and pressed(n)}
         key=classify(keys)
         if focus and key=="idle":
-            for i,name in enumerate((None,"crest","valley","runout","plateau"),49):
+            for i,name in enumerate((None,"crest","valley","runout","plateau","crest_fast"),49):
                 if pressed(i):mode=name;break
         msg.set(f"V103 | held={key} | operator profile={mode or 'normal'} | sim t={t:.1f}s")
         viewer.cam.lookat[:]=sim.data.qpos[:3];viewer.sync()

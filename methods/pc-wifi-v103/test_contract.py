@@ -23,6 +23,15 @@ class Contract(unittest.TestCase):
         l=Lease();t=l.issue(0.);self.assertEqual(l.accept(t+' arcR',.02),'arcR')
         t=l.issue(.03)
         with self.assertRaises(RuntimeError):l.accept(t+' forward',.40)
+    def test_cue_protocol(self):
+        from cues import ProfileLease
+        p=ProfileLease()
+        for i,(wire,expected,profile) in enumerate((('forward:crest','conflict','normal'),('idle:crest','idle','crest'),('forward:crest','forward','crest'),('forward:valley','conflict','crest'),('brake:valley','brake','crest'),('quit:valley','quit','crest'))):
+            t=i*.04;token=p.issue(t)
+            self.assertEqual(p.accept(token+' '+wire,t+.01),expected)
+            self.assertEqual(p.profile,profile)
+        token=p.issue(.25)
+        with self.assertRaises(ValueError):p.accept(token+' idle:fake',.26)
     def test_shadow(self):
         p=fp.HeadingPolicy.load(board.MODEL)
         data=dict(q=p.default.copy(),dq=np.zeros(10),gyro=[0,0,0],accel=[0,0,9.81],contacts=np.ones(2),heading=0)

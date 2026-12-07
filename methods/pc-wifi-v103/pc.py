@@ -18,7 +18,7 @@ VK={'w':87,'a':65,'s':83,'d':68,'q':81,'e':69,'shift':16,'space':32,'tab':9,'esc
 def board_message(line):
     if line.startswith('@LINK '):
         d=json.loads(line[6:])
-        return f"板端无动力：收到 {d['received']}，持续 {d['held_s']} s；有效回包 {d['valid_frames']}，最大间隔 {d['max_gap_ms']} ms"
+        return f"板端无动力：收到 {d['received']}，板端档位 {d.get('profile','normal')}，持续 {d['held_s']} s；有效回包 {d['valid_frames']}，最大间隔 {d['max_gap_ms']} ms"
     if line.startswith('NOT ENABLED in this session:'):
         return '板端已拒绝：本次模式未开放 '+line.partition(':')[2].strip()
     if not line.startswith('@FIELD '): return line
@@ -53,7 +53,7 @@ def main():
     import tkinter as tk
     root=tk.Tk();root.title('MiniDuck | '+('实机 · 有动力' if a.live else '无电机测试'))
     root.resizable(False,False)
-    cap='V103 · no legacy fallback · live keys restricted by board; slopes/dance not cleared'
+    cap='V103 | 1 normal / 2 crest / 3 valley / 4 runout / 5 plateau / 6 crest_fast | no motors'
     tk.Label(root,text=TABLE+'\n'+cap,justify='left',padx=18,pady=10,font=('Microsoft YaHei',12)).pack()
     info=tk.StringVar(value='点击本窗口以取得焦点，再操作；切换窗口将退出。')
     tk.Label(root,textvariable=info,wraplength=650,justify='left',padx=10,pady=10).pack()
@@ -77,14 +77,19 @@ def main():
             for line in proc.stdout:q.put(line.strip())
             q.put(None)
         threading.Thread(target=reader,daemon=True).start()
+    cue='normal'
+    cue_names=('normal','crest','valley','runout','plateau','crest_fast')
     last_key,held_since=None,time.monotonic()
     def poll():
-        nonlocal was_focused,note,last_key,held_since
+        nonlocal was_focused,note,last_key,held_since,cue
         focused=root.focus_displayof() is not None
         if was_focused and not focused:close();return
         was_focused|=focused
         keys={k for k,v in VK.items() if getkey(v)&0x8000} if focused else set()
         state=classify(keys)
+        if focused and state=='idle':
+            for i,name in enumerate(cue_names,49):
+                if getkey(i)&0x8000: cue=name;break
         now=time.monotonic()
         if state!=last_key:last_key,held_since=state,now
         if state=='quit':close();return
@@ -93,11 +98,11 @@ def main():
             if line is None:
                 code=proc.wait(); print('SSH exited:',code,flush=True);close(bool(code));return
             if re.fullmatch(r'@DUCK2 [0-9a-f]{24}',line):
-                try:proc.stdin.write(line.split()[1]+' '+state+'\n');proc.stdin.flush()
+                try:proc.stdin.write(line.split()[1]+' '+state+':'+cue+'\n');proc.stdin.flush()
                 except (OSError,ValueError):close(True);return
             elif line:
                 note=board_message(line); print(line,flush=True)
-        info.set(f'电脑按键：{state}（持续 {now-held_since:.1f} s） | '+('本机显示，不连机器人' if a.desk_test else note))
+        info.set(f'电脑按键：{state} | 地形提示：{cue}（持续 {now-held_since:.1f} s） | '+('本机显示，不连机器人' if a.desk_test else note))
         root.after(10,poll)
     root.protocol('WM_DELETE_WINDOW',close);root.after(10,poll)
     try:root.mainloop()

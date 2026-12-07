@@ -34,15 +34,15 @@ def main():
         return shadow.main(args.max_seconds)
     if args.link_check:
         import time
-        from wifi_keys import WifiKeyboard
-        k=WifiKeyboard((.025,.020,.025,.20),1,False)
+        from cues import ProfileKeys
+        k=ProfileKeys((.025,.020,.025,.20),1,False)
         start=time.monotonic(); previous=None; last_msg=0.
         try:
             while time.monotonic()-start < args.max_seconds:
                 k.get_last_command()
                 now=time.monotonic()
                 if k.raw_name!=previous or now-last_msg>=.25:
-                    print('@LINK '+json.dumps(dict(received=k.raw_name,mapped=k.intent.motion,
+                    print('@LINK '+json.dumps(dict(received=k.raw_name,profile=k.lease.profile,mapped=k.intent.motion,
                         servo_position_writes=0,**k.link_metrics(now))),flush=True)
                     previous,last_msg=k.raw_name,now
                 time.sleep(.015)
