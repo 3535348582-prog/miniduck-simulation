@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+model/policy.json -text
+*.npz binary
+*.onnx binary

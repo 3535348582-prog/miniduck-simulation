@@ -1,0 +1,165 @@
+{
+  "accelerometer_semantics": "body specific force including gravity; no invented offset",
+  "action_clip": 1.0,
+  "action_scale": 0.25,
+  "checkpoint": "original artifact: 000000122880",
+  "default_joint_positions": [
+    0.0,
+    0.0,
+    -0.399379879236,
+    1.5,
+    -0.623843669891,
+    0.0,
+    0.0,
+    0.399379879236,
+    1.5,
+    -0.623843669891
+  ],
+  "diagnostic_only": true,
+  "dof_vel_scale": 0.05,
+  "dt": 0.02,
+  "export_parity": {
+    "max_abs_error": 1.5459954738616943e-06,
+    "samples": 514
+  },
+  "hardware_accepted": false,
+  "heading_estimator": "gyro/gravity relative yaw for short supervised probe only",
+  "heading_features": "sin(yaw-reference), cos(yaw-reference); [0,1] for stop or commanded yaw",
+  "heading_reference": "Latch IMU heading when command axis/sign or stop/move mode changes; hold through speed changes",
+  "history_semantics": "observation t includes actions t-1,t-2,t-3; post-limit last target",
+  "initial_qpos_wxyz": [
+    0.0,
+    0.0,
+    0.14027126133441925,
+    0.9745764136314392,
+    0.0,
+    0.22405536472797394,
+    0.0,
+    0.0,
+    0.0,
+    -0.3993798792362213,
+    1.5,
+    -0.6238436698913574,
+    0.0,
+    0.0,
+    0.3993798792362213,
+    1.5,
+    -0.6238436698913574
+  ],
+  "joint_limits": [
+    [
+      -0.5235987755982979,
+      0.5235987755982997
+    ],
+    [
+      -0.4363323129985815,
+      0.43633231299858327
+    ],
+    [
+      -1.2217304763960306,
+      0.5235987755982988
+    ],
+    [
+      -1.5707963267948966,
+      1.5707963267948966
+    ],
+    [
+      -1.5707963267948957,
+      1.5707963267948974
+    ],
+    [
+      -0.523598775598297,
+      0.5235987755983006
+    ],
+    [
+      -0.4363323129985797,
+      0.43633231299858505
+    ],
+    [
+      -0.5235987755982988,
+      1.2217304763960306
+    ],
+    [
+      -1.5707963267948966,
+      1.5707963267948966
+    ],
+    [
+      -1.5707963267948957,
+      1.5707963267948974
+    ]
+  ],
+  "joint_order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "max_motor_velocity": 5.24,
+  "observation_layout": {
+    "accelerometer": [
+      3,
+      6
+    ],
+    "command_xyz_yaw": [
+      6,
+      9
+    ],
+    "contacts_left_right": [
+      69,
+      71
+    ],
+    "dq_scaled": [
+      19,
+      29
+    ],
+    "gyro": [
+      0,
+      3
+    ],
+    "last_action": [
+      29,
+      39
+    ],
+    "last_last_action": [
+      39,
+      49
+    ],
+    "last_last_last_action": [
+      49,
+      59
+    ],
+    "last_motor_targets": [
+      59,
+      69
+    ],
+    "phase": [
+      71,
+      73
+    ],
+    "q_minus_default": [
+      9,
+      19
+    ],
+    "relative_heading_sin_cos": [
+      73,
+      75
+    ]
+  },
+  "onnx_sha256": "22f4e227f8c2bed69e18ab01fa5c62cfd65961739b179c2373eed00327cfae1c",
+  "phase_order": [
+    "cos",
+    "sin"
+  ],
+  "phase_period_steps": 40,
+  "privileged_cross_track": "critic only; no world position input required by actor",
+  "research_only": true,
+  "restore_from_legacy": false,
+  "runtime_compatibility": "Requires 75-input heading-aware runtime; not compatible with legacy 67/73-input deployment",
+  "schema": "miniduck_mujoco_headless_75_heading"
+}

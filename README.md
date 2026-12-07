@@ -1,6 +1,6 @@
 # MiniDuck 从零训练与部署仿真
 
-**本分支新增： [电脑经 Wi-Fi 遥控实体鸭到终点（V5）](methods/pc-wifi-teleop-v5/)** · [组员直接下载](methods/pc-wifi-teleop-v5/downloads/miniduck-wifi-teleop-v5.zip?raw=true) · [实机上手提示词](methods/pc-wifi-teleop-v5/kit/队友上机提示词.txt)。原训练方法与录像完整保留在下方。新方法由人观察赛道和终点、实体鸭执行按键，不等于真机已通过整程验收。
+**当前遥控方法：[V103 键盘控制与复杂地形实测](methods/pc-wifi-v103/)** · [原速录像](methods/pc-wifi-v103/v103-keyboard-ridge-1x.mp4?raw=true)。电脑键盘使用 V103 配对权重；实机仅开放无动力检查，尚未通过 10° 遥控。不要使用历史 V5 ZIP 代替本分支。
 
 沈佳乐 · 机器人学课程小组项目 · 第二个代表作品
 

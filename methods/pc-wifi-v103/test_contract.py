@@ -1,0 +1,33 @@
+"""No network, GPIO or actuator writes. Run with python test_contract.py."""
+import unittest,contextlib,io,sys
+from pathlib import Path
+from unittest.mock import patch
+import numpy as np
+import board,pc,shadow,field_pilot as fp
+from wifi_keys import Lease
+from keymap import classify
+class Contract(unittest.TestCase):
+    def test_identity_and_wrong_bytes(self):
+        self.assertEqual(len(board.verify()),3)
+        with patch.object(Path,'read_bytes',return_value=b'wrong actor'):
+            with self.assertRaisesRegex(ValueError,'no fallback'):board.verify()
+    def test_both_live_requests_fail(self):
+        for mod,argv in ((board,['board.py','--enable-motors']),(pc,['pc.py','robot@duck','--live'])):
+            with patch.object(sys,'argv',argv),contextlib.redirect_stderr(io.StringIO()):
+                with self.assertRaises(SystemExit) as e:mod.main()
+            self.assertEqual(e.exception.code,2)
+    def test_chords_and_expiry(self):
+        for keys,action in (({'w','a'},'arcL'),({'w','d'},'arcR'),({'shift','w'},'up'),
+                            ({'shift','s'},'down'),({'a','d'},'conflict'),(set(),'idle')):
+            self.assertEqual(classify(keys),action)
+        l=Lease();t=l.issue(0.);self.assertEqual(l.accept(t+' arcR',.02),'arcR')
+        t=l.issue(.03)
+        with self.assertRaises(RuntimeError):l.accept(t+' forward',.40)
+    def test_shadow(self):
+        p=fp.HeadingPolicy.load(board.MODEL)
+        data=dict(q=p.default.copy(),dq=np.zeros(10),gyro=[0,0,0],accel=[0,0,9.81],contacts=np.ones(2),heading=0)
+        out=shadow.proposal(p,data,[.025,0,0],'forward',True,False)
+        self.assertEqual(out['servo_position_writes'],0);self.assertEqual(len(out['proposed_target']),10)
+        for armed,dance in ((False,False),(True,True)):
+            self.assertEqual(shadow.proposal(p,data,[.025,0,0],'forward',armed,dance)['command'],[0.,0.,0.])
+if __name__=='__main__':unittest.main()
