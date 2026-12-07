@@ -1,0 +1,7 @@
+# Orange Pi aarch64, Python 3.11. Training dependencies are NOT needed here.
+numpy==1.26.4
+onnxruntime==1.18.1
+rustypot==0.1.0
+adafruit-circuitpython-bno055==5.4.13
+adafruit-extended-bus==1.0.2
+gpiod==2.3.0

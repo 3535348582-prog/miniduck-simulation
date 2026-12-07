@@ -1,0 +1,35 @@
+{
+  "checkpoint": "/root/research_20261112_v35balance/outputs/v35_balance_512k/checkpoints/000000512000",
+  "benchmark": {
+    "median_ms": 0.035799999750452116,
+    "p99_ms": 0.09690899985798745,
+    "max_ms": 0.26589999833959155,
+    "calls": 250,
+    "infer_target_commit_json_max_ms": 0.37769999835290946,
+    "infer_target_commit_json_p99_ms": 0.22220499899049168
+  },
+  "field_tracking": {
+    "samples": 120,
+    "p99_ms": 0.3384580000965799,
+    "max_ms": 0.46549999933631625,
+    "period_ms": 20.0,
+    "fits_period_without_io": true,
+    "includes_hardware_io": false
+  },
+  "speeds": [
+    0.02500000037252903,
+    0.019999999552965164,
+    0.02500000037252903,
+    0.20000000298023224
+  ],
+  "trained_maximum": [
+    0.08,
+    0.1,
+    0.45
+  ],
+  "heading_guard_enabled": true,
+  "diagnostic_no_heading_stop": false,
+  "max_seconds": 60.0,
+  "idle_behavior": "return_home_without_actor",
+  "servo_commands_sent": 0
+}

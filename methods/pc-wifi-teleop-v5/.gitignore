@@ -1,0 +1,3 @@
+# Only this audited kit ships the otherwise ignored model weights and fixtures.
+!kit/**/*.onnx
+!kit/**/*.npz

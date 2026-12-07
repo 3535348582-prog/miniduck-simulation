@@ -1,0 +1,3 @@
+# The team verifies both Windows and Linux copies against the original release.
+kit/** -text
+downloads/*.zip binary

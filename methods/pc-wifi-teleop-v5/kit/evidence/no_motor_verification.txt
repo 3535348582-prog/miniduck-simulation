@@ -1,0 +1,46 @@
+test_feet_and_ceiling (test_no_motors.Tests.test_feet_and_ceiling) ... ok
+test_loop (test_no_motors.Tests.test_loop) ... Ready, paused. Space to arm; see PC key table. Esc/focus loss disconnect. Keep physical support ready.
+Armed; first second holds home, then direction keys enable gait
+Session ending in under 5 seconds; prepare to support the robot.
+Session time limit reached; torque off
+Ready, paused. Space to arm; see PC key table. Esc/focus loss disconnect. Keep physical support ready.
+Armed; first second holds home, then direction keys enable gait
+ok
+test_profiles_and_deadman (test_no_motors.Tests.test_profiles_and_deadman) ... ok
+test_real_actors_in_control_loop (test_no_motors.Tests.test_real_actors_in_control_loop) ... Ready, paused. Space to arm; see PC key table. Esc/focus loss disconnect. Keep physical support ready.
+Armed; first second holds home, then direction keys enable gait
+Session ending in under 5 seconds; prepare to support the robot.
+Session time limit reached; torque off
+Ready, paused. Space to arm; see PC key table. Esc/focus loss disconnect. Keep physical support ready.
+Armed; first second holds home, then direction keys enable gait
+Session ending in under 5 seconds; prepare to support the robot.
+Session time limit reached; torque off
+ok
+test_board_loop (test_wifi_keys.WifiTests.test_board_loop) ... Ready, paused. Space to arm; see PC key table. Esc/focus loss disconnect. Keep physical support ready.
+Armed; first second holds home, then direction keys enable gait
+Session ending in under 5 seconds; prepare to support the robot.
+Session time limit reached; torque off
+Ready, paused. Space to arm; see PC key table. Esc/focus loss disconnect. Keep physical support ready.
+Armed; first second holds home, then direction keys enable gait
+Session ending in under 5 seconds; prepare to support the robot.
+Session time limit reached; torque off
+Ready, paused. Space to arm; see PC key table. Esc/focus loss disconnect. Keep physical support ready.
+Armed; first second holds home, then direction keys enable gait
+Session ending in under 5 seconds; prepare to support the robot.
+Session time limit reached; torque off
+Ready, paused. Space to arm; see PC key table. Esc/focus loss disconnect. Keep physical support ready.
+Armed; first second holds home, then direction keys enable gait
+Session ending in under 5 seconds; prepare to support the robot.
+ok
+test_chords (test_wifi_keys.WifiTests.test_chords) ... ok
+test_lease (test_wifi_keys.WifiTests.test_lease) ... ok
+test_mirror_involution (test_wifi_keys.WifiTests.test_mirror_involution) ... ok
+test_slope_reverse_interlock (test_wifi_keys.WifiTests.test_slope_reverse_interlock) ... ok
+test_caps (test_v3.V3Tests.test_caps) ... ok
+test_controller_progress_advances_on_write_only (test_v3.V3Tests.test_controller_progress_advances_on_write_only) ... ok
+test_pc_strings_and_chord_release (test_v3.V3Tests.test_pc_strings_and_chord_release) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.849s
+
+OK
