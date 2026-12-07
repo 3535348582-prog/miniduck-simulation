@@ -1,6 +1,6 @@
 # MiniDuck 从零训练与部署仿真
 
-**队友用 V103：[离线代码与模型 ZIP](methods/pc-wifi-v103/downloads/miniduck-pc-wifi-v103.zip?raw=true) · [键盘操作说明](methods/pc-wifi-v103/) · [10° 改动前后完整 1 倍速视频](methods/pc-wifi-v103/v103-10deg-pitch-pair-1x.mp4?raw=true)。** 旧 V5 分支、旧 PC 入口和旧下载链接现指向 V103。单坡仿真标称条件能走通，11 个条件只通过 1 个；默认实机无动力，不能当作整图或真机达标。
+**队友从这里开始：[从 V103 接续训练](methods/pc-wifi-v103/training/) · [键盘操作说明](methods/pc-wifi-v103/) · [无动力遥控/仿真 ZIP](methods/pc-wifi-v103/downloads/miniduck-pc-wifi-v103.zip?raw=true) · [10° 同条件 1 倍速视频](methods/pc-wifi-v103/v103-10deg-pitch-pair-1x.mp4?raw=true)。** 训练分支是 `method/pc-wifi-v103`；远端 V5 分支已删除。训练从 V103 实际使用的步态权重起步；不是从旧 ZIP、V5 或随机权重开始。键盘单坡 10° 的 11 个仿真条件只通过 1 个，不能当作整图或真机达标。
 
 沈佳乐 · 机器人学课程小组项目 · 第二个代表作品
 

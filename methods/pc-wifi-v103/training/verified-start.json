@@ -1,0 +1,23 @@
+{
+  "parent": "V103",
+  "parent_native_step": 122880,
+  "training_kind": "warm_start",
+  "optimizer_restored": false,
+  "rng_restored": false,
+  "new_optimizer_updates": 0,
+  "assets_sha256": {
+    "native-000000122880.zip": "504c9494c14da1a653d051417355f82e83b36a0ea3b395014155d7e8b9abca7d",
+    "reference.npz": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+    "policy.onnx": "22f4e227f8c2bed69e18ab01fa5c62cfd65961739b179c2373eed00327cfae1c",
+    "policy.json": "d97a6b5f055a998e5b4fb4e2f20dc8704c4d3a9f9a1e38228dbe0b7c46988d46"
+  },
+  "route_text_sha256": {
+    "recipe-v103.json": "4f5b00779105198e617bd7dd63a926b952f88412706566f5cc2f25653647d8a9",
+    "controllers/run_wave_v103_selective_recovery.py": "acc2629c21f757a434c68a4d063c404c20d63b5f3d638b9f4a8c0b53c63e289a"
+  },
+  "exact_deployment_tensors": 10,
+  "critic_finite_rows": 64,
+  "action_probe_rows": 64,
+  "act_max_abs_error": 8.046627044677734e-07,
+  "hardware_tested": false
+}
