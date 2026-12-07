@@ -17,7 +17,7 @@ def setup(repo):
     xml=pv.MODEL.resolve();os.chdir(xml.parent);pv.MODEL=Path(xml.name)
 def wrap(v):return math.atan2(math.sin(v),math.cos(v))
 
-def run(model,key,lead,roll=0.,friction=1.,grade=0.,variant=None,duration=4.,release=.8, amplitude=1.,sequence=None,endurance=False,profile=None,ridge=None,operator=None,mark_cue=False,observe=None,soft_stop=False):
+def run(model,key,lead,roll=0.,friction=1.,grade=0.,variant=None,duration=4.,release=.8, amplitude=1.,sequence=None,endurance=False,profile=None,ridge=None,operator=None,mark_cue=False,observe=None,soft_stop=False,pitch_trim=False):
     if sequence: duration=sum(length for name,length in sequence)
     from board import verify, MODEL
     verify()
@@ -98,11 +98,16 @@ def run(model,key,lead,roll=0.,friction=1.,grade=0.,variant=None,duration=4.,rel
             if s.strip():self.rows.append(json.loads(s))
         def flush(self):pass
     log=Log();k=Keys();error=None;original=fp.field_infer
+    from pitch_trim import PitchTrim
+    trim=PitchTrim() if pitch_trim else None
     guard_original=fp.Guard
     guard_detail=None
     class MeasuredGuard(guard_original):
         def check(self,packet,targets,now):
             nonlocal guard_detail
+            if trim is not None:
+                trim.sample(packet["gravity"],now)
+                if k.intent.motion!="forward": trim.idle()
             try:
                 return super().check(packet,targets,now)
             except RuntimeError:
@@ -115,6 +120,9 @@ def run(model,key,lead,roll=0.,friction=1.,grade=0.,variant=None,duration=4.,rel
                     tilt_over_s=float(now-self.tilt_since) if self.tilt_since is not None else 0.)
                 raise
     fp.Guard=MeasuredGuard
+    if trim is not None:
+        if variant: raise ValueError("Compare one intervention at a time")
+        fp.field_infer=lambda actor,obs,motion: trim.apply(original(actor,obs,motion),motion)
     if variant: fp.field_infer=variant(p,k,amplitude)
     try:
         with contextlib.redirect_stdout(io.StringIO()):
@@ -143,7 +151,7 @@ def run(model,key,lead,roll=0.,friction=1.,grade=0.,variant=None,duration=4.,rel
         last=xs[-1] if xs else None
         released=[r for r in trace if r[0]>=stop_key-1e-6]
         arrived=bool(last is not None and last>=1.03 and released and released[-1][2]>=1.03)
-        return dict(ridge_deg=ridge,roll=roll,friction=friction,profile=profile,seconds_held=duration,
+        return dict(pitch_trim=pitch_trim,ridge_deg=ridge,roll=roll,friction=friction,profile=profile,seconds_held=duration,
                     cue="approach_marker" if mark_cue else "whole_run",guard_detail=guard_detail, max_x=max(xs,default=None),last_x=last,active_profile_ticks=assist.active_ticks,guard=error,
                     forward_writes=steps,release_frames=len(released),release_shift_m=post[2],
                     off=board.off,passed=bool(full and arrived and board.off and len(released)>=round(release*50)-1))

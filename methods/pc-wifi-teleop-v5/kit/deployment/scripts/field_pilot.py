@@ -426,7 +426,4 @@ def main():
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except KeyboardInterrupt:
-        print("Stopped by operator or disconnected terminal; torque-off cleanup attempted.", flush=True)
+    raise SystemExit("Archived driver library. Use methods/pc-wifi-v103/board.py --check or --shadow. No direct motor entry.")

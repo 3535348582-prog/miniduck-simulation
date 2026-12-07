@@ -39,7 +39,9 @@ def main():
     p.add_argument('--trial-keys',action='store_true',help='Enable attended experimental flat turning and lateral motion')
     g=p.add_mutually_exclusive_group();g.add_argument('--live',action='store_true');g.add_argument('--link-check',action='store_true');g.add_argument('--desk-test',action='store_true');g.add_argument('--keys',action='store_true')
     g.add_argument('--shadow',action='store_true',help='Real board reads sensors, no servo writes')
+    p.add_argument("--pitch-trim",action="store_true",help="Experimental IMU pitch feedback; --shadow only")
     a=p.parse_args()
+    if a.pitch_trim and not a.shadow:p.error("--pitch-trim requires --shadow")
     if a.keys: print(TABLE);return 0
     if a.live: p.error('V103 hardware motion has not passed acceptance; use --shadow or --link-check')
     if a.grade or a.flat_fast or a.trial_keys:p.error('New method: no legacy grade, speed or trial overrides')
@@ -71,7 +73,7 @@ def main():
             if proc.poll() is None:proc.terminate()
         root.destroy()
     if not a.desk_test:
-        proc=subprocess.Popen(ssh+['-o','BatchMode=yes',a.host,remote+('--enable-motors' if a.live else '--shadow' if a.shadow else '--link-check')],
+        proc=subprocess.Popen(ssh+['-o','BatchMode=yes',a.host,remote+('--enable-motors' if a.live else ('--shadow --pitch-trim' if a.pitch_trim else '--shadow') if a.shadow else '--link-check')],
                               stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',bufsize=1)
         def reader():
             for line in proc.stdout:q.put(line.strip())

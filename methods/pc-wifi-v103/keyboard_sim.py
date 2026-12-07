@@ -12,6 +12,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--grade",type=int,choices=(1,5,8,10),default=5)
     parser.add_argument("--legacy-stop",action="store_true",help="Compare with immediate return home")
+    parser.add_argument("--pitch-trim",action="store_true",help="Experimental IMU ankle feedback on straight W only")
     a=parser.parse_args()
     if sys.platform!="win32":parser.error("Windows PC keyboard required")
     verify();b.setup(KIT/"sim_bench")
@@ -49,7 +50,7 @@ def main():
         time.sleep(max(0,wall+t-started-time.monotonic()))
         return key,mode
     try:
-        result=b.run("v103","up",0,duration=180.,ridge=a.grade,operator=operator,soft_stop=not a.legacy_stop)
+        result=b.run("v103","up",0,duration=180.,ridge=a.grade,operator=operator,soft_stop=not a.legacy_stop,pitch_trim=a.pitch_trim)
         if result.get('guard'): raise SystemExit('Physics guard: '+result['guard'])
     except KeyboardInterrupt: pass
     finally:

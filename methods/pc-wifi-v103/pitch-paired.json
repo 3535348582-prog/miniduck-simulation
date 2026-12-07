@@ -1,0 +1,787 @@
+{
+  "model": {
+    "policy.onnx": "22f4e227f8c2bed69e18ab01fa5c62cfd65961739b179c2373eed00327cfae1c",
+    "reference.npz": "e20d7bd9a8bd9138dfe5e51e6c8d0e60b44d4dd08c57fa6a8e4e773dce058eb7",
+    "policy.json": "d97a6b5f055a998e5b4fb4e2f20dc8704c4d3a9f9a1e38228dbe0b7c46988d46"
+  },
+  "engine": "3.6.0",
+  "numpy": "2.4.0",
+  "onnxruntime": "1.24.4",
+  "command": "scripted held W 50 s, release 0.8 s; not human input or hardware",
+  "rows": [
+    {
+      "group": "original",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": 0.0,
+        "friction": 1.0,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.17055775879055435,
+          "time_s": 11.400000000000476,
+          "joint": "left_hip_pitch",
+          "joint_error_rad": 0.08540409803390503,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 33.062161684036255,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.2204154891898963,
+        "last_x": 0.17055775879055435,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 473,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "original",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": 0.0,
+        "friction": 1.0,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 1.9249953071471424,
+        "last_x": 1.9249953071471424,
+        "active_profile_ticks": 0,
+        "guard": null,
+        "forward_writes": 2495,
+        "release_frames": 41,
+        "release_shift_m": 0.0091,
+        "off": true,
+        "passed": true
+      }
+    },
+    {
+      "group": "original",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": -1.0,
+        "friction": 1.05,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.18781566357273918,
+          "time_s": 11.44000000000049,
+          "joint": "right_knee",
+          "joint_error_rad": 0.08361101150512695,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 25.975228786468506,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.2187852372236748,
+        "last_x": 0.18781566357273918,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 475,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "original",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": -1.0,
+        "friction": 1.05,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 0.7752423867883819,
+        "last_x": 0.7752423867883819,
+        "active_profile_ticks": 0,
+        "guard": "Translation heading deviation exceeds 15 degrees",
+        "forward_writes": 963,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "original",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": 1.0,
+        "friction": 0.9,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.1847643441082717,
+          "time_s": 11.760000000000597,
+          "joint": "left_knee",
+          "joint_error_rad": 0.04279649257659912,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 24.4561185836792,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.21022580382272102,
+        "last_x": 0.1847643441082717,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 491,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "original",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": 1.0,
+        "friction": 0.9,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.32986749654898406,
+          "time_s": 14.100000000001378,
+          "joint": "left_ankle",
+          "joint_error_rad": 0.06685894727706909,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 39.07911014556885,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.4076729324676798,
+        "last_x": 0.32986749654898406,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 608,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "extra",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": 0.5,
+        "friction": 0.96,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.18410106833369988,
+          "time_s": 10.640000000000223,
+          "joint": "left_hip_pitch",
+          "joint_error_rad": 0.077263742685318,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 26.049572706222534,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.2168128449510114,
+        "last_x": 0.18410106833369988,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 435,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "extra",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": 0.5,
+        "friction": 0.96,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 0.7506378229935484,
+        "last_x": 0.7506378229935484,
+        "active_profile_ticks": 0,
+        "guard": "Translation heading deviation exceeds 15 degrees",
+        "forward_writes": 862,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "extra",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": -0.5,
+        "friction": 0.94,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.1652542637775839,
+          "time_s": 12.180000000000737,
+          "joint": "left_hip_pitch",
+          "joint_error_rad": 0.07245710492134094,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 35.86399555206299,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.21605516664462468,
+        "last_x": 0.1652542637775839,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 512,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "extra",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": -0.5,
+        "friction": 0.94,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 0.7887139435531365,
+        "last_x": 0.788291554151958,
+        "active_profile_ticks": 0,
+        "guard": "Translation heading deviation exceeds 15 degrees",
+        "forward_writes": 974,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "extra",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": 0.75,
+        "friction": 1.04,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.16663958106379487,
+          "time_s": 11.300000000000443,
+          "joint": "right_hip_roll",
+          "joint_error_rad": 0.0656726062297821,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 38.29329490661621,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.2246086109158967,
+        "last_x": 0.16663958106379487,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 468,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "extra",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": 0.75,
+        "friction": 1.04,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.37460585282404546,
+          "time_s": 14.740000000001592,
+          "joint": "left_ankle",
+          "joint_error_rad": 0.08911383152008057,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 30.983893990516663,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.4385159297243684,
+        "last_x": 0.37460585282404546,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 640,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "extra",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": -0.75,
+        "friction": 1.02,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.1692145659940466,
+          "time_s": 12.10000000000071,
+          "joint": "left_hip_yaw",
+          "joint_error_rad": 0.14028920233249664,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 34.63710165023804,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.21500245510365745,
+        "last_x": 0.1692145659940466,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 508,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "extra",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": -0.75,
+        "friction": 1.02,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.2866213563529243,
+          "time_s": 11.56000000000053,
+          "joint": "left_ankle",
+          "joint_error_rad": 0.09086865186691284,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 30.196699291467667,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.3452369809666971,
+        "last_x": 0.2866213563529243,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 481,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "withheld",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": -1.25,
+        "friction": 0.985,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.1733174520815245,
+          "time_s": 12.16000000000073,
+          "joint": "left_knee",
+          "joint_error_rad": 0.07268273830413818,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 32.547507524490356,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.2220789102200945,
+        "last_x": 0.1733174520815245,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 512,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "withheld",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": -1.25,
+        "friction": 0.985,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.25805834090407265,
+          "time_s": 9.899999999999975,
+          "joint": "left_ankle",
+          "joint_error_rad": 0.08393234014511108,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 23.545327186584473,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.29671106369361766,
+        "last_x": 0.25805834090407265,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 399,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "withheld",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": 0.25,
+        "friction": 1.015,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.17221457142450636,
+          "time_s": 11.400000000000476,
+          "joint": "left_hip_pitch",
+          "joint_error_rad": 0.0871933102607727,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 32.16728925704956,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.22090442502202634,
+        "last_x": 0.17221457142450636,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 473,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "withheld",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": 0.25,
+        "friction": 1.015,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.35858132867510045,
+          "time_s": 13.400000000001144,
+          "joint": "left_hip_roll",
+          "joint_error_rad": 0.04854588210582733,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 25.22179412841797,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.4025155366884939,
+        "last_x": 0.35858132867510045,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 573,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "withheld",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": 1.25,
+        "friction": 0.925,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.17384057893211885,
+          "time_s": 11.38000000000047,
+          "joint": "left_hip_pitch",
+          "joint_error_rad": 0.08728259801864624,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 31.788917779922485,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.21995512628634553,
+        "last_x": 0.17384057893211885,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 473,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "withheld",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": 1.25,
+        "friction": 0.925,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 0.774209512888281,
+        "last_x": 0.774209512888281,
+        "active_profile_ticks": 0,
+        "guard": "Translation heading deviation exceeds 15 degrees",
+        "forward_writes": 963,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "withheld",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 10,
+        "roll": -0.25,
+        "friction": 1.075,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.19805914161513313,
+          "time_s": 10.96000000000033,
+          "joint": "left_ankle",
+          "joint_error_rad": 0.028332114219665527,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 25.61672019958496,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.2147527602615662,
+        "last_x": 0.19805914161513313,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 451,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "withheld",
+      "result": {
+        "pitch_trim": true,
+        "ridge_deg": 10,
+        "roll": -0.25,
+        "friction": 1.075,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": {
+          "x_m": 0.41550750870669284,
+          "time_s": 14.980000000001672,
+          "joint": "left_hip_roll",
+          "joint_error_rad": 0.04714442789554596,
+          "tracking_over_s": 0.0,
+          "tilt_delta_deg": 28.443933486938477,
+          "tilt_over_s": 0.2000000000000668
+        },
+        "max_x": 0.4640653274283221,
+        "last_x": 0.41550750870669284,
+        "active_profile_ticks": 0,
+        "guard": "Sustained tilt or joint tracking limit",
+        "forward_writes": 652,
+        "release_frames": 0,
+        "release_shift_m": 0.0,
+        "off": true,
+        "passed": false
+      }
+    },
+    {
+      "group": "default-regression",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 5,
+        "roll": 0.0,
+        "friction": 1.0,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 1.4966323009021922,
+        "last_x": 1.4966323009021922,
+        "active_profile_ticks": 0,
+        "guard": null,
+        "forward_writes": 2495,
+        "release_frames": 41,
+        "release_shift_m": 0.00602,
+        "off": true,
+        "passed": true
+      }
+    },
+    {
+      "group": "default-regression",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 5,
+        "roll": -1.0,
+        "friction": 1.05,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 1.5632967188538345,
+        "last_x": 1.563291436723922,
+        "active_profile_ticks": 0,
+        "guard": null,
+        "forward_writes": 2495,
+        "release_frames": 41,
+        "release_shift_m": 0.01243,
+        "off": true,
+        "passed": true
+      }
+    },
+    {
+      "group": "default-regression",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 5,
+        "roll": 1.0,
+        "friction": 0.9,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 1.5073750883225403,
+        "last_x": 1.5073750883225403,
+        "active_profile_ticks": 0,
+        "guard": null,
+        "forward_writes": 2495,
+        "release_frames": 41,
+        "release_shift_m": 0.01707,
+        "off": true,
+        "passed": true
+      }
+    },
+    {
+      "group": "default-regression",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 5,
+        "roll": 0.5,
+        "friction": 0.96,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 1.5707780138605436,
+        "last_x": 1.5707780138605436,
+        "active_profile_ticks": 0,
+        "guard": null,
+        "forward_writes": 2495,
+        "release_frames": 41,
+        "release_shift_m": 0.01775,
+        "off": true,
+        "passed": true
+      }
+    },
+    {
+      "group": "default-regression",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 5,
+        "roll": -0.5,
+        "friction": 0.94,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 1.5390742157623098,
+        "last_x": 1.5390742157623098,
+        "active_profile_ticks": 0,
+        "guard": null,
+        "forward_writes": 2495,
+        "release_frames": 41,
+        "release_shift_m": 0.01273,
+        "off": true,
+        "passed": true
+      }
+    },
+    {
+      "group": "default-regression",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 5,
+        "roll": 0.75,
+        "friction": 1.04,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 1.6016176644660287,
+        "last_x": 1.6016176644660287,
+        "active_profile_ticks": 0,
+        "guard": null,
+        "forward_writes": 2495,
+        "release_frames": 41,
+        "release_shift_m": 0.00071,
+        "off": true,
+        "passed": true
+      }
+    },
+    {
+      "group": "default-regression",
+      "result": {
+        "pitch_trim": false,
+        "ridge_deg": 5,
+        "roll": -0.75,
+        "friction": 1.02,
+        "profile": null,
+        "seconds_held": 50.0,
+        "cue": "whole_run",
+        "guard_detail": null,
+        "max_x": 1.5248923350400063,
+        "last_x": 1.5248923350400063,
+        "active_profile_ticks": 0,
+        "guard": null,
+        "forward_writes": 2495,
+        "release_frames": 41,
+        "release_shift_m": 0.00751,
+        "off": true,
+        "passed": true
+      }
+    }
+  ]
+}

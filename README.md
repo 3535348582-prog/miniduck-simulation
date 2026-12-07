@@ -1,6 +1,6 @@
 # MiniDuck 从零训练与部署仿真
 
-**当前遥控方法：[V103 键盘控制与复杂地形实测](methods/pc-wifi-v103/)** · [原速录像](methods/pc-wifi-v103/v103-keyboard-ridge-1x.mp4?raw=true)。电脑键盘使用 V103 配对权重；实机仅开放无动力检查，尚未通过 10° 遥控。不要使用历史 V5 ZIP 代替本分支。
+**队友用 V103：[离线代码与模型 ZIP](methods/pc-wifi-v103/downloads/miniduck-pc-wifi-v103.zip?raw=true) · [键盘操作说明](methods/pc-wifi-v103/) · [10° 改动前后完整 1 倍速视频](methods/pc-wifi-v103/v103-10deg-pitch-pair-1x.mp4?raw=true)。** 旧 V5 分支、旧 PC 入口和旧下载链接现指向 V103。单坡仿真标称条件能走通，11 个条件只通过 1 个；默认实机无动力，不能当作整图或真机达标。
 
 沈佳乐 · 机器人学课程小组项目 · 第二个代表作品
 

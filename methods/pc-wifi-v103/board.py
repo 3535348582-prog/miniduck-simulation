@@ -24,14 +24,16 @@ def main():
     for mode in ("check","link-check","enable-motors","shadow"):
         g.add_argument("--"+mode,action="store_true")
     p.add_argument("--max-seconds",type=int,default=30)
+    p.add_argument("--pitch-trim",action="store_true",help="No-motor sensor shadow only")
     args=p.parse_args()
+    if args.pitch_trim and not args.shadow:p.error("--pitch-trim requires --shadow")
     verify()
     if not 1 <= args.max_seconds <= 1800: p.error("invalid duration")
     if args.enable_motors:
         p.error("Motors locked in this candidate; complex-course teleop has not passed.")
     if args.shadow:
         import shadow
-        return shadow.main(args.max_seconds)
+        return shadow.main(args.max_seconds,pitch_trim=args.pitch_trim)
     if args.link_check:
         import time
         from cues import ProfileKeys

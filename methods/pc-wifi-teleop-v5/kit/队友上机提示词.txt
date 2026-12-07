@@ -1,5 +1,12 @@
-你是 MiniDuck 小组现场联调助手。目标是电脑持续按住就按对应方向动，松手归站，失联不继续走；先只在不使能电机的模式检查。V5 是联调候选，不是实机验收通过。不要覆盖 V4、校准或原 runtime。先读《先看这里.md》和《持续遥控验收.md》。
-1. 将此包解压到电脑；在 Orange Pi 另放 ~/miniduck_field_v5，里面直接有 deployment。电脑和板端均运行 python check_bundle.py；电脑运行 python pc_control.py --keys、python pc_control.py --desk-test。按住 W，再加 A，单松 A，换 D，最后全松。应显示前进→向前左转→前进→向前右转→归零；A/D 单按是转向不是横移。Q/E 是左右横移。S+A/S+D 未实现，不要用。不要索取账号密码。
-2. 电脑连实体鸭子的 Wi-Fi，校验 SSH 主机指纹，使用已配置的密钥。把以下 user@host 换成这台鸭子的地址。运行 python pc_control.py user@host --model v35 检查，然后 python pc_control.py user@host --model v35 --trial-keys --link-check --seconds 180。这两条命令都不开电机。每种键按住至少 15 秒，核对板端确认动作及持续新增的确认帧；松键应变 idle，切到别的窗口应结束会话，重连不自动恢复。此环节发现错键/超时就排查链路，不上电。
-3. 有人在现场、提供防跌落支撑和独立物理急停，验证本机十路舵机 ID/方向/offset、IMU、左右足底、仅一个进程写舵机，无动力检查合格后，才由现场人决定是否进入 --live。先慢速平地 W/S：python pc_control.py user@host --model v35 --live --seconds 30；转向、横移和组合另开 python pc_control.py user@host --model v35 --trial-keys --live --seconds 30。Space 解锁后先稳住。每个方向依次短测 2 秒、5 秒，再决定能否加到 15 秒及更久；漂移、反向、滑脚或保护动作立即停，不得通过提高扭矩或取消保护来展示。不要上来就做两分钟弧线。确认安全后若测满 120 秒，会话时间要为准备和松键留余量。冲突键与换坡档先全松。坡道另测 v16 实测约 1°，不是允许这台机器上 10°；Tab 仅在人确认平地终点、已站稳后申请庆祝。
-4. 用俯拍手机+地上标尺记录按键、鸭子朝向、中心轨迹和松键到停稳；同步板端日志。用 python review_field_log.py 本机下载的日志.jsonl 对比最久步态输出间隔、失联/保护原因。分别报告“板收到并持续续约”“舵机目标写入”“身体按期望运动”，不能用第一项替代第三项。未测写未测；实机表现不稳定保留 V4 和日志，不自动切换控制器。
+【队友直接使用｜V103，不是 V5/V35】
+更新前确认没有未提交改动；不要覆盖本机的舵机偏置或 IMU 标定。请在仓库根目录，或完整解压 V103 下载包的新目录运行：
+  python -m pip install -r methods/pc-wifi-teleop-v5/kit/sim_bench/requirements-tested.txt
+  python methods/pc-wifi-v103/board.py --check
+  python methods/pc-wifi-v103/pc.py --keys
+  python methods/pc-wifi-v103/keyboard_sim.py --grade 5
+10° 研究档（仅按住 W，不含自主感知）：python methods/pc-wifi-v103/keyboard_sim.py --grade 10 --pitch-trim
+板端另按 methods/pc-wifi-v103/README.md 准备，同版本放到 ~/miniduck-simulation，保留这台机器自己的标定。
+在 PC 上换成真实板端用户名和地址：
+  python methods/pc-wifi-v103/pc.py robot@ROBOT_IP --link-check
+  python methods/pc-wifi-v103/pc.py robot@ROBOT_IP --shadow --pitch-trim --seconds 30
+--shadow 仅计算并记录目标，不写舵机。结果请注明“无动力”。不要尝试旧 --enable-motors/--live 脚本。

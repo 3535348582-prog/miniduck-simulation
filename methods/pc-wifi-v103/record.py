@@ -13,7 +13,8 @@ import bench_loop as b
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--out',type=Path,required=True)
-    dest=ap.parse_args().out.resolve()
+    ap.add_argument('--pitch-pair',action='store_true',help='Same nominal 10-degree ridge before/after experimental IMU ankle feedback')
+    a=ap.parse_args(); dest=a.out.resolve()
     if dest.exists():ap.error('Use a new output path')
     verify(); b.setup(KIT/'sim_bench')
     p=dest.with_name('.render-'+uuid.uuid4().hex+'.mp4')
@@ -22,7 +23,7 @@ def main():
                             output_params=['-movflags','+faststart'])
         enc.send(None)
         try:
-            for grade in (5,10):
+            for grade,trim in (((10,False),(10,True)) if a.pitch_pair else ((5,False),(10,False))):
                 rnd=None;frame=0;last=None;start=None
                 cam=mujoco.MjvCamera()
                 mujoco.mjv_defaultCamera(cam)
@@ -36,11 +37,11 @@ def main():
                     rnd.update_scene(sim.data,camera=cam)
                     img=Image.fromarray(rnd.render());dr=ImageDraw.Draw(img)
                     dr.rectangle((0,0,639,32),fill='#111827')
-                    dr.text((8,1),f'V103 / {grade} deg ridge / scripted PC key: {key} / 0.45s release / 1x',fill='white')
+                    dr.text((8,1),f'V103 / {grade} deg ridge / scripted PC key: {key} / pitch assist: {trim} / 1x',fill='white')
                     dr.text((8,16),f't={t-start:.2f}s    measured x={sim.data.qpos[0]:.3f}m  | ramp entry .18 / exit .98 m',fill='white')
                     enc.send(np.ascontiguousarray(img).tobytes());last=img;frame+=1
                 try:
-                    res=b.run('v103','forward',0,0,1.0,duration=50,ridge=grade,observe=paint,soft_stop=True)
+                    res=b.run('v103','forward',0,0,1.0,duration=50,ridge=grade,observe=paint,soft_stop=True,pitch_trim=trim)
                 finally:
                     if rnd:rnd.close()
                 if last is None:raise RuntimeError('No rendered physics frames')

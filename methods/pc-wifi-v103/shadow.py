@@ -5,10 +5,13 @@ from pathlib import Path
 import numpy as np
 from board import verify, MODEL
 
-def proposal(policy,packet,command,motion,armed,requested_dance):
+def proposal(policy,packet,command,motion,armed,requested_dance,trim=None):
     cmd=np.asarray(command,dtype=np.float32) if armed and not requested_dance else np.zeros(3,np.float32)
     obs=policy.build(packet["gyro"],packet["accel"],cmd,packet["q"],packet["dq"],packet["contacts"],heading=packet["heading"])
     action=policy.infer(obs) if max(abs(cmd))>.01 else np.zeros(10,np.float32)
+    if trim is not None:
+        if max(abs(cmd))>.01: action=trim.apply(action,motion)
+        else: trim.idle()
     target=policy.target(action)
     if max(abs(cmd))>.01: policy.commit(action,target)
     else:
@@ -19,7 +22,9 @@ def proposal(policy,packet,command,motion,armed,requested_dance):
                 imu_heading_rad=packet["heading"],contacts=packet["contacts"].tolist(),
                 servo_position_writes=0,history="hypothetical; no target applied")
 
-def main(seconds):
+def main(seconds,pitch_trim=False):
+    from pitch_trim import PitchTrim
+    trim=PitchTrim() if pitch_trim else None
     verify()
     import field_pilot as fp
     from mini_bdx_runtime.duck_config import DuckConfig
@@ -53,11 +58,12 @@ def main(seconds):
             if kb.force_pause:armed=False
             elif buttons.A.triggered:armed=not armed
             data=fp.read_packet(bus,imu,feet,time)
+            if trim is not None: trim.sample(data["gravity"],tick)
             assist.name=None if kb.lease.profile=='normal' else kb.lease.profile
             cmd=assist.command(kb.intent.motion,cmd) if armed else np.zeros(3)
             ease.input(kb.intent.motion if armed else "brake",tick)
-            row=proposal(policy,data,cmd,kb.intent.motion,armed,kb.dance_requested)
-            row.update(profile=kb.lease.profile,phase_rate=assist.rate,gyro=data['gyro'].tolist(),
+            row=proposal(policy,data,cmd,kb.intent.motion,armed,kb.dance_requested,trim)
+            row.update(ankle_trim_action=trim.trim if trim is not None else 0.,pitch_trim=pitch_trim,profile=kb.lease.profile,phase_rate=assist.rate,gyro=data['gyro'].tolist(),
                        accel=data['accel'].tolist(),dq=data['dq'].tolist(),
                        packet_age_s=data['age'],pitch_deg=data['pitch'],roll_deg=data['roll'])
             if not hasattr(kb,'next_shadow') or tick>=kb.next_shadow:
