@@ -1,43 +1,55 @@
-# MiniDuck 从零训练与部署仿真
+# MiniDuck · Bipedal locomotion and sim-to-real
 
-沈佳乐 · 机器人学课程小组项目 · 第二个代表作品
+**Jiale Shen · 沈佳乐**　/　MuJoCo · PPO · ONNX · 10-DoF control
 
-项目在 MuJoCo 中验证一台双足机器鸭的步态、复杂地形控制与迷宫导航。基础步态通过 PPO 训练得到。部署仿真以通过基础验证的策略为起点，在控制层增加了坡度识别、步态配速、下坡恢复和稳定停机。机器鸭从封闭迷宫中心出发，根据模拟测距选路，依次通过 5°–10° 六段坡，穿过出口后完成 10 秒庆祝和 2 秒稳站。
+I led gait training and simulation evaluation for a small biped. Here’s how I traced a fall to a terrain transition, tested a controller change against the same failure, and found where simulation stopped predicting hardware.
 
-## 完整仿真录像
+[同种子跌倒对照 ↗](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#v103-compared)　·　[项目主页与完整录像](https://3535348582-prog.github.io/miniduck-simulation/)　·　[复算倾角](tools/compare_recovery.py)　·　[English notes](docs/field-notes.md)
 
-**V103 定向复验（2026-12-04）**　[三个失败种子全部跑通](results/steel-will-20261204-three-recovery/) · [三段同种子原速对照](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#v103-compared)
+## 一次跌倒，两个控制器
 
-619002、619012、619013 在同一份 V103 配置下从起点完整通过。另一场已通过对照 619011 的整程姿态和步态逐元素不变。这是已知反例复验，不是正式整图 99/100。
+种子 `619012`。机器鸭走到 A1 谷底，旧版继续前倾，**187.98 秒**时跌倒。我冻结步态网络，修改了跨越坡段交界时选择速度和步频的逻辑。相同地图和初始种子下，新版通过了这段谷底，随后走完 16 段坡和两个必经坑。
 
-**最新仿真更新（2026-12-04）**　[V100 整图复验与跌倒分析](results/steel-will-20261204-full/) · [V100 整图原速录像](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#v100-full) · [A1 分段与步频对照](results/steel-will-20261204-a1/) · [V100 控制器与复现入口](results/steel-will-20261204/)
+[![同一时刻的机身倾角，V100 为 76.6 度，V103 为 39.2 度](docs/assets/tilt-619012.svg)](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#v103-compared)
 
-V100 的上一轮 A1 分段种子为 **6/6**，延长到整图后为 **5/6**；另跑三个新种子，整图为 **1/3**，两个失败分别在 A1 波谷和 B8。所有通过场次均覆盖 16 段坡、两个必经坑、过线停稳及完整庆祝。本轮未修改步态权重或部署控制器，独立整图 **99/100** 和实机验收都未达成。
+**控制器如何决定要不要介入？** 在已知地图的候选交界处，先检查足下及前方的地形高度。随后复制当前物理状态，将足底与地面滑动摩擦系数分别缩放至基准的 90%、92%、100%，在三个独立的 MuJoCo 环境里预演同一条候选指令。只有三次都满足前进距离、横向位置和倾角条件，控制器才短暂采用这条指令。
 
-[上一轮空路线记忆结果与复跑](results/steel-will-20261202/)
+这次在 **186.60 秒**选中了 0.032 m/s、0.88 倍步频。图中倾角指机身竖轴与世界竖轴的夹角。两条线取自同步的 76 帧，没有对曲线平滑或拉伸时间轴。
 
-[上一轮波浪坡与 2 cm 庆祝验收](results/steel-will-20261130/)
+[地形与指令筛选](work/steel_will_support_20261204/controllers/run_wave_v101_transition_bridges.py) · [物理预演](work/steel_will_support_20261204/tools/transition_forecast.py) · [V103 触发条件](work/steel_will_support_20261204/controllers/run_wave_v103_selective_recovery.py) · [逐次事件记录](results/steel-will-20261204-three-recovery/acceptance.json)
 
-[在线播放封闭迷宫录像](https://3535348582-prog.github.io/miniduck-simulation/#demo) · [下载原始 MP4](docs/assets/miniduck-maze-recovery-1x.mp4?raw=true)
+### 如何知道修复有没有破坏原先能走的情况？
 
-录像为种子 `105391` 的整次原生仿真回放，**3 分 40.56 秒，1 倍速**。从中心起步直到出口庆祝与舞后稳站均保留。橙色表示上坡，黄色表示坡顶，青色表示下坡。录像的校验值见[评测数据](results/evaluation-summary.json)。
+我用同一个 V103 配置重跑三个已知跌倒案例，同时保留一个原先就能通过的对照。每次都从起点开始，清空路线记忆。
 
-## 训练与部署流程
+| 种子 | V100 | V103 整程结果 | 复查重点 |
+| --- | --- | --- | --- |
+| 619002 | 755.58 s 跌倒 | 1254.86 s 通过 | 下坡接平地及平台 |
+| 619012 | 187.98 s 跌倒 | 1246.72 s 通过 | 谷底和坡顶 |
+| 619013 | 1094.24 s 跌倒 | 1235.16 s 通过 | 轨迹在更早的 A3 已发生变化 |
+| 619011 | 1246.52 s 通过 | 1246.52 s 通过 | 未触发接管，六组轨迹数组逐元素一致 |
 
-1. **基础步态。** 在课程环境中建立机器人观测、关节动作和物理场景，使用 PPO 分阶段学习平地直行与坡道步态，保留训练检查点和原生仿真评测结果。
-2. **坡道控制。** 将冻结策略与前方地面探测、分段配速和姿态前视结合。接近陡坡末端时，恢复控制限制向前动量。控制器检测到稳定支撑后，逐步恢复平地配速。
-3. **封闭迷宫。** 仿真测距更新局部通行信息。规划器比较候选前进和转向路径，遇到走不通的分支时重新选路。固定地图含一个出口与六段不同坡度的上下坡。
-4. **终点验收。** 记录各坡段的足部接触与通过顺序，并检查越线、停稳、庆祝与舞后站立。原生执行记录可再次渲染为等速回放。
+早期修订曾让对照组退化，我因此收窄了触发条件。以上是固定地图上的定向复测。作为参照，V100 在另一批三个新种子中只通过一场。[原始失败记录](results/steel-will-20261204-full/) · [修复记录和限制](results/steel-will-20261204-three-recovery/)
 
-```mermaid
-flowchart LR
-    A[仿真测距与地面探测] --> B[局部选路与坡段识别]
-    B --> C[速度 步频 航向]
-    C --> D[步态策略与姿态前视]
-    D --> E[MuJoCo 步进与观察]
-    E --> A
-    E --> F[越线 停稳 庆祝]
-```
+## 从训练到实机
+
+我负责仿真训练、奖励设计、策略筛选和故障回放，也参与装配、焊接、零位标定和实机联调。下面两次测试用的是不同的策略。
+
+| 实验 | 结果 | 我如何解读 |
+| --- | --- | --- |
+| M145 · 六方向仿真 | 开发集 **783/816** 满足完整步态要求 | 在相同用例上比 M136 新增 80 次通过，损失 15 次。部分用例重复用作对照。 |
+| M145 · 新扰动 | **60 次未倒，33 次步态合格** | 40 次平移中有 20 次横偏超过 5 cm。只统计摔倒会漏掉这类失败。 |
+| 团队实机 · 2 m 直道 | 正面前进，助教计时 **27 秒多** | 我和队友基于课程 Duck.zip 调整舵机与起始姿态。几项参数同时变化，没有单独测出各自贡献。 |
+
+一次 S4 实机失败中，我用相同的关节目标在 MuJoCo 回放。卸力请求发出前，实机与回放的俯仰角已相差 **23.93°**。这改变了我排查故障的顺序。先对齐支撑腿受力、另一只脚离地和机身前倾的时刻，再检查保护触发记录。
+
+[M145 的训练与配对评测](docs/field-notes.md#m145) · [实机故障与验证边界](docs/field-notes.md#hardware) · [早期 V103 实验分支](https://github.com/3535348582-prog/miniduck-simulation/tree/method/pc-wifi-v103)
+
+## 模拟测距和封闭迷宫
+
+[![MuJoCo 迷宫里最后一段 10° 下坡，点击观看完整录像](docs/assets/maze-105391.gif)](https://3535348582-prog.github.io/miniduck-simulation/#demo)
+
+上图节选自种子 `105391` 的 10° 下坡。机器人从迷宫中心出发，用模拟测距选路，经六段坡到达出口，停稳后完成庆祝。[3 分 40.56 秒完整录像](https://3535348582-prog.github.io/miniduck-simulation/#demo) · [原始 MP4](docs/assets/miniduck-maze-recovery-1x.mp4?raw=true)
 
 ## 仿真成绩
 
@@ -66,13 +78,17 @@ flowchart LR
 | [render.py](work/miniduck_fixed_maze/render.py) | 从保存的姿态轨迹生成 1 倍速录像 |
 | [run_sim.py](run_sim.py) | 本地检查、迷宫运行和录像入口 |
 
-## 本地运行
+## 本地验证
 
-下载仓库后，使用 Python 3.11 或更新版本检查公开文件。这个步骤只依赖 Python 标准库。
+Python 3.11+。第一条命令只需要标准库，核对公开地图、录像哈希和评测摘要。第二条需要 NumPy，从仓库中保存的两次仿真直接复算上图，不需要 GPU、MuJoCo 或课程包。
 
 ```bash
 python run_sim.py check
+python -m pip install numpy
+python tools/compare_recovery.py
 ```
+
+使用 `python tools/compare_recovery.py --write check.svg` 可另存图像。完整物理复跑另需授权的课堂资源，见 [V103 控制器配置](work/steel_will_support_20261204/recipe-v103.json) 和 [复跑说明](results/steel-will-20261204-three-recovery/)。
 
 ### 从零训练试跑
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="426" viewBox="0 0 1090 426">
+<title>MiniDuck on the A1 valley, seed 619012</title>
+<desc>Body tilt from two MuJoCo runs with the same policy. Lower angles are closer to upright.</desc>
+<rect width="1090" height="426" fill="#f8fafb"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#162e40">
+<text x="32.00" y="40.00" font-size="27" fill="#162e40" font-weight="700" text-anchor="start">Body tilt through the A1 valley</text>
+<text x="1050.00" y="39.00" font-size="17" fill="#476073" font-weight="400" text-anchor="end">MuJoCo   /   seed 619012   /   frozen policy</text>
+<text x="65.00" y="350.00" font-size="17" fill="#476073" font-weight="400" text-anchor="end">0°</text>
+<path d="M84 344.0 H828" stroke="#d3dee3"/>
+<text x="65.00" y="288.00" font-size="17" fill="#476073" font-weight="400" text-anchor="end">20°</text>
+<path d="M84 282.0 H828" stroke="#d3dee3"/>
+<text x="65.00" y="226.00" font-size="17" fill="#476073" font-weight="400" text-anchor="end">40°</text>
+<path d="M84 220.0 H828" stroke="#d3dee3"/>
+<text x="65.00" y="164.00" font-size="17" fill="#476073" font-weight="400" text-anchor="end">60°</text>
+<path d="M84 158.0 H828" stroke="#d3dee3"/>
+<text x="65.00" y="102.00" font-size="17" fill="#476073" font-weight="400" text-anchor="end">80°</text>
+<path d="M84 96.0 H828" stroke="#d3dee3"/>
+<text x="88.96" y="375.00" font-size="17" fill="#476073" font-weight="400" text-anchor="middle">185</text>
+<text x="212.96" y="375.00" font-size="17" fill="#476073" font-weight="400" text-anchor="middle">185.5</text>
+<text x="336.96" y="375.00" font-size="17" fill="#476073" font-weight="400" text-anchor="middle">186</text>
+<text x="460.96" y="375.00" font-size="17" fill="#476073" font-weight="400" text-anchor="middle">186.5</text>
+<text x="584.96" y="375.00" font-size="17" fill="#476073" font-weight="400" text-anchor="middle">187</text>
+<text x="708.96" y="375.00" font-size="17" fill="#476073" font-weight="400" text-anchor="middle">187.5</text>
+<text x="456.00" y="407.00" font-size="18" fill="#162e40" font-weight="400" text-anchor="middle">Simulation time (s)</text>
+<path d="M485.8 90 V344" stroke="#50626e" stroke-width="1.8" stroke-dasharray="5 5"/>
+<text x="485.76" y="78.00" font-size="17" fill="#162e40" font-weight="600" text-anchor="middle">V103 intervenes at 186.60 s</text>
+<polyline points="84.00,254.81 93.92,255.07 103.84,256.78 113.76,261.09 123.68,265.07 133.60,266.41 143.52,262.95 153.44,258.03 163.36,253.58 173.28,249.03 183.20,244.65 193.12,242.64 203.04,244.13 212.96,248.23 222.88,251.75 232.80,251.27 242.72,245.56 252.64,239.81 262.56,237.26 272.48,236.87 282.40,236.02 292.32,235.10 302.24,235.94 312.16,239.59 322.08,243.00 332.00,244.70 341.92,244.59 351.84,240.40 361.76,236.26 371.68,233.14 381.60,230.25 391.52,228.82 401.44,229.35 411.36,231.71 421.28,233.97 431.20,234.26 441.12,231.89 451.04,226.86 460.96,219.42 470.88,218.92 480.80,219.71 490.72,219.81 500.64,219.58 510.56,220.20 520.48,221.67 530.40,223.80 540.32,225.96 550.24,226.65 560.16,225.33 570.08,222.56 580.00,219.57 589.92,218.39 599.84,218.19 609.76,216.69 619.68,216.56 629.60,218.34 639.52,221.44 649.44,224.80 659.36,227.73 669.28,229.09 679.20,228.83 689.12,226.59 699.04,225.80 708.96,225.98 718.88,224.66 728.80,223.43 738.72,223.23 748.64,224.25 758.56,226.21 768.48,228.44 778.40,229.56 788.32,229.00 798.24,227.15 808.16,224.46 818.08,221.91 828.00,222.42" stroke="#006b73" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="828" cy="222.42" r="5" fill="#006b73"/>
+<text x="850.00" y="228.42" font-size="22" fill="#006b73" font-weight="700" text-anchor="start">V103   39.2°</text>
+<text x="850.00" y="253.42" font-size="17" fill="#162e40" font-weight="400" text-anchor="start">Continued to finish</text>
+<polyline points="84.00,254.81 93.92,255.07 103.84,256.78 113.76,261.09 123.68,265.07 133.60,266.41 143.52,262.95 153.44,258.03 163.36,253.58 173.28,249.03 183.20,244.65 193.12,242.64 203.04,244.13 212.96,248.23 222.88,251.75 232.80,251.27 242.72,245.56 252.64,239.81 262.56,237.26 272.48,236.87 282.40,236.02 292.32,235.10 302.24,235.94 312.16,239.59 322.08,243.00 332.00,244.70 341.92,244.59 351.84,240.40 361.76,236.26 371.68,233.14 381.60,230.25 391.52,228.82 401.44,229.35 411.36,231.71 421.28,233.97 431.20,234.26 441.12,231.89 451.04,226.86 460.96,219.42 470.88,218.92 480.80,219.71 490.72,219.82 500.64,219.64 510.56,220.10 520.48,221.20 530.40,222.85 540.32,224.52 550.24,224.77 560.16,223.17 570.08,220.33 580.00,217.62 589.92,218.36 599.84,219.02 609.76,213.05 619.68,208.83 629.60,208.30 639.52,210.13 649.44,212.20 659.36,213.27 669.28,212.99 679.20,211.15 689.12,208.32 699.04,204.88 708.96,203.99 718.88,202.25 728.80,198.03 738.72,193.62 748.64,189.21 758.56,184.91 768.48,180.80 778.40,176.75 788.32,172.07 798.24,165.08 808.16,152.97 818.08,133.63 828.00,106.56" stroke="#bb4626" stroke-width="4" fill="none" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<circle cx="828" cy="106.56" r="5" fill="#bb4626"/>
+<text x="850.00" y="112.56" font-size="22" fill="#bb4626" font-weight="700" text-anchor="start">V100   76.6°</text>
+<text x="850.00" y="137.56" font-size="17" fill="#162e40" font-weight="400" text-anchor="start">Fall</text>
+<text x="828.00" y="375.00" font-size="17" fill="#162e40" font-weight="700" text-anchor="middle">187.98</text>
+</g></svg>

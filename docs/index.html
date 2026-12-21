@@ -4,8 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#101c24">
-    <meta name="description" content="MiniDuck 双足机器人从零训练与部署仿真。观看完整迷宫录像，查看坡道和迷宫评测结果。">
-    <title>MiniDuck 从零训练与部署仿真</title>
+    <meta name="description" content="沈佳乐的双足机器人项目。查看 MuJoCo 跌倒复盘、步态策略配对评测与两米实机调试记录。">
+    <link rel="stylesheet" href="./study.css">
+    <title>MiniDuck · 步态控制与实机调试 | Jiale Shen</title>
     <link rel="icon" href="data:,">
     <link rel="stylesheet" href="./site.css">
   </head>
@@ -15,10 +16,10 @@
       <div class="wrap masthead-inner">
         <a class="brand" href="#main">MiniDuck</a>
         <nav aria-label="项目导航">
-          <a href="./recordings.html">最新训练录像</a>
-          <a href="#demo">完整录像</a>
-          <a href="#results">评测结果</a>
-          <a href="https://github.com/3535348582-prog/miniduck-simulation">GitHub</a>
+          <a href="#comparison">跌倒复盘</a>
+          <a href="#policy">步态评测</a>
+          <a href="#demo">迷宫录像</a>
+          <a href="https://github.com/3535348582-prog/miniduck-simulation">GitHub ↗</a>
         </nav>
       </div>
     </header>
@@ -26,17 +27,66 @@
     <main class="wrap" id="main" tabindex="-1">
       <header class="intro">
         <div>
-          <h1>MiniDuck <span>从零训练与部署仿真</span></h1>
+          <p class="byline">JIALE SHEN　/　沈佳乐</p>
+          <h1>MiniDuck <span>双足步态控制与实机调试</span></h1>
         </div>
         <div class="intro-copy">
-          <p>从 PPO 步态训练出发，在 MuJoCo 3.6 中测试双足机器鸭的坡道配速、姿态恢复和封闭迷宫导航。</p>
+          <p>我负责这台十关节机器鸭的步态训练和仿真评测，也和队友一起焊接、标定，在地板上反复调试。最有收获的一次改动，来自重看跌倒前的三秒钟。</p>
           <div class="actions">
-            <a class="button" href="./recordings.html">观看最新训练录像</a>
-            <a href="#demo">封闭迷宫录像</a>
-            <a class="source-link" href="https://github.com/3535348582-prog/miniduck-simulation">查看项目源码</a>
+            <a class="button" href="./recordings.html">观看全部录像</a>
+            <a href="https://github.com/3535348582-prog/miniduck-simulation/blob/main/docs/field-notes.md">English notes ↗</a>
           </div>
         </div>
       </header>
+      <section id="comparison" aria-labelledby="paired-title">
+        <div class="study">
+          <figure class="recording">
+            <div class="recording-header">
+              <h2 id="paired-title">同一地形，两次仿真</h2>
+              <span>左 V100　/　右 V103</span>
+            </div>
+            <video id="pair" controls playsinline preload="metadata" aria-labelledby="paired-title" src="./assets/steel-will-three-recovery-compared-1x.mp4"></video>
+            <figcaption>原速回放 · 每段约 6 秒。下方可直接选取失稳位置。</figcaption>
+            <div id="chapters" hidden>
+              <button data-i="0">01　下坡末端</button>
+              <button data-i="1">02　谷底</button>
+              <button data-i="2">03　坡顶</button>
+            </div>
+          </figure>
+          <div class="notes">
+            <p class="byline" id="seed">MUJOCO　/　619002</p>
+            <h2 id="event">下坡后，哪一步出了问题？</h2>
+            <p id="why">V100 在 755.58 秒跌倒。V103 在 753.66 秒短暂接管下坡末端的速度与步频，随后通过平台并完成整程。</p>
+            <p>我固定步态权重，先用三档摩擦系数预演候选指令，再根据前进距离、倾角和横向位置选择动作。三个已知失败种子都完成了复测。原本成功的对照试次没有触发接管。</p>
+            <a href="https://github.com/3535348582-prog/miniduck-simulation/tree/main/results/steel-will-20261204-three-recovery">查看四次整程记录 ↗</a>
+          </div>
+        </div>
+        <div class="study detail-study">
+          <figure>
+            <a href="./assets/tilt-619012.svg"><img src="./assets/tilt-619012.svg" width="1090" height="426" alt="谷底同一时刻，V100 和 V103 的机身倾角分别为 76.6° 和 39.2°"></a>
+          </figure>
+          <div class="notes">
+            <p class="byline">A1 谷底　/　619012</p>
+            <h2>跌倒前 1.38 秒</h2>
+            <p>在 186.60 秒，控制器选中 0.032 m/s 和 0.88 倍步频。到旧版倒地时，新版的机身倾角为 39.22°。两条曲线使用同一仿真时钟，取自连续 76 帧。</p>
+            <a href="https://github.com/3535348582-prog/miniduck-simulation/blob/main/tools/compare_recovery.py">用 NumPy 复算曲线 ↗</a>
+          </div>
+        </div>
+      </section>
+      <section id="policy" class="study split">
+        <div class="notes">
+          <p class="byline">M145　/　六方向步态</p>
+          <h2>站得住，还要走得对</h2>
+          <p>在同一套开发用例中，完整步态通过数从 M136 的 718/816 提高到 M145 的 783/816。换一批扰动和种子，60 场都没摔，只有 33 场符合完整要求。其中 40 场平移里有 20 场横偏超过 5 cm。</p>
+          <a href="https://github.com/3535348582-prog/miniduck-simulation/blob/main/docs/field-notes.md#m145">六方向新增与损失明细 ↗</a>
+        </div>
+        <div class="notes">
+          <p class="byline">实机　/　2 m 直道</p>
+          <h2>正面走完两米，用时 27 秒多</h2>
+          <p>早期实机试跑中，卸力请求发出前，真实机身与仿真回放的俯仰角已相差 23.93°。比赛时我和队友回到课程策略，调整了舵机速度和起始站姿，最终由助教计时。M145 单独用于仿真评测。</p>
+          <a href="https://github.com/3535348582-prog/miniduck-simulation/blob/main/docs/field-notes.md#hardware">故障诊断与实验局限 ↗</a>
+        </div>
+      </section>
 
       <div class="run-record">
         <section id="demo" aria-labelledby="demo-title">
@@ -60,12 +110,12 @@
           <h2 id="results-title">仿真评测</h2>
           <dl>
             <div>
-              <dt>10° 上下坡通过</dt>
+              <dt>固定 10° 上下坡</dt>
               <dd>100<span>/100</span></dd>
               <dd class="detail">0 摔倒，0 碰撞</dd>
             </div>
             <div>
-              <dt>封闭迷宫通过</dt>
+              <dt>封闭迷宫代表试次</dt>
               <dd>3<span>/3</span></dd>
               <dd class="detail">5°–10° 六段坡</dd>
             </div>
@@ -86,7 +136,7 @@
         </div>
         <div>
           <h3>封闭迷宫</h3>
-          <p>从中心出发，依次完成六段坡道并抵达出口，停稳后完成庆祝与舞后稳站。</p>
+          <p>从中心出发，依次完成六段坡道并抵达出口，停稳后完成庆祝与舞后稳站。<a href="https://github.com/3535348582-prog/miniduck-simulation/blob/main/results/downhill-recovery-20261126/v8-maze-verified.json">另一次 V8 扩大评测为 11/68</a>。</p>
         </div>
       </section>
     </main>
@@ -95,5 +145,7 @@
       <p>机器人学课程小组项目。感谢小组成员共同完成训练、仿真与评测。</p>
       <a href="https://github.com/3535348582-prog/miniduck-simulation">项目仓库</a>
     </footer>
+    <script src="./chapters.js"></script>
   </body>
 </html>
+
