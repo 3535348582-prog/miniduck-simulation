@@ -16,6 +16,8 @@ I took the final three seconds of the V100 run and matched all 76 archived sampl
 
 Run `python tools/compare_recovery.py` from the repository root with NumPy installed. It checks the actor and layout hashes, timestamps, pre-intervention tilt and saved figure. It reads existing traces without running new physics.
 
+I also started a fresh 190 s MuJoCo run from the original start, covering the first valley. The 4,750 pose samples, 9,500 gait commands, path and phase matched the corresponding prefix of the archived V103 run element by element. With the matching course assets, [repeat this check](../README.md) using `--replay`. The run deliberately ends before the finish line.
+
 [Original run](../results/steel-will-20261204-full/cases/619012/result.json) · [Revised run](../results/steel-will-20261204-three-recovery/cases/619012/result.json) · [Forecast implementation](../work/steel_will_support_20261204/tools/transition_forecast.py) · [Three known failures and one regression control](../results/steel-will-20261204-three-recovery/)
 
 ## M145

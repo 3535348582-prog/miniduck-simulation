@@ -1,5 +1,6 @@
 """Rebuild the paired tilt plot from two archived MuJoCo runs. Requires NumPy."""
 import argparse
+import hashlib
 import json
 from pathlib import Path
 
@@ -80,11 +81,39 @@ def render(t, a, b, start):
     return "\n".join(lines) + "\n"
 
 
+def check_replay(root, run):
+    """Check a fresh 190 s prefix against the full reference, without resampling."""
+    reference = root / (SOURCE + "three-recovery") / "cases" / str(SEED)
+    original = json.loads((reference / "result.json").read_text(encoding="utf-8"))
+    replay = json.loads((run / "result.json").read_text(encoding="utf-8"))
+    for key in ("seed", "actor_sha256", "layout_sha256", "runner_sha256"):
+        if original[key] != replay[key]:
+            raise ValueError(f"Mismatch in {key}")
+    if replay["fell"] or abs(replay["stop_s"] - 190.0) > 1e-6:
+        raise ValueError("Expected the 190 s diagnostic run without a fall")
+    counts = {"path": 4750, "qpos": 4750, "gait": 9500, "phase": 4750}
+    with np.load(reference / "precision/trace.npz", allow_pickle=False) as ref, \
+            np.load(run / "precision/trace.npz", allow_pickle=False) as fresh:
+        for name, n in counts.items():
+            x = fresh[name]
+            y = ref[name][:n]
+            if x.shape != y.shape or x.dtype != y.dtype:
+                raise ValueError(f"{name}: expected {y.shape} {y.dtype}, got {x.shape} {x.dtype}")
+            if not np.array_equal(x, y):
+                bad = np.flatnonzero((x != y).reshape(n, -1).any(axis=1))[0]
+                raise ValueError(f"{name}: first differing row {bad} (zero-based)")
+            digest = hashlib.sha256(x.tobytes(order="C")).hexdigest()
+            print(f"{name}: {n} matched rows, SHA-256 {digest}")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--write", type=Path, help="Export SVG instead of checking the committed figure")
+    parser.add_argument("--replay", type=Path, help="Check a fresh 190 s V103 run directory")
     args = parser.parse_args()
+    if args.replay:
+        check_replay(args.root, args.replay)
     t, a, b, start = compare(args.root)
     svg = render(t, a, b, start)
     if args.write:

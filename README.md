@@ -88,7 +88,25 @@ python -m pip install numpy
 python tools/compare_recovery.py
 ```
 
-使用 `python tools/compare_recovery.py --write check.svg` 可另存图像。完整物理复跑另需授权的课堂资源，见 [V103 控制器配置](work/steel_will_support_20261204/recipe-v103.json) 和 [复跑说明](results/steel-will-20261204-three-recovery/)。
+使用 `python tools/compare_recovery.py --write check.svg` 可另存图像。
+
+### 在 MuJoCo 重跑跌倒发生的时间段
+
+我从原点重新运行了种子 `619012` 的前 190 秒，覆盖 V100 跌倒的 187.98 秒。重跑的 4,750 行机身与关节位姿、9,500 行步态指令，以及路径和相位，和 V103 完整轨迹的对应前缀逐元素一致。此处只检查复现性，整程判据仍需跑到终点。
+
+以下命令需要匹配的课程环境和获授权的运行资产。请先安装 [依赖](requirements.txt)。`--classroom` 指向含 `training/terrain_course.py` 的课堂目录，`--assets` 指向含 `acceptance_5m.py` 和冻结权重的匹配运行目录。选用尚未创建的输出路径。
+
+```bash
+mkdir -p runs
+python work/steel_will_support_20261204/reproduce_support.py \
+  --classroom /path/to/miniducktraining_classroom \
+  --assets /path/to/miniduck_native_gate_20261123 \
+  --recipe work/steel_will_support_20261204/recipe-v103.json \
+  --seed 619012 --horizon 190 --out runs/v103-619012-190s
+python tools/compare_recovery.py --replay runs/v103-619012-190s
+```
+
+重跑检查先比对权重、地图和执行程序的 SHA-256，再检查四组数组。若数值不同，脚本会定位首个不同的采样行。跨平台浮点差异也可能影响逐元素比较。[完整路线验收说明](results/steel-will-20261204-three-recovery/)
 
 ### 从零训练试跑
 
