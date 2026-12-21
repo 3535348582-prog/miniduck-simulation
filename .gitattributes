@@ -9,3 +9,11 @@ work/miniduck_fixed_maze/*.py -text
 work/eval_miniduck_obstacle_frontier.py -text
 work/slope10_*.py -text
 work/slope10_final_candidate_v1_20261123/slope10_predictive_snapshots_20261123.py -text
+
+# Keep the three December 4 experiment snapshots byte-stable across platforms.
+results/steel-will-20261204-a1/**/*.json -text
+results/steel-will-20261204-a1/**/*.npz binary
+results/steel-will-20261204-full/**/*.json -text
+results/steel-will-20261204-full/**/*.npz binary
+results/steel-will-20261204-three-recovery/**/*.json -text
+results/steel-will-20261204-three-recovery/**/*.npz binary

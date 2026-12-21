@@ -4,7 +4,9 @@
 
 I led gait training and simulation evaluation for a small biped. Here’s how I traced a fall to a terrain transition, tested a controller change against the same failure, and found where simulation stopped predicting hardware.
 
-[同种子跌倒对照 ↗](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#v103-compared)　·　[项目主页与完整录像](https://3535348582-prog.github.io/miniduck-simulation/)　·　[复算倾角](tools/compare_recovery.py)　·　[English notes](docs/field-notes.md)
+[同种子跌倒对照 ↗](https://3535348582-prog.github.io/miniduck-simulation/recordings.html#v103-compared)　·　[项目主页与完整录像](https://3535348582-prog.github.io/miniduck-simulation/)　·　[本地复算](#本地验证)　·　[M145 步态评测](docs/field-notes.md#m145)　·　[English notes](docs/field-notes.md)
+
+在仓库根目录运行 `python run_sim.py check`，只用 Python 标准库就能核验地图、录像与评测摘要。[控制器源码](#代码导航)和[两条轨迹的对照脚本](tools/compare_recovery.py)可单独查看。
 
 ## 一次跌倒，两个控制器
 
@@ -33,13 +35,13 @@ I led gait training and simulation evaluation for a small biped. Here’s how I 
 
 ## 从训练到实机
 
-我负责仿真训练、奖励设计、策略筛选和故障回放，也参与装配、焊接、零位标定和实机联调。下面两次测试用的是不同的策略。
+我负责仿真训练、奖励设计、策略筛选和故障回放，也参与装配、焊接、零位标定和实机联调。M145 是我为小组仿真提交训练的策略。两米实机竞速用的是课程提供的 `Duck.zip`。
 
 | 实验 | 结果 | 我如何解读 |
 | --- | --- | --- |
 | M145 · 六方向仿真 | 开发集 **783/816** 满足完整步态要求 | 在相同用例上比 M136 新增 80 次通过，损失 15 次。部分用例重复用作对照。 |
 | M145 · 新扰动 | **60 次未倒，33 次步态合格** | 40 次平移中有 20 次横偏超过 5 cm。只统计摔倒会漏掉这类失败。 |
-| 团队实机 · 2 m 直道 | 正面前进，助教计时 **27 秒多** | 我和队友基于课程 Duck.zip 调整舵机与起始姿态。几项参数同时变化，没有单独测出各自贡献。 |
+| 团队实机 · 2 m 直道 | 正面前进，助教计时 **27 秒多** | 我和队友调整了舵机参数与起始姿态。几项参数同时变化，没有单独测出各自贡献。 |
 
 一次 S4 实机失败中，我用相同的关节目标在 MuJoCo 回放。卸力请求发出前，实机与回放的俯仰角已相差 **23.93°**。这改变了我排查故障的顺序。先对齐支撑腿受力、另一只脚离地和机身前倾的时刻，再检查保护触发记录。
 
@@ -80,7 +82,7 @@ I led gait training and simulation evaluation for a small biped. Here’s how I 
 
 ## 本地验证
 
-Python 3.11+。第一条命令只需要标准库，核对公开地图、录像哈希和评测摘要。第二条需要 NumPy，从仓库中保存的两次仿真直接复算上图，不需要 GPU、MuJoCo 或课程包。
+使用 Python 3.11 或更高版本。检查公开文件后，安装 NumPy 即可从两次仿真轨迹复算种子 `619012` 的倾角图。整个过程无需 GPU、MuJoCo 或课程包。
 
 ```bash
 python run_sim.py check
@@ -88,7 +90,7 @@ python -m pip install numpy
 python tools/compare_recovery.py
 ```
 
-使用 `python tools/compare_recovery.py --write check.svg` 可另存图像。
+对照脚本会检查 76 对同步采样点生成的图是否与仓库中的 SVG 一致。使用 `python tools/compare_recovery.py --write check.svg` 可另存图像。
 
 ### 在 MuJoCo 重跑跌倒发生的时间段
 
